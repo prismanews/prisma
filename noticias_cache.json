@@ -1,31 +1,346 @@
 [
   {
-    "titulo": "Lagarde, elegida presidenta del Foro Económico Mundial, dejará el BCE en 2027",
-    "medio": "Moncloa.com",
-    "fecha": 1796503690.0,
-    "link": "https://www.moncloa.com/2026/12/05/lagarde-foro-economico-mundial-bce-3481544/",
-    "resumen": "Lagarde presidirá el Foro de Davos desde marzo de 2027 y dejará el BCE antes de lo previsto, abriendo la sucesión en Fráncfort. La entrada Lagarde, elegida presidenta del Foro Económico Mundial, dejará el BCE en 2027 aparece primero en Moncloa."
-  },
-  {
-    "titulo": "Barcelona - Celta, en directo, el partido de LaLiga en vivo | Gavi logra romper el cerrojo del Celta",
-    "medio": "El País",
-    "fecha": 1796503673.0,
-    "link": "https://elpais.com/deportes/futbol/2026-12-05/barcelona-celta-en-directo-el-partido-de-laliga-en-vivo.html",
-    "resumen": "El árbitro anula un penal que había concedido al Barça después de que el VAR determinara que el contacto de Marcos Alonso sobre Adeyemi no ameritaba castigo"
-  },
-  {
-    "titulo": "El precio de la vivienda en Andalucía sube un 60% en cinco años y supera la media española: Sevilla y Málaga, al frente",
-    "medio": "Moncloa.com",
-    "fecha": 1796503390.0,
-    "link": "https://www.moncloa.com/2026/12/05/precio-vivienda-andalucia-sube-60-3481547/",
-    "resumen": "La vivienda libre se ha encarecido un 60,2% en Andalucía desde 2021 y el INE confirma que la región vuelve a subir por encima de la media española. La entrada El precio de la vivienda en Andalucía sube un 60% en cinco años y supera la media española: Sevilla y Málaga, al frente aparece primero en Moncloa."
-  },
-  {
-    "titulo": "Muere un piloto al estrellarse su avioneta poco después de despegar en Benabarre, Huesca",
+    "titulo": "El infierno tras la puerta de su dormitorio: piden 15 años de cárcel para un padre acusado de violar de forma continuada a su hija de 12 años en Palma",
     "medio": "OK Diario",
-    "fecha": 1796503305.0,
-    "link": "https://okdiario.com/espana/muere-piloto-estrellarse-avioneta-poco-despues-despegar-benabarre-huesca-21351425",
-    "resumen": "Un piloto de 60 años, vecino de Barcelona, ha muerto este sábado al estrellarse la avioneta que acababa de despegar del aeródromo de Benabarre, en Huesca. El hombre viajaba solo y la Guardia Civil investiga las causas del accidente. La alerta saltó después de que el personal de la instalación escuchara un fuerte ruido poco … Continuar leyendo \"Muere un piloto al estrellarse su avioneta poco después de despegar en Benabarre, Huesca\""
+    "fecha": 1796526049.0,
+    "link": "https://okdiario.com/baleares/infierno-puerta-dormitorio-piden-15-anos-carcel-padre-acusado-violar-forma-continuada-hija-12-anos-palma-21351125",
+    "resumen": "Un estremecedor episodio de abusos en el seno del hogar familiar llegará próximamente al banquillo de los acusados de la Audiencia Provincial de Palma. La Fiscalía de Illes Balears reclama una condena de 15 años de prisión para un hombre de 48 años, de nacionalidad senegalesa, acusado de un delito continuado de agresión sexual a … Continuar leyendo \"El infierno tras la puerta de su dormitorio: piden 15 años de cárcel para un padre acusado de violar de forma continuada a su hija de 12 años en Palma\""
+  },
+  {
+    "titulo": "Varapalo judicial al ex alcalde separatista de Manacor Miquel Oliver: la Justicia tumba el nombramiento de su jefe de la Policía Local",
+    "medio": "OK Diario",
+    "fecha": 1796526046.0,
+    "link": "https://okdiario.com/baleares/varapalo-judicial-ex-alcalde-separatista-manacor-miquel-oliver-justicia-tumba-nombramiento-jefe-policia-local-21351189",
+    "resumen": "La Policía Local de Manacor vuelve a estar en el centro de la polémica. El Tribunal Superior de Justicia de Baleares (TSJIB) anuló hace unas semanas el nombramiento de Pere Taberner como subinspector del cuerpo policial al considerar que no cumplía el requisito de titulación universitaria exigido por la legislación. Una resolución que supone un … Continuar leyendo \"Varapalo judicial al ex alcalde separatista de Manacor Miquel Oliver: la Justicia tumba el nombramiento de su jefe de la Policía Local\""
+  },
+  {
+    "titulo": "Los separatistas de Més exigen que a los jueces de Baleares se les obligue en «un plazo razonable» a tener el título de catalán para poder ejercer",
+    "medio": "OK Diario",
+    "fecha": 1796526039.0,
+    "link": "https://okdiario.com/baleares/separatistas-mes-exigen-que-jueces-baleares-les-obligue-plazo-razonable-tener-titulo-catalan-poder-ejercer-21345908",
+    "resumen": "Los separatistas de Més exigen que a los jueces de Baleares se les obligue «en un plazo razonable» a tener el título de catalán para poder ejercer en las islas y que, dentro de un período transitorio, logren un conocimiento adecuado y suficiente “de esta lengua y del derecho civil propio”. En este sentido, los … Continuar leyendo \"Los separatistas de Més exigen que a los jueces de Baleares se les obligue en «un plazo razonable» a tener el título de catalán para poder ejercer\""
+  },
+  {
+    "titulo": "El PSOE exige a Prohens que acabe la legislatura disparando la factura del agua a los hoteles y con un plan para fiscalizar su consumo",
+    "medio": "OK Diario",
+    "fecha": 1796526020.0,
+    "link": "https://okdiario.com/baleares/psoe-exige-prohens-que-acabe-legislatura-disparando-factura-del-agua-hoteles-plan-fiscalizar-consumo-21350056",
+    "resumen": "El PSOE exige a la presidenta Marga Prohens que acabe la legislatura disparando la factura del agua a los hoteles y con un plan para fiscalizar su consumo de forma periódica en estos establecimientos y que lo apruebe en un plazo de tres meses. Lo que no hizo en ocho años la ex presidenta socialista … Continuar leyendo \"El PSOE exige a Prohens que acabe la legislatura disparando la factura del agua a los hoteles y con un plan para fiscalizar su consumo\""
+  },
+  {
+    "titulo": "Un ladrón africano roba dos noches seguidas en la perfumería Xarig de Palma y acaba detenido en ambas ocasiones: entre los productos, una colonia Black",
+    "medio": "OK Diario",
+    "fecha": 1796526015.0,
+    "link": "https://okdiario.com/baleares/ladron-africano-roba-dos-noches-seguidas-perfumeria-xarig-palma-acaba-detenido-ambas-ocasiones-productos-colonia-black-21349665",
+    "resumen": "Hay quien tiene una perfumería favorita y hay quien parece empeñado en convertirla en su particular escenario de operaciones. Es lo que ha ocurrido en Palma, donde un africano ha sido detenido dos noches consecutivas por presuntos robos en la misma tienda, la perfumería Xarig, situada en la esquina de Avenidas con la calle Aragón. … Continuar leyendo \"Un ladrón africano roba dos noches seguidas en la perfumería Xarig de Palma y acaba detenido en ambas ocasiones: entre los productos, una colonia Black\""
+  },
+  {
+    "titulo": "Las tensiones entre chavistas y opositores marcan la primera convocatoria popular de María Corina Machado y Edmundo González",
+    "medio": "El País",
+    "fecha": 1796521012.0,
+    "link": "https://elpais.com/america/2026-12-05/la-caravana-de-maria-corina-machado-atacada-durante-su-peregrinacion-catolica-en-venezuela.html",
+    "resumen": "Un grupo de chavistas lanza piedras contra los vehículos de la caravana y se registraron escaramuzas en la misa que marcó el final del recorrido"
+  },
+  {
+    "titulo": "Los precios de los cítricos en Andalucía arrancan por debajo de las cinco últimas campañas: las claves",
+    "medio": "Moncloa.com",
+    "fecha": 1796520916.0,
+    "link": "https://www.moncloa.com/2026/12/06/citricos-andalucia-precios-origen-3481815/",
+    "resumen": "Los cítricos andaluces arrancan la campaña 2026/27 con pocas operaciones y precios en árbol por debajo de las cinco últimas, según el sector. La entrada Los precios de los cítricos en Andalucía arrancan por debajo de las cinco últimas campañas: las claves aparece primero en Moncloa."
+  },
+  {
+    "titulo": "El MAPA restringe los certificados de exportación ganadera por el carbunco bovino de Córdoba: qué países lo exigen",
+    "medio": "Moncloa.com",
+    "fecha": 1796520913.0,
+    "link": "https://www.moncloa.com/2026/12/06/carbunco-bovino-cordoba-exportaciones-mapa-3481813/",
+    "resumen": "El MAPA restringe los certificados de exportación ganadera por el carbunco bovino de Córdoba y Colombia pide un certificado complementario. La entrada El MAPA restringe los certificados de exportación ganadera por el carbunco bovino de Córdoba: qué países lo exigen aparece primero en Moncloa."
+  },
+  {
+    "titulo": "El PSOE aceptará la fecha para la sucesión de Sánchez que decida la Gestora: \"No puede haber un cierre en falso\"",
+    "medio": "El Mundo",
+    "fecha": 1796515378.0,
+    "link": "https://www.elmundo.es/espana/2026/12/06/6b14432ffdddff247c8b457d.html",
+    "resumen": "El órgano de transición empezará a \"armar la oposición\" nombrando a los portavoces en las Cortes en una reunión convocada el próximo miércoles Leer"
+  },
+  {
+    "titulo": "Matt Calkins (Appian): \"La revolución de la IA aún no ha comenzado; le falta llegar a los trabajos más valiosos del mundo\"",
+    "medio": "El Mundo",
+    "fecha": 1796515377.0,
+    "link": "https://www.elmundo.es/economia/empresas/2026/12/06/6b12e5ddfdddff61768b4578.html",
+    "resumen": "El fundador y CEO de la tecnológica Appian, que cotiza en el Nasdaq, desafía la euforia de Silicon Valley y reivindica el control humano sobre las máquinas Leer"
+  },
+  {
+    "titulo": "En el mes final de los fondos, la UE da ya el 100% a Italia y sopesa si España merece llegar al 60%",
+    "medio": "El Mundo",
+    "fecha": 1796515376.0,
+    "link": "https://www.elmundo.es/economia/macroeconomia/2026/12/06/6b11aba0e9cf4a4b658b459c.html",
+    "resumen": "Se aproxima el desenlace del mayor paquete de ayudas de la historia de la UE. Italia cuenta ya con los 194.400 asignados al inicio. España no llega ni a la cifra que rebajó. Leer"
+  },
+  {
+    "titulo": "Migrañas, mucho más que un dolor de cabeza que afecta sobre todo a las mujeres",
+    "medio": "El Mundo",
+    "fecha": 1796515371.0,
+    "link": "https://www.elmundo.es/salud/2026/12/06/6b129805fdddff32568b4578.html",
+    "resumen": "Los casos se triplican en mujeres, cada año hay 180.000 nuevos diagnósticos y, de los cinco millones de pacientes, hasta un millón y medio pasan 15 días al mes con síntomas Leer"
+  },
+  {
+    "titulo": "Jordan Firstman, director de 'Club Kid' : \"He visto a hombres, probablemente votantes de Trump, salir llorando de mi película\"",
+    "medio": "El Mundo",
+    "fecha": 1796515370.0,
+    "link": "https://www.elmundo.es/cultura/cine/2026/12/06/6b1430fde9cf4a25388b457d.html",
+    "resumen": "'Club Kid', el debut como director del que fuera una estrella en redes sociales, se ha convertido en el fenómeno de la temporada Leer"
+  },
+  {
+    "titulo": "Así fracasó el plan violento para boicotear a María Corina Machado en la Basílica de la Patrona de Venezuela",
+    "medio": "El Mundo",
+    "fecha": 1796514558.0,
+    "link": "https://www.elmundo.es/internacional/2026/12/06/6b14a12efdddff9d0c8b45b7.html",
+    "resumen": "Machado y su gente revivieron más tarde un recibimiento multitudinario, parecido a aquellos mítines históricos del 2024 Leer"
+  },
+  {
+    "titulo": "El consuelo en tiempos de Vox",
+    "medio": "La Vanguardia",
+    "fecha": 1796513400.0,
+    "link": "https://www.lavanguardia.com/opinion/20261206/11701769/consuelo-tiempos-vox.html",
+    "resumen": "Dime con quién andas... Votar por Vox es votar por Trump, por Putin, por Netanyahu y por Milei"
+  },
+  {
+    "titulo": "La primera decisión",
+    "medio": "La Vanguardia",
+    "fecha": 1796513400.0,
+    "link": "https://www.lavanguardia.com/opinion/20261206/11701774/primera-decision.html",
+    "resumen": "El primer acuerdo de un presidente es crucial, porque resulta un mensaje al país"
+  },
+  {
+    "titulo": "Pedro y el lobo",
+    "medio": "La Vanguardia",
+    "fecha": 1796513400.0,
+    "link": "https://www.lavanguardia.com/opinion/20261206/11701757/pedro-lobo.html",
+    "resumen": "Los gritos de auxilio de Sánchez no movilizaron a tantos vecinos como para no poner en riesgo al rebaño"
+  },
+  {
+    "titulo": "¿Cuándo nos vemos?",
+    "medio": "La Vanguardia",
+    "fecha": 1796513400.0,
+    "link": "https://www.lavanguardia.com/opinion/20261206/11701739/cuando-vemos.html",
+    "resumen": "Lo que más echo de menos de ver a menudo a alguien es poder hablar de una tontería"
+  },
+  {
+    "titulo": "Otra política exterior",
+    "medio": "La Vanguardia",
+    "fecha": 1796513400.0,
+    "link": "https://www.lavanguardia.com/opinion/20261206/11701738/politica-exterior.html",
+    "resumen": "El nuevo gobierno deberá mejorar las relaciones con EE.UU. y con Israel y habrá más firmeza con Marruecos"
+  },
+  {
+    "titulo": "Insultar es cosa del pasado",
+    "medio": "La Vanguardia",
+    "fecha": 1796513400.0,
+    "link": "https://www.lavanguardia.com/opinion/20261206/11701759/insultar-cosa-pasado.html",
+    "resumen": "La derecha ha practicado la estrategia de eliminación del rival o del diferente"
+  },
+  {
+    "titulo": "Amores tardíos",
+    "medio": "La Vanguardia",
+    "fecha": 1796513400.0,
+    "link": "https://www.lavanguardia.com/opinion/20261206/11701758/amores-tardios.html",
+    "resumen": "“Encontrarla fue como hallar un anillo de oro en una gran playa”, escribió Rubartelli sobre Veruschka"
+  },
+  {
+    "titulo": "La monja",
+    "medio": "La Vanguardia",
+    "fecha": 1796513400.0,
+    "link": "https://www.lavanguardia.com/opinion/20261206/11701770/monja.html",
+    "resumen": "Sor Lucía Caram es un despertar a la fuerza contra el olvido de lo más urgente"
+  },
+  {
+    "titulo": "El ejército de Estados Unidos fusila a Nidal Hasan, autor de la matanza de Fort Hood en 2009",
+    "medio": "El País",
+    "fecha": 1796512704.0,
+    "link": "https://elpais.com/us/2026-12-05/el-ejercito-de-estados-unidos-fusila-a-nidal-hasan-autor-de-la-matanza-de-fort-hood-en-2009.html",
+    "resumen": "El Tribunal Supremo rechazó un recurso de último minuto de los abogados del expsiquiatra, momentos antes de la ejecución en la base militar"
+  },
+  {
+    "titulo": "Detenido en el aeropuerto de Madrid el líder de Revuelta, la antigua rama juvenil de Vox",
+    "medio": "El País",
+    "fecha": 1796512458.0,
+    "link": "https://elpais.com/espana/2026-12-05/detenido-en-el-aeropuerto-de-madrid-el-lider-de-revuelta-la-rama-juvenil-de-vox.html",
+    "resumen": "Pablo González Gasca, que fue arrestado este viernes por orden de un juzgado de Burgos, ya ha sido puesto en libertad"
+  },
+  {
+    "titulo": "La charcutería de un pequeño pueblo de Badajoz, elegida entre las mejores marcas de lujo del mundo",
+    "medio": "El Mundo",
+    "fecha": 1796511927.0,
+    "link": "https://www.elmundo.es/metropoli/gastronomia/2026/12/06/6b0d42f2fc6c830f0a8b4585.html",
+    "resumen": "El certamen internacional Luxury Style Awards, con sede en Nueva York, ha reconocido a la tienda Ibéricos Casa Lucas, ubicada en Monesterio, como la Mejor Marca de Charcutería Ibérica de Lujo en España. Leer"
+  },
+  {
+    "titulo": "Cinco caterings para llevar la alta cocina a la mesa en Nochebuena y colgar el delantal: \"Preocúpate sólo de enfriar el vino\"",
+    "medio": "El Mundo",
+    "fecha": 1796511830.0,
+    "link": "https://www.elmundo.es/yodona/lifestyle/2026/12/06/6b0e925e21efa0786d8b4575.html",
+    "resumen": "Sentarse a mesa puesta y disfrutar de la alta cocina en casa es una opción que gana terreno en las grandes cenas de Navidad. Estas cinco propuestas gastronómicas de altura permiten quitarse el delantal y, además, presumir de ello. Leer"
+  },
+  {
+    "titulo": "Los meritorios del Barça se reivindican goleando al Celta",
+    "medio": "El País",
+    "fecha": 1796511344.0,
+    "link": "https://elpais.com/deportes/futbol/2026-12-05/los-meritorios-del-barca-se-reivindican-goleando-al-celta.html",
+    "resumen": "Los azulgrana reafirman su liderato con tantos de Gavi, Gordon y Raphinha, que marcó dos, en un partido disputado a la velocidad de Adeyemi, sustituto de Lamine"
+  },
+  {
+    "titulo": "Flick se rinde a Raphinha: «Me di cuenta de que era especial desde el primer día que llegué»",
+    "medio": "OK Diario",
+    "fecha": 1796511270.0,
+    "link": "https://okdiario.com/deportes/flick-rinde-raphinha-di-cuenta-que-era-especial-desde-primer-dia-que-llegue-21351791",
+    "resumen": "Hansi Flick compareció ante los medios de comunicación en la sala de prensa del Camp Nou tras la goleada del Barcelona por 4-1 al Celta de Vigo, que deja al equipo culé con nueve puntos más que el Real Madrid en esta noche de sábado. «Siempre esprintamos, atacamos… guardar el balón y defender. Eso debemos … Continuar leyendo \"Flick se rinde a Raphinha: «Me di cuenta de que era especial desde el primer día que llegué»\""
+  },
+  {
+    "titulo": "Rusia agradece a Washington su postura sobre Ucrania y exige hechos",
+    "medio": "The Objective",
+    "fecha": 1796510882.0,
+    "link": "https://theobjective.com/internacional/2026-12-05/moscu-washington-ucrania-postura/",
+    "resumen": "El ministro de Exteriores ruso, Sergei Lavrov, ha expresado este sábado el agradecimiento de Moscú para con la Administración del presidente Donald Trump por comprender los […]"
+  },
+  {
+    "titulo": "Lisnard reordena las elecciones de Francia de 2027 y los mercados rebajan la presión sobre la deuda gala",
+    "medio": "Moncloa.com",
+    "fecha": 1796508986.0,
+    "link": "https://www.moncloa.com/2026/12/05/elecciones-francia-2027-lisnard-3481770/",
+    "resumen": "El ascenso de David Lisnard reordena la presidencial francesa de 2027 y rebaja la prima de riesgo gala, con efecto directo sobre la deuda española. La entrada Lisnard reordena las elecciones de Francia de 2027 y los mercados rebajan la presión sobre la deuda gala aparece primero en Moncloa."
+  },
+  {
+    "titulo": "Traspaso de poderes de Feijóo: el PP pide a La Moncloa discreción y enviará 10 folios",
+    "medio": "Moncloa.com",
+    "fecha": 1796508976.0,
+    "link": "https://www.moncloa.com/2026/12/05/traspaso-poderes-feijoo-moncloa-3481767/",
+    "resumen": "El traspaso de poderes de Feijóo arranca con un pulso: Génova pide neutralidad al Gobierno en funciones y La Moncloa responde publicando todas las reuniones. La entrada Traspaso de poderes de Feijóo: el PP pide a La Moncloa discreción y enviará 10 folios aparece primero en Moncloa."
+  },
+  {
+    "titulo": "La Junta de Andalucía premia a la jueza Biedma, amenazada por investigar al hermano de Sánchez",
+    "medio": "Moncloa.com",
+    "fecha": 1796508972.0,
+    "link": "https://www.moncloa.com/2026/12/05/junta-andalucia-premia-jueza-biedma-3481765/",
+    "resumen": "La Junta de Andalucía distingue a la jueza Biedma, presidenta del Tribunal de Instancia de Badajoz, y reivindica la independencia judicial como pilar democrático. La entrada La Junta de Andalucía premia a la jueza Biedma, amenazada por investigar al hermano de Sánchez aparece primero en Moncloa."
+  },
+  {
+    "titulo": "La UE, la OTAN, el E5 y el Reino Unido exigen a Moscú una fecha para negociar el fin de la guerra",
+    "medio": "Moncloa.com",
+    "fecha": 1796508968.0,
+    "link": "https://www.moncloa.com/2026/12/05/negociaciones-ue-rusia-fecha-3481763/",
+    "resumen": "La UE, la OTAN, Ucrania y el E5 exigen a Moscú una fecha para negociar la paz. Lavrov responde que Rusia nunca aceptará la entrada de Ucrania en la OTAN. La entrada La UE, la OTAN, el E5 y el Reino Unido exigen a Moscú una fecha para negociar el fin de la guerra aparece primero en Moncloa."
+  },
+  {
+    "titulo": "El voto CERA del PP se desploma: el PSOE gana en 16 provincias que votaron a Feijóo y suma un escaño",
+    "medio": "Moncloa.com",
+    "fecha": 1796508964.0,
+    "link": "https://www.moncloa.com/2026/12/05/voto-cera-pp-16-provincias-3481762/",
+    "resumen": "El escrutinio del voto CERA da al PSOE 16 provincias que votaron a Feijóo y un diputado en A Coruña; el PP resiste en Galicia y Asturias. La entrada El voto CERA del PP se desploma: el PSOE gana en 16 provincias que votaron a Feijóo y suma un escaño aparece primero en Moncloa."
+  },
+  {
+    "titulo": "El legado de Sánchez en Cataluña: amnistía cumplida y financiación singular sin cerrar",
+    "medio": "Moncloa.com",
+    "fecha": 1796508960.0,
+    "link": "https://www.moncloa.com/2026/12/05/legado-sanchez-cataluna-financiacion-singular-3481760/",
+    "resumen": "Ocho años de Sánchez dejan la amnistía aplicada y la financiación singular sin votar. Puigdemont vuelve el 12 de diciembre con la R1 pendiente. La entrada El legado de Sánchez en Cataluña: amnistía cumplida y financiación singular sin cerrar aparece primero en Moncloa."
+  },
+  {
+    "titulo": "El Barça golea al Celta con doblete de Raphinha y mete más presión al Real Madrid y Atlético",
+    "medio": "The Objective",
+    "fecha": 1796508792.0,
+    "link": "https://theobjective.com/deportes/futbol/laliga/2026-12-05/barca-golea-celta-presion-real-madrid-atletico/",
+    "resumen": "El FC Barcelona se impuso este sábado al Celta de Vigo (4-1) en el Spotify Camp Nou, en un encuentro correspondiente a la decimoquinta jornada de […]"
+  },
+  {
+    "titulo": "Primer avance de ‘Spider-Man: Más allá del multiverso’: el fin de la trilogía de Miles Morales conecta con el UCM",
+    "medio": "OK Diario",
+    "fecha": 1796508788.0,
+    "link": "https://okdiario.com/cool/television/primer-avance-spider-man-mas-alla-del-multiverso-fin-trilogia-miles-morales-conecta-ucm-21351080",
+    "resumen": "Han pasado tres años desde que vimos por última vez a Miles Morales en la gran pantalla, pero el final de su trilogía animada llegará a su final en 2027: Spider-Man: Más allá del universo acaba de publicar su primer avance promocional. Un teaser (tráiler breve) que sorprende no sólo ya por la calidad de … Continuar leyendo \"Primer avance de ‘Spider-Man: Más allá del multiverso’: el fin de la trilogía de Miles Morales conecta con el UCM\""
+  },
+  {
+    "titulo": "El Barça da cuenta del Celta y escapa con el liderato",
+    "medio": "Europa Press",
+    "fecha": 1796508732.0,
+    "link": "https://www.europapress.es/deportes/futbol-00162/noticia-barca-da-cuenta-celta-escapa-liderato-20261205231212.html",
+    "resumen": "El FC Barcelona venció (4-1) al RC Celta este sábado en la jornada 15 en LaLiga EA Sports celebrada en el Spotify Camp Nou, con otra demostración de fútbol que le aleja en el liderato y aumenta la presión sobre Real Madrid y Atlético, a pesar de las rotaciones y gracias a los goles de Gavi, Anthony Gordon y Raphinha."
+  },
+  {
+    "titulo": "La cara amarga de las goleadas del Barcelona de Flick: dos meses sin dejar la portería a cero en Liga",
+    "medio": "OK Diario",
+    "fecha": 1796508729.0,
+    "link": "https://okdiario.com/deportes/cara-amarga-goleadas-del-barcelona-flick-dos-meses-sin-dejar-porteria-cero-liga-21351740",
+    "resumen": "Este Barcelona arrasa a todos los equipos de la Liga con una goleada tras otra, pero tiene una cara amarga que este sábado ha vuelto a dejar muy cabreado a Hansi Flick tras el encuentro. El conjunto culé lleva dos meses sin dejar la portería a cero en la competición nacional. El Celta, en un … Continuar leyendo \"La cara amarga de las goleadas del Barcelona de Flick: dos meses sin dejar la portería a cero en Liga\""
+  },
+  {
+    "titulo": "El Barça se pasea a medio gas ante el Celta y se mantiene con firmeza al frente de La Liga",
+    "medio": "El Español",
+    "fecha": 1796508008.0,
+    "link": "https://www.elespanol.com/deportes/futbol/20261205/barca-pasea-medio-gas-celta-mantiene-firmeza-frente-liga/1003744485471_0.html",
+    "resumen": "Los culés no tuvieron que apretar el acelerador a fondo para deshacerse con mucha facilidad de un rival en proceso de autodestrucción."
+  },
+  {
+    "titulo": "El Med Emre será acercado al muelle para garantizar la descarga de combustible",
+    "medio": "The Objective",
+    "fecha": 1796507810.0,
+    "link": "https://theobjective.com/espana/2026-12-05/med-emre-muelle-descarga-combustible/",
+    "resumen": "Los portavoces Evangelina Díaz, directora de operaciones de Salvamento Marítimo, y José María Gómez, director general de la Autoridad Portuaria de Cartagena (APC), han actualizado este […]"
+  },
+  {
+    "titulo": "Al menos 16 muertos en un ataque con toma de rehenes en una mina en Pakistán a manos de un grupo separatista",
+    "medio": "El Español",
+    "fecha": 1796506964.0,
+    "link": "https://www.elespanol.com/mundo/20261205/muertos-ataque-toma-rehenes-mina-pakistan-manos-grupo-separatista/1003744485492_0.html",
+    "resumen": "El Ejército paquistaní rescata a más de 1.000 trabajadores. Tres empleados extranjeros y cinco civiles paquistaníes figuran entre las víctimas mortales.Más información: Turquía ratifica el pacto militar con Arabia Saudí y Pakistán: un ataque contra uno será una agresión contra los tres"
+  },
+  {
+    "titulo": "La Junta Electoral acepta la protesta del PP por posibles irregularidades electorales en Melilla",
+    "medio": "The Objective",
+    "fecha": 1796504645.0,
+    "link": "https://theobjective.com/espana/politica/2026-12-05/junta-electoral-acepta-protesta-pp-irregularidades-electorales-melilla/",
+    "resumen": "La Junta Electoral de Zona (JEZ) ha admitido la protesta presentada por el Partido Popular (PP) tras el escrutinio general de las elecciones generales del pasado […]"
+  },
+  {
+    "titulo": "Andrea, ganadera de 28 años: \"Vivo en un pueblo de 36 habitantes. Vivo mi vida, trabajo, tengo amigos, salgo, viajo y tengo vida social\"",
+    "medio": "Trendencias",
+    "fecha": 1796504420.0,
+    "link": "https://www.trendencias.com/trabajo/andrea-ganadera-28-anos-vivo-pueblo-36-habitantes-vivo-mi-vida-trabajo-tengo-amigos-salgo-viajo-tengo-vida-social",
+    "resumen": "Hay un riesgo en idealizar la vida rural como la panacea, porque esto es como la que tiene el pelo rizado y sueña con tenerlo liso y la que lo tiene liso y sueña con tenerlo rizado. Nunca estamos conformes con lo que nos toca vivir. La vida en el campo no es tan perfecta como parece, ya nos lo contó este madrileño que hablaba de las luces y sombras de la vida rural. No es algo que le pase a Andrea, una ganadera de 28 años. En sus redes sociales compartía un vídeo explicando si te mudas a Madrid, Barcelona o Valencia con 28 años se ve como algo normal, pero mudarte a un pueblo pequeño es que te pregunten qué haces allí siendo tan joven, “como si vivir en un pueblo fuera renunciar a vivir”, explica la ganadera. “Tengo 28 años, vivo en un pueblo de 36 habitantes y parece que cada vez que lo cuento tengo que dar explicaciones” alegando que cuando lo dice, “empieza el interrogatorio: pero qué haces aquí y no te aburres, no te sientes sola, qué haces cuando quieres salir de fiesta…”. Vivir en un pueblo también es vivir“Parece que por vivir en un pueblo pequeño tenemos que llevar una vida completamente diferente a los demás”, asegura. La joven no tiene reparos en decir alto y claro que tiene una vida completamente normal para su edad. “Hago lo mismo que tú, vivir mi vida”, asegura. “Trabajo, tengo amigos, salgo, viajo, tengo aficiones, tengo a mis animales y aunque parezca mentira también tengo vida social y no me paso el día contemplando las montañas y mirando las musarañas”. Creemos que la vida en la montaña es hornear pan, dar paseos en soledad y quedarnos horas mirando el fuego de la chimenea, pero no tiene por qué ser así en absoluto. La vida rural es una vida como cualquier otra y la gente que vive en los pueblos tiene aficiones como todo hijo de vecino. Mira Magdalenita, que vive en un pueblo y además de ver crecer a los renacuajos, es una artista y creadora de contenido. O la propia Andrea, que muestra su vida en el pueblo y no parece para nada solitaria, al contrario. La joven tiene clarísimo que en la variedad está el gusto, “No entiendo es por qué aún asociamos vivir en un pueblo con renunciar a cosas porque hay algo que parece que se nos olvida: que vivir en un pueblo no significa tener menos vida significa vivirla de otra manera, porque no todos tenemos que vivir en el mismo sitio para ser felices”. Cuánta razón, querida. Fotos | TikTok Andybu_rural En Trendencias | En Noruega, la importancia de la vida personal es tan grande que salir de trabajar a las 3 es la norma, así que la Generación Z ya sueña con la semana de 4 días En DAP | Marta Sánchez (60 años): “Antes de dormir me tomo unas cucharadas de miel con unos granos de sal. También colágeno y vitaminas C y D cuando las necesito” En Motorpasion | Juan José Ebenezer, mecánico: \"Mi consejo es que cada 100.000 kilómetros o cada 5 años cambies la correa de distribución\" - La noticia Andrea, ganadera de 28 años: \"Vivo en un pueblo de 36 habitantes. Vivo mi vida, trabajo, tengo amigos, salgo, viajo y tengo vida social\" fue publicada originalmente en Trendencias por Anabel Palomares ."
+  },
+  {
+    "titulo": "Irán informa de explosiones e incendios en cinco petroleros que intentaban cruzar el estrecho de Ormuz sin autorización",
+    "medio": "HuffPost",
+    "fecha": 1796504318.0,
+    "link": "https://www.huffingtonpost.es/global/iran-informa-explosiones-e-incendios-cinco-petroleros-intentaban-cruzar-estrecho-ormuz-autorizacion-f202612.html",
+    "resumen": ""
+  },
+  {
+    "titulo": "La Real Sociedad agranda su nubarrón ante el Villarreal y ya encadena cinco derrotas seguidas",
+    "medio": "El País",
+    "fecha": 1796503980.0,
+    "link": "https://elpais.com/deportes/futbol/2026-12-05/la-real-sociedad-agranda-su-nubarron-a-domicilio-ante-el-villarreal.html",
+    "resumen": "La solidez del equipo de Castellón noquea a un rival que ha perdido sus últimos cuatro partidos de Liga más otro en la Europa League"
+  },
+  {
+    "titulo": "Siete migrantes desaparecidos en Canarias tras saltar al agua desde la embarcación para llegar a la costa",
+    "medio": "El País",
+    "fecha": 1796503947.0,
+    "link": "https://elpais.com/espana/2026-12-05/siete-migrantes-desaparecidos-en-canarias-tras-saltar-al-agua-desde-la-embarcacion-para-llegar-a-la-costa.html",
+    "resumen": "Al menos 389 personas han llegado este sábado a las islas a falta del recuento de dos cayucos en El Hierro"
+  },
+  {
+    "titulo": "Del museo al lineal: por qué nos obsesiona visitar supermercados cuando viajamos",
+    "medio": "eldiario.es",
+    "fecha": 1796503909.0,
+    "link": "https://www.eldiario.es/viajes/museo-lineal-obsesiona-visitar-supermercados-viajamos_1_13717914.html",
+    "resumen": "Si los monumentos y galerías nos muestran lo que un país quiere enseñar, en las estanterías de los comercios de alimentación locales se revela su auténtica realidad'Urbanalización' o por qué todos los centros de ciudad parecen el mismo sitio Diría que la primera experiencia que recuerdo con el turismo de supermercado fue en Ámsterdam, en uno de los primeros viajes que hice lejos de la tutela de mis padres. Por cuestiones de extrema necesidad, entré en un establecimiento de una de las cadenas holandesas más conocidas. Acostumbrado al supermercado de mi barrio, la variedad y el exotismo que me encontré allí dentro me dejó completamente estupefacto. Recuerdo especialmente la panadería, quizá porque en aquellos años las panaderías españolas se encontraban en pleno declive con la introducción masiva de las masas congeladas y el pan precocido industrial. Faltaban todavía años para que el público español se familiarizara con términos como “masa madre” o incluso “espelta”. Aquellos bollos holandeses me hicieron respetar mucho más a aquel país, a sus habitantes y, por supuesto, volver a comprarlos cada uno de los días que pasé allí. Hace ya unos cuantos años de esto, y quizá es algo que siempre ha existido, pero sí que es cierto que, en los últimos años, este tipo de turismo de supermercado, o grocery tourism, ha comenzado a generar un interés especial. Así lo piensan también en Traveler, que señalaron esta costumbre como una de las grandes tendencias de viajes para este año 2026. La revista proponía incorporar en los planes de viaje el darse una vuelta por los comercios de alimentación local y sustituir el clásico imán para la nevera con algo comestible. Imaginar otra vida a través de la cesta de la compra Toni, de 40 años y residente en Barcelona, se refiere a este fenómeno, no sin cierto humor, como “turismo para pobres” ya que no hace falta pagar entrada ni abonar una cuenta importante para disfrutar de él. Su interés hacia los supermercados en el extranjero tiene bastante que ver con la imaginación. “Lo primero que hago al llegar a un sitio nuevo es mirar el súper y cuánto cuesta alquilar un piso”, confiesa. “Todo forma parte de un intento por tratar de imaginar cómo sería vivir allí”. Una idea que explica el psicólogo experto en consumo Albert Vinyals Ros, autor de El consumidor tarado. Vinyals sitúa una parte del atractivo de esta tendencia en esa voluntad de muchos viajeros de “intentar sentirnos menos turistas, más viajeros y buscar la autenticidad”. Lo primero que hago al llegar a un sitio nuevo es mirar el súper y cuánto cuesta alquilar un piso. Todo forma parte de un intento por tratar de imaginar cómo sería vivir allí Toni — 40 años Hay también un factor más práctico, según el experto: la proliferación de apartamentos y Airbnb. En esa situación el turista necesita ir a comprar ciertas cosas básicas que no necesitaba cuando mayoritariamente dormía en hoteles y comía en restaurantes. Vamos a comprar para el desayuno y acabamos explorando toda la tienda. Para Montserrat Crespi-Vallbona, profesora de la Universidad de Barcelona especializada en mercados y turismo, “las cadenas de supermercados autóctonas dicen mucho sobre cómo es una población, qué consume, cómo le gusta colocar los productos en sus estanterías, qué tipo de productos le gusta comer, etc”. Igual, pero totalmente diferente Paula, que tiene 31 años y también vive en Barcelona, describe de forma muy detallada el placer que siente al recorrer los pasillos de los súpers foráneos. “Aparte de lo obvio, creo que allí se produce un juego interesante entre lo familiar y lo extraño”, apunta. “Me refiero a marcas que ya conoces pero que no te las esperas encontrar y te hace ilusión. O también que tienen una capa cultural añadida propia de ese sitio: tienen otro diseño, otros sabores, un nombre diferente. Todo eso es muy guay”. Sus zonas favoritas son las conservas, los quesos y las salsas. Las cadenas de supermercados autóctonas dicen mucho sobre cómo es una población, qué consume, qué tipo de productos le gusta comer, etc Montserrat Crespi-Vallbona — profesora de la UB especializada en mercados y turismo En el caso de María, asturiana de 37 años, el pasillo elegido en primer lugar es el de los dulces. Ella es una apasionada de este tipo de productos pero es que, además, sabe que tienen una ventaja como recuerdo. “Las galletas y los bizcochos son muy fáciles de transportar”, apunta. “De mi último viaje a Bucarest volví con cuatro o cinco bizcochos de medio kilo”. Este año también tuvo ocasión de visitar Helsinki donde, precisamente por ir de compras, descubrió la fascinación de los finlandeses con el regaliz. “En concreto con el regaliz salado al que le añaden cloruro amónico y se llama salmiakki. Y está todo lleno de cajas de pastillas de regaliz, chicles, caramelos, helados con ese sabor… ¡Están obsesionados!”. El asunto más revelador de la visita de María (37) a Helsinki fue la obsesión finlandesa con el salmiakki, un regaliz salado: \"Está todo lleno de cajas de pastillas de regaliz, chicles, caramelos, helados con ese sabor...\". Un recuerdo comestible María recuerda que aquellos bizcochos rumanos acabaron en casas de sus amigos y familiares, y fueron todo un éxito. Al psicólogo Albert Vinyals esto no le extraña, que estos regalos triunfen, aparte de que seguramente estaban buenísimos, tiene su explicación. “El souvenir es una de las máximas expresiones del consumo simbólico: consumir algo por lo que significa más que por lo que es. La prueba es que no tenemos souvenirs de los lugares donde vivimos”, detalla. Pero el clásico recuerdo en forma de figurita o imán empieza a estar muy pasado de moda. “Estamos saturados de estos souvenirs, quizá pertenecen a otra generación”, apunta. Por eso defiende que “cualquier producto exótico que descubrimos en otra cultura es un souvenir mucho más representativo que los de la tienda de recuerdos”. Cualquier producto exótico que descubrimos en otra cultura es un souvenir mucho más representativo que los de la tienda de recuerdos Albert Vinyals Ros — psicólogo experto en consumo Lo que cuenta una cesta de la compra Para Montserrat, la gran diferencia entre un museo y un supermercado es que uno nos muestra algo que pertenece al pasado. Sin embargo, “un supermercado o un mercado es el momento, es el ahora, es el aquí”. El súper ofrece “un pulso real de la ciudadanía y de la población de aquel destino”. Eso sí, advierte de que no vale cualquier establecimiento: “Si son de cadenas internacionales, no reflejan absolutamente nada de un país”. Vinyals lo resume de forma parecida: “Un supermercado nos enseña el estilo de vida del día a día, la cotidianidad, y una representación viva de la cultura del lugar”. Eso permite a los viajeros encontrar por sí mismos detalles concretos. A María le llamó la atención en Inglaterra que “hay lineales enteros hasta el techo solo de patatas fritas o chocolatinas”. Toni se fija en “los refrescos, las cervezas, los pescados y las carnes”. Paula, en cambio, fija su atención en cosas que no se comen: “Es muy interesante la propia organización: la colocación de los productos, cómo van vestidos los empleados, cuántos hay, el trato”. Recuerda los 7-Eleven de Tailandia: “Igual hay diez personas en un supermercado muy pequeño [...] es como que tienen esta cosa de lo hacemos todo juntos, aunque no tengamos mucho trabajo. Te habla bastante de cómo son, de cómo se relacionan entre ellos o de cómo entienden el trabajo”. Para algunos, el paraíso se parece mucho a un estante abarrotado de salsas en un supermercado de Singapur. María añade otra pista. “Si ahora me pregunto por qué les gusta tanto a los finlandeses el regaliz, no ha sido porque lo haya visto en un museo”. Y concluye: “Lo que rige una sociedad, lo que te mueve las entrañas, es el papeo”. Del pasillo a la pantalla Respecto a las razones de que esta costumbre haya pasado de rareza a tendencia, Vinyals lo atribuye en gran parte a internet: “Las redes sociales son un amplificador de la realidad”. Y pone un ejemplo sin salir de España: “Me fijaba el otro día que existe un perfil en Instagram que se llama Mercadona Novedades, que tiene más de 700.000 seguidores. ¿Qué quiere decir esto? Que nos encanta. Somos hijos de la sociedad de consumo”. Lo que rige una sociedad, lo que te mueve las entrañas, es el papeo María — 37 El mecanismo, explica, es el de siempre pero con otras herramientas: “Antes copiábamos lo que decía la Lonely Planet y ahora copiamos lo que dice internet y las redes sociales en concreto. Vemos en redes ‘si vas a Japón sobre todo prueba las chucherías que venden en el tal lugar’ y para allá que vamos”. Esto tiene sus consecuencias: “Buscas estas supuestas experiencias únicas, pero al final lo que ocurre es que todo el mundo hace lo mismo. Homogeneizan nuestros comportamientos”. Un efecto que acaba pasando del turista al local. “Buscando conocer el día a día de los habitantes de esta ciudad, acabamos transformando su vida, ya que el comercio tiende a adaptarse a lo que quieren los turistas”, concluye."
+  },
+  {
+    "titulo": "¿Qué se considera un coche fabricado en Europa? Los límites del 'Made in Europe' dividen a la UE y a la industria",
+    "medio": "eldiario.es",
+    "fecha": 1796503909.0,
+    "link": "https://www.eldiario.es/motor/sector_y_mercado/considera-coche-fabricado-europa-limites-made-in-europe-dividen-ue-industria_1_13716777.html",
+    "resumen": "España se alinea con Francia para rechazar la petición de otros países de que los vehículos y los componentes fabricados en otros países aliados como Japón y Corea tengan el mismo trato que los producidos en la UE en la nueva normativa, que también divide a las marcas y los proveedoresLa UE limita las importaciones de coches híbridos chinos, un 18% más baratos que los europeos ¿Qué hace que un coche pueda considerarse fabricado en Europa? ¿Basta con ensamblarlo en una fábrica de la Unión Europea o es necesario que la mayor parte de sus componentes también procedan del continente? ¿Y qué ocurre con las piezas fabricadas en países aliados como Japón, Corea del Sur o Reino Unido? Estas preguntas se han convertido en uno de los principales puntos de división entre los Estados miembros de la UE, que intentan cerrar antes de final de año un acuerdo sobre la futura Ley de Aceleración Industrial (Industrial Accelerator Act), la norma con la que Bruselas pretende dar prioridad a los productos europeos en las contrataciones públicas y las ayudas estatales. La discusión va mucho más allá de una cuestión de etiquetado. La definición de Made in Europe determinará qué vehículos y componentes podrán beneficiarse de los incentivos públicos reservados a la producción europea y, por tanto, qué inversiones, fábricas y proveedores tendrán una posición más favorable en el mercado comunitario. España se ha situado junto a Francia y otros países partidarios de una interpretación más estricta, mientras que otra veintena de Estados apuesta por una fórmula más abierta, que permita incorporar desde el principio a determinados socios comerciales. La presidencia irlandesa del Consejo de la UE prevé presentar una nueva propuesta para intentar acercar posiciones antes de que termine 2026. El debate celebrado entre los ministros de Industria ha evidenciado que las diferencias siguen siendo importantes después de meses de negociaciones y que ninguno de los dos bloques cuenta con margen suficiente para imponer su criterio. La Comisión Europea planteó en marzo que determinados productos utilizados en infraestructuras y construcción, como el acero, el cemento y el aluminio, así como los componentes de vehículos eléctricos que reciban financiación pública, deban cumplir unos requisitos mínimos de fabricación europea. El objetivo es reforzar la industria comunitaria, reducir la dependencia de terceros países y evitar que el dinero público termine impulsando la producción industrial de otras regiones. Sin embargo, Bruselas abrió la puerta a que determinados países considerados socios de confianza pudieran recibir un tratamiento equivalente al de los Estados miembros. Esta posibilidad es precisamente la que ha complicado las negociaciones. España y Francia quieren reservar la preferencia a los 27 La propuesta de compromiso debatida por los ministros contemplaba incluir a países que mantienen acuerdos de libre comercio, unión aduanera o contratación pública con la UE. En el caso concreto de la automoción, planteaba reconocer como europeos los componentes fabricados en Suiza, Reino Unido, Japón y Corea del Sur. España y Francia rechazaron esta fórmula y reclamaron una definición más restrictiva, respaldada también por Italia, Alemania, Grecia, Chipre y Portugal. El secretario de Estado de Industria español en funciones, Jordi García Brustenga, defendió que la preferencia europea debe partir necesariamente de los 27 Estados miembros y que solo posteriormente podría extenderse a otros socios comerciales que cumplan determinados criterios. “Con Corea o Japón tenemos una relación comercial sana, confiable, por tanto, tendrían que tener su lugar en el modelo, pero no en esta primera posición de salvaguarda europea”, explicó García Brustenga. A su juicio, incorporar desde el principio a países geográficamente alejados, aunque sean socios comerciales fiables, restaría utilidad a una política concebida para proteger la capacidad industrial comunitaria. Esta posición contrasta con la de Países Bajos y otros Estados nórdicos y bálticos, además de Bélgica, Rumanía, Austria, República Checa, Eslovaquia, Eslovenia y Croacia. Estos países defienden un enfoque de 'Hecho con Europa', que permita incluir desde el primer momento a determinados socios internacionales. Argumentan que algunas cadenas de suministro no pueden abastecerse exclusivamente dentro de la UE y que excluir a países aliados podría perjudicar la competitividad de los propios fabricantes europeos. “Es importante trabajar estrechamente con países afines como Reino Unido y Japón”, defendió la ministra neerlandesa de Economía y Clima, Heleen Herbert, que también pidió respetar los compromisos comerciales internacionales y reservar las exclusiones para los casos en los que existan evidencias de un trato injusto. La división también refleja el equilibrio político alcanzado entre Francia y Alemania en octubre. París aceptó rebajar sus exigencias en materia de emisiones contaminantes para los automóviles a cambio de que Berlín respaldase una definición más estricta del 'Made in Europe' para el sector. Fabricantes y proveedores tampoco se ponen de acuerdo Las diferencias entre los países europeos se reproducen dentro de la propia industria automovilística. Fabricantes de vehículos y proveedores comparten el objetivo de reforzar la producción industrial europea, pero discrepan sobre el nivel de exigencia que debe establecerse para considerar que un automóvil está realmente fabricado en la UE. La patronal de proveedores CLEPA defiende que la futura legislación establezca un umbral mínimo del 75% de componentes de origen comunitario. Su secretario general, Benjamin Krieger, considera que la norma debe reconocer el valor industrial generado por los fabricantes de piezas y no limitarse al lugar donde se ensambla el vehículo. La organización sostiene que los componentes europeos ya representan hasta el 89% del valor en los híbridos enchufables y el 83% en los eléctricos de batería, por encima del umbral del 70% planteado por la Comisión Europea. Según sus cálculos, cada punto porcentual de contenido europeo por encima de ese nivel equivale a unos 15.000 puestos de trabajo en la industria proveedora. CLEPA reclama, por tanto, que la legislación incentive la fabricación efectiva de componentes en Europa y no permita que un vehículo obtenga la consideración de europeo únicamente por su montaje final en una planta comunitaria. La patronal advierte también de que flexibilizar los requisitos para las flotas podría abrir la puerta a que 610.000 vehículos adicionales fabricados fuera de Europa se beneficiasen cada año de la etiqueta 'Made in Europe'. Los fabricantes de automóviles, representados por ACEA, mantienen una posición más flexible. La asociación considera que el cálculo del contenido europeo no debería limitarse al valor de las piezas adquiridas a proveedores externos, sino incorporar también el trabajo industrial realizado por los propios fabricantes en Europa. En un documento de posición, ACEA reclama que se reconozca el mismo estatus a los vehículos, componentes y baterías fabricados en Reino Unido. Su propuesta de compromiso contempla asimismo incluir Turquía y Marruecos para las operaciones que mantienen en esos países los fabricantes europeos. Asimismo, los fabricantes piden que se tenga en cuenta el valor generado mediante actividades como la investigación y el desarrollo, el software, la ingeniería, la integración de sistemas, las pruebas, la validación y el control de calidad. Su argumento es que un automóvil es mucho más que la suma de sus componentes y que medir exclusivamente el valor de las piezas infravalora la aportación industrial de las fábricas europeas. La patronal propone calcular el contenido local a partir del precio de fábrica del vehículo, excluida la batería para evitar contabilizarla dos veces, y descontar el valor de los materiales procedentes de fuera de la UE y de los países que reciban un tratamiento equivalente. De esta manera, se reconocería tanto el valor de los componentes europeos como el generado directamente por los fabricantes. ACEA también considera necesario establecer plazos más realistas para localizar la producción de baterías y componentes electrónicos. En su opinión, exigir que las celdas de batería sean europeas apenas seis meses después de la entrada en vigor de la norma resulta inviable, dada la situación actual de la industria comunitaria. Por ello, plantea retrasar hasta tres años la exigencia sobre los principales componentes y hasta cinco años los requisitos más amplios de contenido de las baterías. El Reino Unido, en el centro de la disputa Uno de los países que puede verse más afectado por una definición restrictiva es Reino Unido. La salida de la UE no ha acabado con la estrecha integración de sus industrias automovilísticas, que mantienen un intercambio de vehículos y componentes valorado en unos 80.000 millones de euros anuales. La Asociación Europea de Fabricantes de Automóviles (ACEA) y la patronal británica SMMT han reclamado conjuntamente que los vehículos, componentes y baterías fabricados en territorio británico reciban el mismo tratamiento que los comunitarios en la futura legislación industrial. Ambas organizaciones advierten de que excluir al país podría perjudicar tanto a las fábricas británicas como a las cadenas de suministro de los fabricantes europeos. Según un análisis de Oxford Economics citado por las patronales, la producción británica sostiene unos 250.000 empleos y genera 24.000 millones de euros de actividad económica en la UE. La disputa se suma a otro problema comercial que tiene una fecha de aplicación concreta: el 1 de enero de 2027 entrarán en vigor requisitos de origen más estrictos para los vehículos eléctricos e híbridos enchufables comercializados entre ambos territorios. Las patronales calculan que menos de uno de cada cuatro vehículos electrificados intercambiados entre la UE y Reino Unido cumplirá las nuevas condiciones, lo que podría provocar una factura arancelaria cercana a los 1.800 millones de euros durante el próximo ejercicio."
   },
   {
     "titulo": "Chris Hemsworth protege a una periodista cuando un hombre se abalanza sobre ella en plena entrevista",
@@ -42,32 +357,11 @@
     "resumen": "El presidente de la Generalitat y primer secretario del PSC, Salvador Illa, ha abogado por construir una alternativa al posible nuevo Gobierno de PP y Vox […]"
   },
   {
-    "titulo": "El AVE Madrid-Sevilla sigue cerrado sin fecha y Sevilla teme perder un 30% de turistas en el puente",
-    "medio": "Moncloa.com",
-    "fecha": 1796503090.0,
-    "link": "https://www.moncloa.com/2026/12/05/ave-madrid-sevilla-cierre-turismo-andalucia-3481550/",
-    "resumen": "El corredor Madrid-Sevilla sigue parado tras el accidente de Urda: Sevilla cae al 65% de ocupación y el sector teme perder un 30% de turistas en el puente. La entrada El AVE Madrid-Sevilla sigue cerrado sin fecha y Sevilla teme perder un 30% de turistas en el puente aparece primero en Moncloa."
-  },
-  {
-    "titulo": "El Metro de Sevilla refuerza trenes y horarios especiales en Navidad, Nochevieja y la Cabalgata de Reyes",
-    "medio": "Moncloa.com",
-    "fecha": 1796502790.0,
-    "link": "https://www.moncloa.com/2026/12/05/metro-sevilla-navidad-trenes-horarios-3481552/",
-    "resumen": "El Metro de Sevilla refuerza trenes dobles y horarios especiales en Navidad y Año Nuevo, con 25 horas seguidas de servicio el 1 de enero. La entrada El Metro de Sevilla refuerza trenes y horarios especiales en Navidad, Nochevieja y la Cabalgata de Reyes aparece primero en Moncloa."
-  },
-  {
     "titulo": "Sueldazo de la ONCE: comprobar sorteo del sábado 5 de diciembre",
     "medio": "El País",
     "fecha": 1796502555.0,
     "link": "https://elpais.com/sorteos/2026-12-05/sueldazo-de-la-once-comprobar-sorteo-del-sabado-5-de-diciembre.html",
     "resumen": "Los premios del Sueldazo Fin de Semana se componen de 8 categorías de premios, cuya cuantía es fija para cada sorteo"
-  },
-  {
-    "titulo": "Un F-16 de EEUU cae cerca del Estrecho de Ormuz y una lancha dron rescata al piloto",
-    "medio": "Moncloa.com",
-    "fecha": 1796502490.0,
-    "link": "https://www.moncloa.com/2026/12/05/derribo-f16-ormuz-3481556/",
-    "resumen": "El F-16 de EE.UU. cayó junto al Estrecho de Ormuz y su piloto fue rescatado por una lancha dron. Washington no confirma la autoría del derribo. La entrada Un F-16 de EEUU cae cerca del Estrecho de Ormuz y una lancha dron rescata al piloto aparece primero en Moncloa."
   },
   {
     "titulo": "Miguel Ríos no tiene ninguna duda sobre lo que supondrá tener a Vox en el Gobierno: \"Vuelve el franquismo, es 'protofascismo'\"",
@@ -77,46 +371,11 @@
     "resumen": ""
   },
   {
-    "titulo": "El VAR saca los colores a Sánchez Martínez después de pitar un penalti a favor del Barcelona tras una simulación de Adeyemi",
-    "medio": "OK Diario",
-    "fecha": 1796502372.0,
-    "link": "https://okdiario.com/deportes/var-saca-colores-sanchez-martinez-despues-pitar-penalti-favor-del-barcelona-simulacion-adeyemi-21351294",
-    "resumen": "El Barcelona buscaba ante el Celta de Vigo irse a nueve puntos del Real Madrid y a los cinco minutos de juego estuvo a punto de poder hacerlo. Porque Sánchez Martínez no dudó en señalar un penalti de Marcos Alonso cuando, intentando proteger el balón que acababa de ganar, tocó en el pecho a Adeyemi. … Continuar leyendo \"El VAR saca los colores a Sánchez Martínez después de pitar un penalti a favor del Barcelona tras una simulación de Adeyemi\""
-  },
-  {
-    "titulo": "Detenido en el aeropuerto de Madrid el líder de Revuelta, antigua rama juvenil de Vox",
-    "medio": "eldiario.es",
-    "fecha": 1796502300.0,
-    "link": "https://www.eldiario.es/castilla-y-leon/politica/detenido-aeropuerto-barajas-lider-revuelta-antigua-rama-juvenil-cercana-vox_1_13719532.html",
-    "resumen": "Pablo González Gasca quedó en libertad poco después de informarle de su situación judicial por un juicio que se celebró sin él tras haber intentado entregarle una citación varias vecesVox conocía las presuntas irregularidades de Revuelta sobre donaciones para la dana: “No podemos funcionar así” El líder de Revuelta, organización juvenil que nació próxima a Vox, Pablo González Gasca, ha sido detenido en el aeropuerto de Madrid-Barajas para su traslado a dependencias judiciales, según han informado este sábado fuentes de esa formación. Según ha podido saber elDiario.es, González Gasca iba a volar a Macedonia del Norte cuando ha sido detenido por orden de un juzgado de Burgos, ya que se le intentó notificar varias veces una citación judicial en la vivienda en la que consta como empadronado en esa provincia, pese a que reside en Madrid. El juicio se celebró sin su asistencia. Tras ser trasladado a comisaría para informarle de su situación judicial, ha quedado en libertad. En un comunicado difundido en redes sociales, la organización ultraderechista Revuelta ha censurado que la detención de su líder ha obedecido a “hechos que están relacionados con el ejercicio de su activismo identitario y por su lucha por la remigración”, sin que hayan trascendido aún los delitos que se le achacan. Revuelta ha considerado que el arresto va “contra el ejercicio de la libertad de expresión y la participación política” de González Gasca, a quien ha manifestado su “absoluto respaldo”, y ha exigido “el pleno respeto de sus derechos y garantías constitucionales”. Posteriormente, desde otra cuenta vinculada a Revuelta, Hérqles, se ha informado de la puesta en libertad del líder de la organización “tras ser detenido durante más 24 horas de forma presuntamente irregular”. Asegura además que “el acta de detención no recoge los hechos delictivos atribuidos al detenido, su calificación penal ni los indicios que justificarían su participación en los mismos”. La misma fuente afirma hay dudas “sobre el cumplimiento del artículo 17.3 de la Constitución Española y del artículo 520 de la Ley de Enjuiciamiento Criminal, que garantizan el derecho del detenido a ser informado de los hechos que se le atribuyen y de los motivos de su privación de libertad”. El juzgado de guardia de Madrid ha acordado su puesta en libertad y su comparecencia ante el órgano judicial de Burgos la próxima semana, añaden. Plantean además que se dictase una orden de detención y no una citación, cuando precisamente la dificultad para localizar González Gasca y entregar esa citación es lo que ha provocado la orden de detención. Desde Revuelta han insisten en que se trata de una detención por motivos políticos y la achacan a una denuncia instrumental, resaltando el carácter irregular de la misma, y la vinculan a «persecuciones políticas» previas como la impulsada por el PSOE en el marco de las protestas de Ferraz en 2023. Aunque Revuelta no ha tenido nunca vínculo orgánico con Vox, varios de sus miembros sí que han tenido lazos laborales con el partido, entre ellos el propio González Gasca, que fue su responsable de marketing digital y en 2019 concurrió en las listas de esta formación al Ayuntamiento de Burgos. Sin embargo, en diciembre de 2025 Vox denunció a la organización juvenil por desviar supuestamente fondos recaudados para ayudar a los damnificados por la dana y por irregularidades en su gestión económica y funcionamiento."
-  },
-  {
     "titulo": "Muere el piloto de una avioneta tras despegar del aeródromo oscense de Benabarre",
     "medio": "El País",
     "fecha": 1796502247.0,
     "link": "https://elpais.com/espana/2026-12-05/muere-el-piloto-de-una-avioneta-tras-despegar-del-aerodromo-oscense-de-benabarre.html",
     "resumen": "La zona presentaba niebla densa y la Guardia Civil ha precisado del uso de drones para localizar el aparato"
-  },
-  {
-    "titulo": "Malí abate al menos 35 yihadistas en tres días de operaciones con el Africa Corps ruso",
-    "medio": "Moncloa.com",
-    "fecha": 1796502190.0,
-    "link": "https://www.moncloa.com/2026/12/05/africa-corps-mali-35-yihadistas-3481558/",
-    "resumen": "El Africa Corps ruso y Malí elevan a 35 los yihadistas abatidos en tres días, una cifra de parte que ninguna fuente independiente ha verificado. La entrada Malí abate al menos 35 yihadistas en tres días de operaciones con el Africa Corps ruso aparece primero en Moncloa."
-  },
-  {
-    "titulo": "Moscú advierte del ‘punto de no retorno’ tras admitir Trump que EEUU ya tiene armas espaciales en órbita",
-    "medio": "Moncloa.com",
-    "fecha": 1796501890.0,
-    "link": "https://www.moncloa.com/2026/12/05/armas-espaciales-eeuu-moscu-orbita-3481561/",
-    "resumen": "Trump confirma que EEUU tiene armas espaciales en órbita y Moscú habla de 'punto de no retorno'. La carrera armamentística ya no tiene atmósfera. La entrada Moscú advierte del ‘punto de no retorno’ tras admitir Trump que EEUU ya tiene armas espaciales en órbita aparece primero en Moncloa."
-  },
-  {
-    "titulo": "AVA-ASAJA denuncia ante Bruselas la venta a pérdidas de cítricos: las ofertas de Lidl y Aldi que quiere sancionar",
-    "medio": "Moncloa.com",
-    "fecha": 1796501590.0,
-    "link": "https://www.moncloa.com/2026/12/05/venta-perdidas-citricos-ava-asaja-3481565/",
-    "resumen": "AVA-ASAJA denuncia ante la AICA y Bruselas las ofertas de Lidl, Aldi y Edeka con naranjas y mandarinas españolas por presunta venta a pérdidas. La entrada AVA-ASAJA denuncia ante Bruselas la venta a pérdidas de cítricos: las ofertas de Lidl y Aldi que quiere sancionar aparece primero en Moncloa."
   },
   {
     "titulo": "Lula insiste en su ultimátum al Mercosur y avisa: no le faltará «firmeza» al defender sus intereses",
@@ -126,39 +385,11 @@
     "resumen": "El presidente brasileño, Luiz Inácio Lula da Silva, insistió este sábado en su ultimátum a sus socios del Mercosur y aseguró que «Brasil no se quedará […]"
   },
   {
-    "titulo": "Un incendio en un hotel de 100 metros de altura en Alicante provoca su desalojo sin víctimas",
-    "medio": "OK Diario",
-    "fecha": 1796501038.0,
-    "link": "https://okdiario.com/comunidad-valenciana/incendio-hotel-100-metros-altura-alicante-provoca-desalojo-sin-victimas-21349659",
-    "resumen": "El hotel Gran Sol de Alicante es un gigante de 100 metros de altura y 31 plantas construido entre los años 1961 y 1960 en el centro de Alicante, en la Rambla Médez Núñez y a apenas 30 metros de la Explanada de España. Este sábado, se ha producido un incendio en la campana extractora … Continuar leyendo \"Un incendio en un hotel de 100 metros de altura en Alicante provoca su desalojo sin víctimas\""
-  },
-  {
-    "titulo": "Cuándo es el Atlético de Madrid – Real Betis: horario y canal de televisión para ver el partido de la Liga gratis en vivo online y en directo",
-    "medio": "OK Diario",
-    "fecha": 1796500808.0,
-    "link": "https://okdiario.com/deportes/cuando-atletico-madrid-real-betis-horario-canal-television-ver-partido-liga-gratis-vivo-online-directo-21349043",
-    "resumen": "El Atlético de Madrid quiere volver a la senda de la victoria tras el tropiezo en el Spotify Camp Nou ante el Barça el pasado miércoles. Los de Simeone reciben en el Metropolitano al Betis, equipo fijo en la pelea por la Champions League, en uno de los duelos estelares de la jornada 15. Los … Continuar leyendo \"Cuándo es el Atlético de Madrid – Real Betis: horario y canal de televisión para ver el partido de la Liga gratis en vivo online y en directo\""
-  },
-  {
-    "titulo": "EEUU fusila al militar yihadista Nidal Hasan, autor de la matanza de 13 personas en una base de Texas en 2009",
-    "medio": "OK Diario",
-    "fecha": 1796500284.0,
-    "link": "https://okdiario.com/internacional/eeuu-fusila-militar-yihadista-nidal-hasan-autor-matanza-13-personas-base-texas-21351199",
-    "resumen": "Diecisiete años después de la matanza de Fort Hood, Nidal Malik Hasan ha regresado a la base militar de Texas donde asesinó a 13 personas. Allí, un pelotón de fusilamiento ha ejecutado este sábado la sentencia de muerte impuesta al expsiquiatra del Ejército estadounidense. El Ejército de Estados Unidos ha confirmado la ejecución, llevada a … Continuar leyendo \"EEUU fusila al militar yihadista Nidal Hasan, autor de la matanza de 13 personas en una base de Texas en 2009\""
-  },
-  {
     "titulo": "Comprobar Bonoloto hoy: resultado del sábado 5 de diciembre y números premiados",
     "medio": "HuffPost",
     "fecha": 1796500117.0,
     "link": "https://www.huffingtonpost.es/loterias/comprobar-bonoloto-hoy-resultado-sabado-5-diciembre-numeros-premiados-f202612.html",
     "resumen": ""
-  },
-  {
-    "titulo": "EEUU fusila a Nidal Hasan, el responsable de la matanza de Fort Hood",
-    "medio": "El Mundo",
-    "fecha": 1796500091.0,
-    "link": "https://www.elmundo.es/internacional/2026/12/05/6b1468adfdddffc3248b459b.html",
-    "resumen": "Es la primera ejecución militar desde 1961 y el Hasan es el primer militar ejecutado por un pelotón de fusilamiento desde 1945, tras matar a 13 compañeros y herir a otras 31 personas en 2009 Leer"
   },
   {
     "titulo": "Nidal Hasan es ejecutado en el primer fusilamiento militar en EEUU desde hace 65 años",
@@ -175,13 +406,6 @@
     "resumen": "El Villarreal CF ha batido en casa por 3-1 a la Real Sociedad en la jornada 15 de LaLiga EA Sports, durante un sábado donde el Deportivo de A Coruña, tras vencer por 1-2 al Racing de Santander, y el Rayo Vallecano, con su triunfo por 2-1 ante el Levante UD, se han asentado en la zona media de la tabla clasificatoria."
   },
   {
-    "titulo": "EEUU fusila a Nidal Hasan, autor de la matanza de Fort Hood que dejó 13 muertos en 2009",
-    "medio": "The Objective",
-    "fecha": 1796499447.0,
-    "link": "https://theobjective.com/internacional/2026-12-05/eeuu-fusila-nidal-hasan-matanza-fort-hood/",
-    "resumen": "El Ejército de Estados Unidos ha ejecutado este sábado por fusilamiento a Nidal Malik Hasan, el antiguo comandante y psiquiatra militar condenado a muerte por asesinar […]"
-  },
-  {
     "titulo": "Muere un piloto al estrellarse su avioneta en el aeródromo de Benabarre (Huesca)",
     "medio": "eldiario.es",
     "fecha": 1796499161.0,
@@ -189,94 +413,24 @@
     "resumen": "La intensa niebla ha dificultado las labores de búsqueda durante más de tres horas, hasta que un dron de la Guardia Civil ha permitido localizar la aeronave siniestradaAragón contratará dos helicópteros medicalizados y no concreta cuándo recuperará el servicio de emergencias El piloto de una avioneta ha fallecido este sábado en un accidente aéreo ocurrido en las proximidades del aeródromo de Benabarre, en la comarca de La Ribagorza (Huesca). La aeronave, en la que viajaba una única persona, ha sido localizada a las 16.35 horas después de varias horas de búsqueda condicionadas por la intensa niebla que cubría la zona. El aviso se ha recibido a las 13.13 horas a través del servicio de emergencias 112, después de que personal del aeródromo escuchara un fuerte estruendo poco después del despegue de una avioneta. Las primeras informaciones apuntaban a que el aparato podría haberse accidentado tras iniciar el vuelo, aunque todavía no se han esclarecido las circunstancias exactas del siniestro. La niebla ha complicado desde el primer momento las labores de localización. Los trabajadores de las instalaciones no conseguían encontrar la aeronave ni contactar con el piloto, por lo que se ha movilizado un dispositivo de búsqueda en el que han participado distintos efectivos de la Guardia Civil. El despliegue ha contado con el Equipo de Drones de la Comandancia de Huesca, patrullas de Seguridad Ciudadana de la 2.ª Compañía de Barbastro y de la 3.ª Compañía de Graus, además del Grupo Especial de Actividades Subacuáticas (GEAS) de Huesca. Finalmente, han sido las imágenes captadas por uno de los drones las que han permitido localizar la avioneta accidentada, pese a las dificultades de visibilidad. Una vez encontrado el aparato, hasta el lugar se han desplazado los efectivos terrestres, los Bomberos de la Diputación Provincial de Huesca y los servicios médicos. Los equipos de emergencia han confirmado el fallecimiento del piloto, único ocupante de la aeronave. La Unidad Orgánica de Policía Judicial de la Comandancia de Huesca se ha hecho cargo de la investigación para determinar las causas del accidente. Entre las cuestiones que deberán aclararse figuran las condiciones meteorológicas existentes en el momento del vuelo y las circunstancias en las que se produjo el siniestro, ya que las primeras informaciones no permiten precisar si la avioneta se estrelló después de despegar o durante la propia maniobra de salida. El aeródromo de Benabarre se encuentra a unos diez kilómetros al sur del casco urbano. Las instalaciones son propiedad del Ayuntamiento, aunque su gestión corresponde a una escuela de vuelo. Dedicado a la aviación recreativa y deportiva, cuenta con una pista de 800 metros de longitud y 18 de anchura."
   },
   {
-    "titulo": "Pablo Chiapella, actor de 50 años: «Antes de dormir me tomo una cucharada sopera de aceite. Me ayuda a hacer una mejor digestión y regula el colesterol»",
-    "medio": "OK Diario",
-    "fecha": 1796499006.0,
-    "link": "https://okdiario.com/cool/famosos/pablo-chiapella-actor-50-anos-antes-dormir-tomo-cucharada-sopera-aceite-ayuda-hacer-mejor-digestion-regula-colesterol-21345948",
-    "resumen": "Pablo Chiapella tiene una costumbre antes de irse a dormir que ha llamado la atención de sus seguidores. El actor, conocido por interpretar a Amador Rivas en La que se avecina, asegura que toma una cucharada sopera de aceite de oliva cada noche para cuidar su organismo. Según explicó en una de sus visitas a … Continuar leyendo \"Pablo Chiapella, actor de 50 años: «Antes de dormir me tomo una cucharada sopera de aceite. Me ayuda a hacer una mejor digestión y regula el colesterol»\""
-  },
-  {
-    "titulo": "Barcelona - Celta de Vigo, fútbol hoy en directo: resultado, goleadores y estadísticas en vivo del partido de La Liga",
-    "medio": "El Español",
-    "fecha": 1796499000.0,
-    "link": "https://www.elespanol.com/deportes/20261205/barcelona-celta-vigo-futbol-hoy-directo-resultado-goleadores-estadisticas-vivo-partido-liga/1003744485268_22.html",
-    "resumen": "El líder Barcelona recibe a un necesitado Celta de Vigo en La Liga con la misión de mantener su paso firme en lo alto de la tabla ante un conjunto gallego que busca cortar su mala racha y reaccionar en un escenario de máxima exigencia."
-  },
-  {
     "titulo": "El Ejército de EEUU fusila al yihadista Nidal Hasan, autor de la masacre de la base de Fort Hood",
     "medio": "El Español",
     "fecha": 1796498991.0,
     "link": "https://www.elespanol.com/mundo/america/eeuu/20261205/ejercito-eeuu-fusila-yihadista-nidal-hasan-autor-masacre-base-fort-hood/1003744485459_0.html",
-    "resumen": ""
+    "resumen": "El pelotón estaba compuesto por 14 soldados, cuatro con munición real, nueve con munición de fogueo y un oficial al mando.Más información: El Tribunal Supremo de EEUU autoriza la ejecución por el fusilamiento del autor de la matanza en una base de Texas"
   },
   {
-    "titulo": "El Ejército de EE.UU. ejecuta a Nidal Hasan en el primer fusilamiento militar desde la Segunda Guerra Mundial",
-    "medio": "La Vanguardia",
-    "fecha": 1796498893.0,
-    "link": "https://www.lavanguardia.com/internacional/20261205/11701822/ejercito-ee-uu-ejecuta-nidal-hasan-primer-peloton-fusilamiento-militar-segunda-guerra-mundial.html",
-    "resumen": "Hasan fue el autor del tiroteo masivo de la base militar de Fort Hood (Texas), donde mató a 13 personas e hirió a otras 32 en el 2009"
-  },
-  {
-    "titulo": "Raúl sigue sin ganar con el Real Oviedo: otra derrota y ninguna victoria en cuatro partidos",
-    "medio": "OK Diario",
-    "fecha": 1796498680.0,
-    "link": "https://okdiario.com/deportes/raul-sigue-sin-ganar-real-oviedo-otra-derrota-ninguna-victoria-cuatro-partidos-21351101",
-    "resumen": "Raúl González sigue sin ganar un partido con el Real Oviedo. Ya van cuatro y son tres derrotas y un empate. El equipo asturiano no arranca con el ex entrenador del Real Madrid Castilla y entra en una crisis a pesar de cambiar de técnico hace tan sólo cuatro semanas. Este sábado, el Real Oviedo … Continuar leyendo \"Raúl sigue sin ganar con el Real Oviedo: otra derrota y ninguna victoria en cuatro partidos\""
-  },
-  {
-    "titulo": "Moscardo tiene roto el ligamento cruzado anterior y se pierde la temporada",
-    "medio": "La Vanguardia",
-    "fecha": 1796498655.0,
-    "link": "https://www.lavanguardia.com/deportes/rcde-espanyol/20261205/11701819/moscardo-roto-ligamento-cruzado-anterior-pierde-temporada.html",
-    "resumen": "El centrocampista brasileño se lesionó de gravedad en Mendizorroza"
-  },
-  {
-    "titulo": "Meloni reúne a Le Pen y Abascal para exportar su modelo político al resto de Europa",
-    "medio": "El Mundo",
-    "fecha": 1796498552.0,
-    "link": "https://www.elmundo.es/internacional/2026/12/05/6b145e1bfc6c839f1e8b45bd.html",
-    "resumen": "La primera ministra italiana inaugura el congreso anual de su partido con la vista puesta en las elecciones de 2027 arremetiendo contra la política migratoria de Sánchez Leer"
-  },
-  {
-    "titulo": "Jornada 15 de la Liga: resumen de todos los partidos",
-    "medio": "OK Diario",
-    "fecha": 1796498551.0,
-    "link": "https://okdiario.com/deportes/resumen-resultados-jornada-liga-ea-sports-19187329",
-    "resumen": "La jornada 15 de la Liga vuelve a dejar grandes partidos en el campeonato español. Con Barcelona, Real Madrid y Atlético disputándose el título, hay muchas cosas en juego. Son diez encuentros los que se disputan desde el viernes al lunes en una nueva jornada de la Liga. Estos son los partidos de la jornada … Continuar leyendo \"Jornada 15 de la Liga: resumen de todos los partidos\""
-  },
-  {
-    "titulo": "Un Comité Federal del PSOE de tregua",
-    "medio": "El País",
-    "fecha": 1796498462.0,
-    "link": "https://elpais.com/videos/2026-12-05/un-comite-federal-del-psoe-de-tregua.html",
-    "resumen": "El partido ha aprobado por unanimidad la gestora que estará dirigida por Francina Armengol hasta la elección del relevo de Sánchez"
+    "titulo": "El Ejército de EEUU ejecuta a Nidal Hasan en el primer fusilamiento militar desde la Segunda Guerra Mundial por el tiroteo de Fort Hood",
+    "medio": "eldiario.es",
+    "fecha": 1796498620.0,
+    "link": "https://www.eldiario.es/internacional/ejercito-eeuu-ejecuta-nidal-hasan-primer-fusilamiento-militar-segunda-guerra-mundial-tiroteo-fort-hood_1_13719468.html",
+    "resumen": "Hasan fue el autor del tiroteo en la base militar de Fort Hood (Texas) en el que murieron 13 personas en 2009, e inicialmente estaba previsto que la ejecución se retransmitiera en directo El Ejército de los Estados Unidos ha ejecutado este sábado al excomandante Nidal Hasan por medio de un pelotón de fusilamiento en Fort Hood, la misma base militar donde, en 2009, acabó con la vida de 13 personas durante un ataque contra soldados que se preparaban para ser desplegados. De acuerdo con el Ejército de EEUU, la Brigada de Correccionales ha llevado a cabo la ejecución de Hasan, de 56 años y residente del condado de Arlington, Virginia. Hasan fue declarado muerto a las 13.17 horas (hora estándar del centro, CST; 20.17, hora peninsular española). El pelotón de fusilamiento estaba compuesto por 14 soldados, cuatro miembros con munición real, nueve con munición de fogueo y un oficial al mando, entre los cuales se encontraba una mujer. Los miembros del pelotón de fusilamiento se ofrecieron como voluntarios para desempeñar esta función. Cada uno de ellos estaba equipado con un fusil M110 SASS de Knights Armament con cañón de 20 pulgadas, cargado con munición frangible de calibre 7,62 x 51 mm y 110 grains, informa el Ejército. Según el protocolo, tras colocar al recluso condenado en una silla de ejecución, el comandante de los Cuarteles Disciplinarios de los Estados Unidos (United States Disciplinary Barracks) dio lectura a los cargos que pesaban contra él, ordenó que se le cubriera la cabeza con una capucha y dio la orden de ejecución al pelotón de fusilamiento. La ejecución fue presenciada por personal militar autorizado, representantes legales, 55 víctimas y familiares, así como por miembros designados de los medios de comunicación, tal como estipula el reglamento del Ejército. Testigos de los medios de comunicación señalaron que Hasan no habló y que tenía lo que parecía ser una gasa cerca de la boca. Hasan estaba sujeto a una silla en un espacio exterior cerrado, donde habitualmente se aparcan vehículos. Llevaba puesto un mono de color rojo burdeos y tenía la cabeza cubierta por una capucha. Lucas Tomlinson, de Fox News, y Phil Stewart, de Reuters, afirmaron en una comparecencia ante la prensa que el cuerpo de Hasan apenas se movió cuando fue alcanzado por las balas. Hasan fue un “asesino despiadado”, declaró Trump el sábado en una publicación en redes sociales. “Tanto dolor y sufrimiento; tantas familias destrozadas por las acciones monstruosas de este terrorista”, dijo Trump: “Bajo mi liderazgo, Estados Unidos nunca será un refugio seguro para los terroristas que asesinan brutalmente y atacan a estadounidenses inocentes”. Truth Social de Trump sobre el fusilamiento de Nidal Hasan. Algunos soldados en Fort Hood recibieron instrucciones de grabar desde varios ángulos la ejecución de Hasan. El material estaba destinado a los archivos del Departamento de Defensa, con la posibilidad de que fuera publicado posteriormente en redes sociales. Varias fuentes informaron a CBS News que las imágenes serían editadas y enviadas al Pentágono poco después de la ejecución de Hasan para que el secretario de Defensa, Pete Hegseth, y otros responsables del Departamento puedan difundirlas si así lo deciden. Tiroteo en Fort Hood El 5 de noviembre de 2009, Hasan entró en un edificio lleno de soldados desarmados que esperaban su despliegue. Gritó “¡Allahu akbar!” —“¡Dios es grande!” en árabe— y abrió fuego. El psiquiatra del Ejército, quien pronto iba a ser enviado a Afganistán, declaró que su intención era evitar la muerte de más musulmanes en aquel lugar. Su ejecución, la primera llevada a cabo por el ejército desde 1961 y la única mediante un pelotón de fusilamiento millitar desde 1945, fue presenciada por unas 55 personas, entre ellas familiares de las víctimas y algunos de los cerca de 30 heridos en el ataque. El secretario de Defensa, Pete Hegseth, había manifestado inicialmente su intención de transmitir la ejecución de Hasan en directo, pero el presidente de EEUU, Donald Trump, canceló el plan tras las críticas recibidas por parte de republicanos, demócratas y grupos religiosos. En una sesión con periodistas celebrada este sábado por la mañana en Fort Hood, el coronel del Ejército Joey Payton no respondió a preguntas sobre cómo estaba pasando Hasan sus últimas horas ni ofreció otros detalles. Los investigadores señalaron que Hasan contaba con 400 cartuchos de munición, había aprendido a recargar su arma con rapidez y había reconocido previamente el edificio de Fort Hood donde llevó a cabo su ataque. Todas las víctimas mortales, salvo una, eran personal militar. Durante su juicio militar, en el que se enfrentaba a la pena de muerte, Hasan ejerció su propia defensa, aunque apenas presentó argumentos a su favor. Afirmó que intentaba proteger a los musulmanes tratando de impedir el despliegue de tropas estadounidenses en Afganistán, país donde, según él, Estados Unidos libraba “una guerra ilegal”. La Fiscalía destacó que nadie en el edificio estaba armado y que Hasan disparó a varias personas por la espalda mientras huían, o bien volvió a dispararles una vez que ya habían caído al suelo. Hasan solicitó nuevamente al Tribunal Supremo que detuviera la ejecución. Los abogados de Hasan presentaron varios recursos legales de última hora con la esperanza de paralizar la ejecución. Este viernes, el Supremo rechazó uno de esos intentos. Posteriormente, un juez federal en Kansas denegó otra solicitud de suspensión de emergencia, y el Tribunal de Apelaciones del Décimo Circuito desestimó una apelación contra dicha decisión a primera hora del sábado. Los abogados de Hasan también recurrieron esa resolución ante el Supremo aproximadamente tres horas antes de la hora programada para la ejecución, pero el tribunal volvió a rechazar la petición."
   },
   {
     "titulo": "Rescatan a 523 migrantes en nueve embarcaciones en Canarias y buscan a siete desaparecidos",
     "medio": "HuffPost",
     "fecha": 1796498338.0,
     "link": "https://www.huffingtonpost.es/sociedad/rescatan-523-migrantes-nueve-embarcaciones-canarias-buscan-siete-desaparecidos-f202612.html",
-    "resumen": ""
-  },
-  {
-    "titulo": "La figura de Fotyen Tesfay para borrar la sombra del dopaje en el maratón de Valencia",
-    "medio": "El País",
-    "fecha": 1796498146.0,
-    "link": "https://elpais.com/deportes/2026-12-05/la-figura-de-fotyen-tesfay-para-borrar-la-sombra-del-dopaje-en-el-maraton-de-valencia.html",
-    "resumen": "La atleta etíope aspira a romper el récord del mundo de la prueba en poder de una atleta keniana suspendida tres años"
-  },
-  {
-    "titulo": "Los hinchas del Manchester United intentan boicotear el partido de Premier League",
-    "medio": "El País",
-    "fecha": 1796497711.0,
-    "link": "https://elpais.com/deportes/futbol/2026-12-05/los-hinchas-del-manchester-united-intentan-boicotear-el-partido-de-premier-league.html",
-    "resumen": "El equipo de Pochettino se impone al Coventry (3-1) tras una manifestación que retrasa dos horas el inicio del encuentro"
-  },
-  {
-    "titulo": "Barcelona 1 - 0 Celta de Vigo, en directo hoy: sigue el partido de LaLiga EA Sports minuto a minuto",
-    "medio": "Europa Press",
-    "fecha": 1796497234.0,
-    "link": "https://www.europapress.es/deportes/partidos-en-directo/noticia-barcelona-celta-vigo-directo-hoy-sigue-partido-laliga-ea-sports-minuto-minuto-20261205200034.html",
     "resumen": ""
   },
   {
@@ -315,13 +469,6 @@
     "resumen": "El ministro de Exteriores iraní, Abás Araqchí, afirmó este sábado que Irán quiere poner fin a la guerra con Estados Unidos «de forma permanente», al tiempo […]"
   },
   {
-    "titulo": "Los barones quieren más peso en el nuevo PSOE post Sánchez tras sus años de concentración de poder",
-    "medio": "El Mundo",
-    "fecha": 1796497014.0,
-    "link": "https://www.elmundo.es/espana/2026/12/05/6b13d6b1fc6c83ce628b4596.html",
-    "resumen": "Las federaciones socialistas abren una etapa de consenso bajo la dirección provisional de Armengol y exigen reactivar el debate interno más allá de Ferraz para recuperar músculo municipal y autonómico Leer"
-  },
-  {
     "titulo": "Nidal Hasan es fusilado en Fort Hood tras dar el Supremo de EEUU luz verde a la ejecución",
     "medio": "HuffPost",
     "fecha": 1796496911.0,
@@ -343,20 +490,6 @@
     "resumen": "Los agresores llevaban camisas y pancartas rojas y portaban carteles contra la líder opositora.Más información: Edmundo González regresa a Venezuela tras dos años exiliado para impulsar junto a Machado la convocatoria de elecciones"
   },
   {
-    "titulo": "Eder Sarabia, una revolución cada día",
-    "medio": "La Vanguardia",
-    "fecha": 1796496427.0,
-    "link": "https://www.lavanguardia.com/deportes/rcde-espanyol/20261205/11701804/eder-sarabia-revolucion-cada-dia-espanyol.html",
-    "resumen": "El técnico demuestra que la plantilla perica se adapta a un fútbol dominador: sigue invicto y 19 jugadores han sido titulares ya"
-  },
-  {
-    "titulo": "Un grupo insurgente baluchí mata a ocho personas y toma decenas de rehenes en una mina en Pakistán",
-    "medio": "El País",
-    "fecha": 1796496402.0,
-    "link": "https://elpais.com/internacional/2026-12-05/un-grupo-insurgente-baluchi-mata-a-cinco-personas-y-toma-decenas-de-rehenes-en-una-mina-en-pakistan.html",
-    "resumen": "Las fuerzas de seguridad han rescatado a más de 950 personas en un operativo en el que los siete atacantes han sido abatidos y un soldado ha perdido la vida"
-  },
-  {
     "titulo": "Continúan los trabajos de estabilización del Med Emre en el puerto de Cartagena antes de extraer el combustible",
     "medio": "eldiario.es",
     "fecha": 1796495921.0,
@@ -371,46 +504,11 @@
     "resumen": "Beat the Predictor, de EvvyTools, es un juego de Piedra, papel, tijeras en el que el ordenador decide qué sacar antes de que pulses el botón. Para adivinar tu jugada, combina nueve modelos de predicción que se fijan en tus últimas cuatro jugadas o en lo que haces después de ganar, perder o empatar. En teoría, debería ser un juego muy aleatorio. Matemáticamente, el humano debería ganar el 33% de las veces, el ordenador otro 33% y el 33% restante debería quedar en empate. Pero como verás, el «predictor» es un listillo. El porcentaje de aciertos aparece indicado tras cada jugada, y puedes ver cómo va la cosa. A partir de que juegues 30 rondas, la web calcula qué probabilidad tendría el algoritmo de haber ganado tantas veces por puro azar. ¿Está aprendiendo sobre ti algo que tú mismo desconoces? Lo divertido es intentar despistar al algoritmo a base de no pensarlo mucho, justo cuando al programa le conviene que pienses demasiado. Si la cosa se pone fea, siempre puedes sacar un dado y asignar dos caras a cada jugada. Piedra, papel, tijeras… y que piense el dado. Relacionados: Piedra, papel, tijeras contra un ordenador Cómo ganar a Piedra, Papel, Tijeras (científicamente hablando) Cómo ganar siempre a «piedra, papel, tijeras» Nuestra pésima capacidad para generar aleatoriedad Las ratas que utilizaban estrategias aleatorias en juegos Avances en teoría de juegos: expertos resuelven el Póker Texas Hold En Internet nadie sabe que eres un bot Un tres en raya probabilístico RPS-101: la versión avanzada de «Piedra, papel, tijeras» # Enlace permanente"
   },
   {
-    "titulo": "Cunha y Fernandes alivian el enfado en el Manchester United",
-    "medio": "La Vanguardia",
-    "fecha": 1796495688.0,
-    "link": "https://www.lavanguardia.com/deportes/futbol/20261205/11701787/cunha-fernandes-alivian-enfado-manchester-united.html",
-    "resumen": "La bronca de los aficionados en Carrington, donde bloquearon la salida del equipo, retrasó una hora y media el partido, que se saldó con triunfo de los 'red devils' gracias a los goles del brasileño y el portugués"
-  },
-  {
-    "titulo": "Detenido el líder de Revuelta, el grupo juvenil que estuvo vinculado a Vox y acusado de quedarse donativos para la dana",
+    "titulo": "En libertad el líder de Revuelta, el grupo juvenil que estuvo vinculado a Vox y acusado de quedarse donativos para la dana",
     "medio": "El Español",
     "fecha": 1796495543.0,
     "link": "https://www.elespanol.com/espana/20261205/detenido-lider-revuelta-antigua-rama-juvenil-cercana-vox-aeropuerto-madrid-barajas/1003744485431_0.html",
-    "resumen": "La organización juvenil cree que el arresto va \"contra el ejercicio de la libertad de expresión y la participación política\" de Pablo González Gasca.Más información: Archivada la denuncia de dos miembros de Vox que acusó a la asociación juvenil Revuelta de quedarse donativos para la dana"
-  },
-  {
-    "titulo": "FC Barcelona - Celta: Flick da descanso a Raphinha y Pedri, y recupera a Fermín (21.00 h)",
-    "medio": "La Vanguardia",
-    "fecha": 1796495406.0,
-    "link": "https://www.lavanguardia.com/deportes/futbol/20261205/11701746/barcelona-celta-laliga-ea-sports-partido-futbol-hoy-en-directo.html",
-    "resumen": ""
-  },
-  {
-    "titulo": "Muere un piloto de 60 años en una avioneta tras sufrir un accidente en el aeródromo de Benabarre, Huesca",
-    "medio": "El Español",
-    "fecha": 1796495258.0,
-    "link": "https://www.elespanol.com/aragon/actualidad/20261205/fallece-piloto-avioneta-sufrir-accidente-aerodromo-benabarre-huesca/1003744485428_0.html",
-    "resumen": "La Guardia Civil ha localizado la avioneta a las 16:35 horas con ayuda de un dron.Más información: Accidente entre un motorista y un turismo en la plaza de Aragón de Zaragoza: el herido ha sido trasladado al hospital"
-  },
-  {
-    "titulo": "El PSOE arrasa con el voto exterior en feudos históricos del PP",
-    "medio": "El Mundo",
-    "fecha": 1796494830.0,
-    "link": "https://www.elmundo.es/espana/2026/12/05/6b144645fdddff140b8b4578.html",
-    "resumen": "Los 'populares' sólo conservan su liderazgo en el escrutinio del CERA en Galicia y Asturias, mientras los socialistas suman un diputado a costa del BNG y Abascal reivindica el freno a la ley de nietos Leer"
-  },
-  {
-    "titulo": "Los Mossos d'Esquadra detienen a un hombre de 47 años por la muerte de una mujer hallada en un domicilio en L'Hospitalet",
-    "medio": "El Mundo",
-    "fecha": 1796494642.0,
-    "link": "https://www.elmundo.es/cataluna/2026/12/05/6b145275e85ece084f8b459b.html",
-    "resumen": "La policía ha recibido el aviso este sábado por la mañana a las 10:00 y la división de investigación criminal se ha hecho cargo del caso Leer"
+    "resumen": "Pablo González Gasca fue detenido el pasado viernes en el aeropuerto de Madrid-Barajas. Hasta el momento, no han trascendido los delitos que se le atribuyen y él también asegura que desconoce las causas de su detención. Más información: Archivada la denuncia de dos miembros de Vox que acusó a la asociación juvenil Revuelta de quedarse donativos para la dana"
   },
   {
     "titulo": "Los Mossos detienen a un hombre relacionado con la muerte de una mujer en L'Hospitalet de Llobregat",
@@ -427,20 +525,6 @@
     "resumen": "Un 65% de la población gazatí vive en tiendas de campaña o refugios improvisados, según la ONU. Israel bloquea desde hace más de un año la entrada de caravanas que protegerían mejor a los habitantes de la FranjaLas lluvias y el bloqueo israelí arrasan Gaza: “No nos queda ningún colchón seco para dormir” Las tiendas de campaña que dan cobijo a los desplazados en Deir al Balah (centro de Gaza) amanecieron este sábado inundadas, por las lluvias intermitentes que desde el 2 de diciembre azotan la Franja y empeoran aún más las condiciones de vida de la población. En el barrio de Al Mashala, en el suroeste de Deir al Balah, los desplazados tratan de achicar el agua con escobas y cubos prácticamente descalzos, con sus sandalias hundidas hasta los tobillos en el lodazal creado por el temporal. “Los colchones, la ropa de cama, todo está empapado. Y las tiendas en las que dormimos y el suelo que pisamos. Todo está empapado. Estamos pidiendo que traigan caravanas, las tiendas no nos protegen en absoluto”, dice a EFE Nisrín Jalil, que antes de que Israel lanzara su ofensiva residía en Beit Lahia, una localidad hoy mayoritariamente ocupada por las tropas israelíes tras la línea amarilla. “Esto no es vida para un ser humano. Esto no es vida”, se lamenta. Jalil quedó viuda durante la ofensiva y ahora es, junto a sus tres hijas y su hijo, una de los cerca de dos millones de desplazados (de una población de 2,1 millones) de la Franja. Un 65% de la población gazatí vive en tiendas de campaña o refugios improvisados, según la ONU. Las filtraciones que permiten que el interior de las tiendas se inunden o se vean afectadas por las bajas temperaturas han disparado las peticiones de la población para que Israel permita entrar a Gaza viviendas móviles. Sin embargo, Israel bloquea la entrada de estas caravanas desde hace más de un año alegando motivos de seguridad, si bien se esperaba la entrada de unas 60.000 viviendas móviles en Gaza en el marco de la entrada en vigor del alto el fuego hace más de un año. Fotografía que muestra algunos de los efectos del temporal en Gaza este fin de semana, tomadas hoy 5 de diciembre de 2026 en Deir al Balah (centro de la Franja) Junto a su vecina, apodada Um Mohamed (“Madre de Mohamed”), Jalil muestra el interior de su tienda de campaña. Al levantar las alfombras que cubren el suelo, completamente caladas, se ve una lona completamente encharcada. Al alzar las colchonetas sobre las que ella y los suyos duermen, estas chorrean agua. “Llevamos así tres años y cada uno es peor que el anterior”, lamenta Um Mohamed. En las callejuelas que discurren entre las tiendas de campaña, trata con una escoba de mover el agua, mientras a su alrededor permanecen tendidas prendas que llevan días sin secarse. “La mayoría de hospitales están lejos de aquí. No hay ningún centro médico ni de urgencias, no tenemos ambulancias ni coches que puedan pasar. Si uno de nosotros se enferma, no sabremos cómo salir de aquí”, lamenta, escoba en mano, Mohamed Abu Adi al Sududi. Procede de Rafah, una ciudad hoy completamente ocupada militarmente por Israel en el sur de la Franja. Las fuertes lluvias caídas este miércoles en la Franja de Gaza inundaron las tiendas de campaña del campamento de desplazados de Al Mawasi, donde viven miles de palestinos que tuvieron que abandonar sus hogares por la guerra. Abu Adi al Sududi habla con EFE mientras trata de retirar el agua que inunda una extensa tienda de campaña que estableció como un aula para niños. Las lluvias han obligado a cancelar las clases durante los últimos cuatro días. “No sé dónde poner el agua. Está tanto dentro como fuera. No importa cuánto lo intentemos, todos nuestros esfuerzos son en vano”, dice, “que Dios se apiade de nosotros”."
   },
   {
-    "titulo": "Sanidad garantiza «normalidad» sanitaria en Ceuta y Melilla a pesar de estar sin helicóptero",
-    "medio": "The Objective",
-    "fecha": 1796494312.0,
-    "link": "https://theobjective.com/sanidad/2026-12-05/sanidad-garantiza-normalidad-ceuta-melilla/",
-    "resumen": "El Instituto Nacional de Gestión Sanitaria (Ingesa) ha asegurado que el transporte sanitario en Ceuta y Melilla seguirá con «absoluta normalidad» pese a haberse quedado las […]"
-  },
-  {
-    "titulo": "¿Es normal que haya tanta niebla en Madrid este año? Por qué es tan intensa en algunas zonas y dónde se produce más en España",
-    "medio": "HuffPost",
-    "fecha": 1796494070.0,
-    "link": "https://www.huffingtonpost.es/tiempo/es-normal-haya-tanta-niebla-madridno-que-intensa-zonas-donde-produce-mas-espana-f202612.html",
-    "resumen": ""
-  },
-  {
     "titulo": "El cambio climático tiene un efecto silencioso en tu taza de café: está degradando su sabor",
     "medio": "Xataka",
     "fecha": 1796493621.0,
@@ -448,53 +532,11 @@
     "resumen": "Cuando hablamos de cambio climático, nuestra mente se suele ir automáticamente a las variaciones en las temperaturas, los cambios estacionales o incluso en las lluvias, que cada vez son más devastadoras. Pero la realidad es que tiene también importantes implicaciones en otros campos, como por ejemplo en el sector del café de especialidad, donde el cambio climático está alterando tanto el volumen de cosecha como la calidad. Se ha analizado. Para ver el efecto que tienen estos fenómenos sobre la calidad del café que nos tomamos, se tomaron los registros de 17 fincas de la región de Antigua en Guatemala entre 2015 y 2021. La particularidad de esta muestra es que todas ellas estaban gestionadas por los mismos agrónomos que aplicaban los mismos tipos de cuidado para que el resultado no se vea alterado por razones externas al clima. A partir de ahí se aplica el protocolo estándar de cata de 100 puntos de la Speciliaty Coffe Association donde se marcan los '80 puntos' como la frontera entre un café comercial convencional y uno de especialidad de mayor calidad. De esta manera, se pudo observar cómo fue cambiando la calidad de este café a lo largo de los años. En Xataka Aunque suena a abuso, algunas cafeterías están cobrando 3 euros por estar una hora teletrabajando. Lo que dice la ley es más complicado El resultado. A lo largo de todos los años analizados, se vio que la puntuación media de las fincas pasó de 85,1 puntos en 2015 a 84,2 en 2021, por lo que era objetivamente 'peor'. Y si buscamos al responsable, se vio que el predictor climático más determinante fue la temperatura mínima anual, puesto que por cada grado que subió la mínima, la calidad del café cayó 0,25 puntos. Pero no todas las plantas encajan igual el estrés térmico, ya que los cultivos tradicionales que llegan de etíope puntuaron con 86 puntos, resistiendo mejor a otras especies que rondaron los 84 puntos. En el futuro. Más allá de los datos históricos, los autores proyectaron el comportamiento de estas fincas en Antigua durante los próximos 30 años bajo distintos escenarios de calentamiento, tomando como línea base los datos climáticos de 1985 a 2015, donde el modelo sitúa la calidad media en 85,7 puntos. Y es que en un escenario moderado donde la temperatura aumente en 2 ºC, la puntuación media descendería hasta los 85 puntos. Pero si nos vamos a algo más radical con un termómetro con +4ºC la media caería a los 83,6 puntos. Lo más preocupante para la región es que seis de los años proyectados perforarían hacia abajo el suelo de los 80 puntos, llegando a tocar un mínimo de 77,0. Algo que sería catastrófico, puesto que un café muy prestigioso pasaría a dejar de ser visto como 'de especialidad'. El precio. Si pensabas que esta bajada de calidad se traduciría en una bajada de precios, estás bastante equivocado. El estudio apunta a que la caída de precios afectaría únicamente a los ingresos que percibiría el agricultor de origen pero no en cómo se vende a los consumidores. De momento, la caída de 85,1 a 84,2 puntos ha hecho que el productor deje de ganar unos 30 centavos por libra. Pero para el caficultor caer por debajo de los 80 puntos implica quedar expulsado de los contratos de calidad y tener que vender la cosecha a los mercados convencionales a un precio mucho menor. Imágenes | Scott Platt En Xataka | Los imperios árabes conquistaron España pero jamás lograron implantar el café. Hasta que llegaron los Borbones - La noticia El cambio climático tiene un efecto silencioso en tu taza de café: está degradando su sabor fue publicada originalmente en Xataka por José A. Lizana ."
   },
   {
-    "titulo": "Una marea de fe desafía al chavismo ante la Virgen de Coromoto: \"Vamos en camino de la liberación de Venezuela\"",
-    "medio": "El Mundo",
-    "fecha": 1796493299.0,
-    "link": "https://www.elmundo.es/internacional/2026/12/05/6b144966fc6c839c248b4594.html",
-    "resumen": "María Corina Machado y Edmundo González protagonizan su primer acto público conjunto desde su regreso al país ante miles de peregrinos que claman por la democracia Leer"
-  },
-  {
-    "titulo": "España se repone en el Europeo tras arrollar a Grecia (33-21)",
-    "medio": "La Vanguardia",
-    "fecha": 1796492960.0,
-    "link": "https://www.lavanguardia.com/deportes/otros-deportes/20261205/11701786/espana-repone-europeo-arrollar-grecia-33-21.html",
-    "resumen": "'Las Guerreras' necesitan superar o empatar a Turquía en la última jornada para superar la liguilla"
-  },
-  {
-    "titulo": "Vox pide a la Junta Electoral anular las elecciones generales del 29-N en Melilla en mesas de barrios musulmanes",
-    "medio": "El Mundo",
-    "fecha": 1796492340.0,
-    "link": "https://www.elmundo.es/espana/2026/12/05/6b144b72e4d4d85b168b4585.html",
-    "resumen": "La formación solicita repetir la votación en un plazo de tres meses en al menos cinco mesas de los colegios León Solá y Juan Caro tras denunciar \"un vicio general\" Leer"
-  },
-  {
-    "titulo": "El estudiante catalán detenido por el ICE en EEUU vuelve a casa tras tres semanas retenido",
-    "medio": "The Objective",
-    "fecha": 1796492272.0,
-    "link": "https://theobjective.com/internacional/2026-12-05/estudiante-catalan-detenido-ice-eeuu-regresa/",
-    "resumen": "Santi Almarcha, el estudiante universitario catalán de 22 años que hace tres semanas fue detenido por el Servicio de Inmigración y Aduanas (ICE) de Estados Unidos, […]"
-  },
-  {
     "titulo": "En 1993, un científico de la NASA inventó un sensor para las cámaras espaciales, hoy en día todos lo llevamos en nuestros móviles",
     "medio": "Xataka",
     "fecha": 1796491944.0,
     "link": "https://www.xataka.com/espacio/1993-cientifico-nasa-invento-sensor-para-camaras-espaciales-hoy-dia-todos-llevamos-nuestros-moviles",
     "resumen": "A veces, cuando escuchamos las ingentes cantidades de dinero que se invierten en el espacio, nos preguntamos para qué. ¿Para qué gastan millones y millones de dólares para conocer un entorno al que nunca podremos viajar? Como mucho hoy en día podemos soñar con Marte, pero nada más allá. Ante esta pregunta, puede haber muchas respuestas distintas. Habrá quien diga que se trata solo de satisfacer las ansias de conocimiento del ser humano y quien opine que en realidad sí es útil. Por ejemplo, conocer cómo evolucionan las estrellas nos ayudará a entender la evolución de nuestro propio Sol y predecir qué le pasará al sistema solar dentro de muchísimos años. Pero si hay una gran verdad en todo esto es que una parte considerable del dinero que se invierte en el espacio tiene un retorno. Muchas tecnologías que se desarrollaron para aplicaciones espaciales forman hoy parte de nuestro día a día sin levantar los pies del suelo. Y desde luego, de todas ellas, una de las más interesantes es la que inventó el ingeniero Eric Fossum. En los años 90, fue contratado por el Jet Propulsion Laboratory (JPL) de la NASA para mejorar las cámaras que se usaban para tomar fotos del espacio. Todo lo que vino después, es historia. Un problema de partida Desde finales de los 70, toda la fotografía digital, incluidas sus aplicaciones científicas, estaba dominada por los sensores CCD. Estos están constituidos por una cuadrícula de píxeles, en cada uno de los cuales un fotón de la luz a la que se expone la cámara se transforma en un electrón. Cuanta más luz, más electrones. Al terminar la exposición, la carga de cada píxel se desplaza, mediante voltajes aplicados a unos electrodos, hasta una esquina del sensor, siempre hacia el píxel vecino. Allí, un único amplificador convierte cada paquete de carga en un voltaje, que representa el brillo de ese punto. Con todos los valores se reconstruye la imagen. Este tipo de sensores eran muy útiles para tomar imágenes científicas, pero presentaban un gran problema, ya que consumían mucha energía. Esto es así porque se necesitaba una eficiencia de transferencia de carga altísima. Tan alta que se complicaba mucho obtener imágenes de gran resolución o con muchos fotogramas por segundo. Serían demasiados píxeles que “alimentar”. Además, las cámaras con sensores CCD eran demasiado grandes. La de la sonda Cassini, por ejemplo, pesaba 57 kg, lo cual era un gran inconveniente. Los sensores CMOS se habían estado estudiando como alternativa desde los años 60. Eran mucho más sencillos, ya que estaban compuestos por un fotodiodo para captar la luz y un solo transistor que hacía de interruptor. Ese interruptor servía únicamente para leer la carga acumulada en el fotodiodo. Cada uno de los píxeles, que se organizaban en una cuadrícula en la que cada fila compartía un cable de activación, pasaba su carga a través del interruptor hasta llegar a un amplificador compartido por toda la columna. Al ser un sistema mucho más simple, se gastaba muchísima menos energía. Pero las imágenes resultantes tenían mucho “ruido”. Por eso, nunca llegaron a competir con el CCD. En Xataka La NASA ha publicado 96 pósters fantásticos del universo que puedes descargar gratis en HD Eric Fossum fue contratado por el JPL como experto en CCD. Sin embargo, era consciente de que seguir obteniendo imágenes con este tipo de sensores sería más de lo mismo, así que optó por introducir cambios en el CMOS. Así, él y su equipo recurrieron a una versión mejorada, conocida como CMOS de píxel activo. La diferencia entre estos sensores CMOS y los tradicionales es que no hay solo un amplificador para toda la columna, sino que cada píxel tiene también su propio amplificador. De este modo, se puede ir compensando el ruido píxel a píxel. Incluso introduciendo más amplificadores, todo el sistema seguía siendo muy sencillo y cabía en un solo chip. Fue tan innovador que, según declaraciones del propio Fossum, le decían que era “un idiota” por trabajar en ello. De hecho, la propia NASA tardó mucho en utilizar su invento. No empezó a usarse en cámaras de misiones espaciales de esta agencia hasta 2013. Hasta la ESA empezó a usarlo antes. Pero hoy en día no se usa solo en misiones espaciales de la NASA, la ESA y otras muchas empresas y agencias. También lo llevamos casi todos en el bolsillo. Tecnología espacial en tu bolsilloFossum y su equipo de ingenieros se dieron cuenta de que estaban ante algo grande en 1993. Sin embargo, ante las reticencias iniciales de la NASA, varios de ellos se unieron en 1995 para fundar una empresa llamada Photobit. Tras varios refinamientos, ya dentro de su propia empresa, estos científicos consiguieron superar la calidad de imagen del CCD para muchas aplicaciones y poco a poco fueron llegando los primeros contratos. Kyocera, Samsung y Sharp son algunas de las primeras grandes empresas tecnológicas que confiaron en estos sensores que hoy en día se usan en teléfonos, cámaras web, imagen médica y automoción. También en el espacio, por supuesto. Hoy en día, lo tienen las cámaras de todos los teléfonos móviles. Todo gracias a un experto en sensores de fotografía que decidió apostar por otros en los que no era tan experto. Y, sobre todo, gracias a que alguien decidió que había que invertir en mejorar las imágenes que tomamos en el espacio. Imagen | En Xataka | El primer satélite lanzado por Canarias ha finalizado su misión con éxito: ahora sentará las bases de una constelación - La noticia En 1993, un científico de la NASA inventó un sensor para las cámaras espaciales, hoy en día todos lo llevamos en nuestros móviles fue publicada originalmente en Xataka por Azucena Martín ."
-  },
-  {
-    "titulo": "Salvamento busca a siete ocupantes de una neumática que se lanzaron al mar al avistar Gran Canaria",
-    "medio": "eldiario.es",
-    "fecha": 1796490921.0,
-    "link": "https://www.eldiario.es/canariasahora/migraciones/salvamento-busca-siete-ocupantes-neumatica-lanzaron-mar-avistar-gran-canaria_1_13719398.html",
-    "resumen": "Las personas a las que se trata de localizar viajaban en la neumática junto a otras 23, que sí han sido rescatadas. Según el relato de los supervivientes, la embarcación, que partió de Marruecos, quedó a la deriva y siete de sus ocupantes se lanzaron al mar desesperados al avistar Gran Canaria esta mañanaSalvamento rescata a 422 personas en ocho embarcaciones cerca de Canarias desde la noche del viernes La Salvamar Maconco y el helicóptero Helimer 211 buscan a los siete ocupantes de una neumática que se lanzaron al mar la mañana de este sábado para tratar de llegar a nado a la costa de Gran Canaria, según han informado fuentes de Salvamento Marítimo. Las personas a las que se trata de localizar viajaban en la neumática con otros 23 migrantes que han sido rescatados por la Salvamar Macondo y trasladados al muelle de Arguineguín, en el suroeste de Gran Canaria, donde han sido desembarcados tras atracar sobre las 15:30 horas (hora local). Según uno de los migrantes rescatados, la neumática, que partió de Marruecos, quedó a la deriva durante la noche y esta mañana, al ver la costa, cuatro de los ocupantes se lanzaron al mar sobre las 07:00 horas para tratar de llegar a nado a tierra, y los otros tres lo hicieron después, sobre las 10:00 horas, han indicado las fuentes de Salvamento Marítimo. El dispositivo de búsqueda de estas siete personas se lleva a cabo a unos 30 kilómetros de Arguineguín y 23 kilómetros del Puerto de Mogán, el punto más cercano al lugar donde se procedió al rescate de los ocupantes de la neumática. La Salvamar Macondo rescató a los 23 ocupantes que viajaban en la neumática, después de que fuera avistada por el helicóptero Helimer 211 de Salvamento Marítimo. La neumática fue localizada tras recibir sobre las 12:00 horas de este sábado el Centro Coordinador de Emergencias y Seguridad del Gobierno de Canarias, 112, una llamada desde la neumática de la que se alertó al Centro de Salvamento de Las Palmas, según las fuentes."
-  },
-  {
-    "titulo": "El PSOE fijará la fecha del congreso que elegirá a su nuevo líder antes de Navidad",
-    "medio": "The Objective",
-    "fecha": 1796490094.0,
-    "link": "https://theobjective.com/espana/politica/2026-12-05/gestora-psoe-congreso-lider-navidad/",
-    "resumen": "El PSOE exhibe unidad en el primer cónclave sin Pedro Sánchez. Los líderes territoriales han presumido del buenrollismo que ha guiado el Comité Federal de este […]"
   },
   {
     "titulo": "La Navidad en la que Steve Jobs se \"vistió\" de Papá Noel haciendo de servicio técnico de Apple",
@@ -525,13 +567,6 @@
     "resumen": "El ser querido de Rodrigo Sorogoyen se convirtió en uno de los grandes éxitos del cine español este año. Un punto importante en el año de La bola negra y Amarga Navidad. Por lo que este intenso drama psicológico, coescrito por el director junto a su habitual colaboradora Isabel Peña, tiene mucho de hito cinematográfico. […] Seguir leyendo: ‘El ser querido’ ya llegó a streaming y te decimos en qué plataforma la puedes ver ahora mismo"
   },
   {
-    "titulo": "Isack Hadjar logra la pole en Abu Dhabi con Carlos Sainz en Q2 y Fernando Alonso 19.º",
-    "medio": "The Objective",
-    "fecha": 1796488694.0,
-    "link": "https://theobjective.com/deportes/2026-12-05/hadjar-pole-abu-dhabi-carlos-fernando/",
-    "resumen": "El francés Isack Hadjar (París, 28 de septiembre de 2004), integrante de Red Bull, irrumpió en la sesión clasificatoria para sorprender a todo el paddock. A […]"
-  },
-  {
     "titulo": "Un ex contratista de la NASA intentó vender en Facebook Marketplace una rueda del rover lunar VIPER por 2.000 dólares. Vale más de 40.000",
     "medio": "Xataka",
     "fecha": 1796488222.0,
@@ -551,13 +586,6 @@
     "fecha": 1796488200.0,
     "link": "http://www.microsiervos.com/archivo/libros/del-cosmos-a-la-vida-carlos-briones.html",
     "resumen": "Del cosmos a la vida: Un diálogo entre ciencia y arte. Carlos Briones. Plaza & Janés (26 de noviembre de 2026). 280 páginas. Carlos, aún siendo científico, o precisamente por eso, es una de las personas que conozco que más firmemente se esfuerza en tender puentes entre las ciencias y las artes para acabar con esa separación que nunca debió existir. Este libro, de hecho, nació en una visita al Centro Georges Pompidou de París allá por 2011. Aquel día Carlos se dio cuenta de que algunas obras de arte le sugerían conexiones con distintas etapas de la vida del universo. Y a partir de ahí fue haciendo fotos o tomando notas sobre otras obras de arte que le sugerían conexiones similares. Eso dio lugar a la charla Os voy a contar una historia, que impartió en Naukas Bilbao 2018. En ocho minutos y veinte segundos nos contó una historia, quizás la historia más increíble que se puede contar, que va del Big Bang al futuro de la humanidad, pasando por el origen de la vida, cómo no, y nuestro presente. En ella aparecieron 58 obras de arte que, sin que Carlos las mencionara específicamente, apoyaban su relato. Con el tiempo esa charla fue cobrando vida propia y la fue repitiendo con distintas duraciones en diferentes foros… Hasta que ahora se ha convertido en este libro en el que 125 obras de arte y otros tantos texto breves cuentan la misma y apasionante historia. The Swan, No. 18Hilma af KlintUnas millonésimas de segundo después del Big Bang. el Universo ya se había expandido y enfriado lo suficiente como para permitir que los quarks comenzaran a combinarse entre sí. formando partículas subatómicas denominadas hadrones. Ese proceso estaba gobernado por la interacción nuclear fuerte: una de las cuatro fuerzas fundamentales que operan en el Cosmos a diferentes escalas, junto a la nuclear débil, la electromagnética y la gravitatoria. Los hadrones resultantes de la combinación de tres quarks reciben el nombre de bariones: entre ellos estaban los protones -estables y portadores de carga positiva— y los neutrones -sin carga eléctrica. ¡Corre a comprarlo! Eso sí, yo diría que es un libro que claramente hay que tener en formato árboles muertos. La pantalla monocroma de la mayoría de los lectores de libros electrónicos no le hace justicia a esas obras de arte. Y aunque lo vayas a leer en un dispositivo con pantalla en color, mi recomendación sigue siendo que lo leas en papel _____El enlace a Amazon lleva nuestro código de asociado. Así que si compras el libro o incluso alguna cosa más tras seguirlo, aunque no tenga nada que ver, lo mismo recibimos una pequeña comisión. # Enlace permanente"
-  },
-  {
-    "titulo": "Francina Armengol, dentro del Comité Federal: \"Mi intención es hablar, escuchar y luego decidir juntos el calendario\"",
-    "medio": "eldiario.es",
-    "fecha": 1796488117.0,
-    "link": "https://www.eldiario.es/politica/francina-armengol-reunion-comite-federal-intencion-hablar-escuchar-luego-decidir-calendario_1_13719133.html",
-    "resumen": "La presidenta de la gestora del PSOE pidió al final de la reunión y a puerta cerrada no buscar adversarios dentro del partido, reclamó “sinceridad” a sus compañeros y dar respuesta a los votantes socialistas “preocupados” por un Gobierno de PP y VoxEl PSOE aprueba su gestora y Armengol promete “pie en pared” con PP y Vox: “La gente nos necesita” La presidenta de la recién aprobada gestora del PSOE, Francina Armengol, transmitió a sus compañeros de filas al final de la reunión del Comité Federal que las decisiones sobre el futuro del partido se harán desde “el consenso”. “Será este Comité Federal el que decida el calendario después de haber hablado con mucha gente. Esa es mi intención: hablar, escuchar y luego decidir juntos. Que este clima no se rompa”, reivindicó la todavía presidenta del Congreso y líder de los socialistas de Baleares. El debate sobre el calendario sucesorio divide a los socialistas entre quienes piden elegir a la persona que ocupará la secretaría general de manera inminente y quienes apuestan por dejar ese proceso para después de las elecciones autonómicas y municipales de mayo. Es una de las decisiones que se abordarán en la primera reunión de la Comisión Gestora, que se celebrará el próximo miércoles, en la que también se tratará el nombramiento de los equipos que dirigirán a los grupos parlamentarios en el Congreso y el Senado. Armengol apeló en varias ocasiones en la reunión —a puerta cerrada— al diálogo y a evitar que las discusiones internas distraigan de la importancia de dar la batalla en la oposición contra las derechas. “Aquí [en el partido] no hay adversarios. Esa es mi forma de entender las cosas. Y por tanto, cuando tengamos que decirnos que las cosas no nos gustan, decídmelo. Yo agradeceré la sinceridad”, insistió. “No nos miremos el ombligo” Para concluir, la presidenta de la gestora del PSOE pidió a sus colegas que no se enzarzaran en cuestiones internas durante los próximos meses. “No pensemos en el interno, no nos miremos el ombligo”, les dijo. También lanzó un mensaje en positivo: “Vamos a arreglarlo bien. Yo estoy segura, porque esto está empezando muy bien. Pero no estemos mirándonos el ombligo”. Para Armengol, los socialistas deben centrarse en estar a la altura de los más de ocho millones de votantes del PSOE el 29N “que están muy preocupados y muy preocupadas” por el inminente Gobierno de PP-Vox. “Miremos a lo que va a hacer el Gobierno. Pensemos en cuando haya un recorte, en qué imagen tendrá ese Gobierno, en qué supondrá para España, para la gente, para los trabajadores, para las trabajadoras, para las mujeres, para los mayores, para los vulnerables, para los jóvenes, para todos. Por tanto, centrémonos en eso”, añadió, para zanjar: “Luchemos con fuerza, estemos con orgullo, con pasión, con esperanza. Y seguro que superamos esta etapa y que lo hacemos muchísimo mejor”."
   },
   {
     "titulo": "Page y Armengol cierran la crisis con el barón más crítico: él elogia a la gestora y ella le llama \"luz y faro\" del PSOE",
@@ -658,7 +686,7 @@
     "resumen": "Reclama evitar compromisos de gasto y nombramientos y solicita información detallada sobre ministerios, el cuadro macro y el próximo Consejo Europeo"
   },
   {
-    "titulo": "Feijóo inicia la transición: pide al Gobierno en funciones \"neutralidad\" e información veraz de las cuentas del Estado",
+    "titulo": "Primer choque con Diego Rubio en el traspaso de poderes: el PP enviará 10 folios con discreción pero Moncloa los hará públicos",
     "medio": "El Español",
     "fecha": 1796476474.0,
     "link": "https://www.elespanol.com/espana/politica/20261205/feijoo-inicia-transicion-pide-gobierno-funciones-neutralidad-informacion-veraz-cuentas/1003744485194_0.html",
@@ -775,13 +803,6 @@
     "fecha": 1796461227.0,
     "link": "https://www.genbeta.com/espana/juan-carlos-toribio-exguardia-civil-trafico-falta-dinero-destinado-a-conservacion-carreteras-mayor-cancer-que-tiene-ahora-carretera",
     "resumen": "Si conduces habitualmente por España, es bastante probable que en los últimos meses hayas tenido que esquivar más baches o grietas de los habituales. Y es que como asegura Juan Carlos Toribio, exguardia civil de Tráfico y experto en seguridad vial, las vías de nuestro país atraviesan el peor deterioro que se recuerda, una situación de la que responsabiliza principalmente a la Dirección General de Tráfico y al Gobierno. Según ha explicado en una entrevista con AutoBild España, existe un abandono importante en la conservación que acaba poniendo en riesgo la seguridad de miles de conductores. Una red viaria con un déficit millonario. Para entender la magnitud del problema más allá de las declaraciones personales, basta con mirar los datos de la Asociación Española de la Carretera (AEC), cuyo estudio recoge que el 52% de la red viaria estatal, autonómica y foral se encuentra en un estado deficiente, el peor desde que existen registros. De hecho, este informe cifra el déficit acumulado en conservación en casi 13.500 millones de euros, una cantidad que equivale prácticamente a todo el presupuesto anual del Ministerio de Transportes. Eso sí, Toribio matiza que el problema no radica en una falta de dinero general, sino en que existen partidas presupuestarias destinadas a otros ámbitos sin obligación legal mientras se descuida el asfalto, convirtiendo esa falta de inversión específica en “el mayor cáncer que tiene ahora mismo la carretera, además de la ausencia de interés por respetar la ley”. El incumplimiento constante de la ley. A pesar de que las administraciones suelen pasarse la pelota entre ellas a la hora de asumir responsabilidades, la normativa española establece de forma clara quién debe hacerse cargo de que el firme esté en condiciones óptimas. Por un lado, el artículo 139 del Reglamento General de Circulación garantiza a los ciudadanos que el titular de cada vía debe mantenerla en las mejores condiciones de seguridad. Por otro lado, esa misma obligación queda recogida en el artículo 57 de la Ley de Seguridad Vial, lo que lleva al exagente a sostener que se está desobedeciendo el ordenamiento jurídico de manera continua y a presentar denuncias periódicas desde la Unión Internacional para la Defensa de los Motociclistas para exigir que se doten estas partidas. En Xataka Mapa de la DGT: cómo usarlo para ver TODAS las incidencias de tráfico de las carreteras españolas en tiempo real Falta de formación al investigar accidentes. El abandono del mantenimiento no sólo afecta a la circulación diaria, sino también a lo que ocurre cuando se produce un siniestro en carretera. Aunque los equipos de investigación están obligados a analizar el estado de la vía, Toribio advierte de que muchos agentes carecen de preparación sobre reglamentos técnicos como la norma 8.1-IC de señalización vertical, la 8.2-IC de marcas viales o la 8.3-IC de señalización de obras. Vamos, que la formación se centra casi exclusivamente en revisar el estado del vehículo y la conducta del conductor, lo que acaba haciendo que toda la responsabilidad recaiga sobre este último. Una orden interna bajo sospecha. A esta carencia formativa se suma otro obstáculo dentro de los propios cuerpos de seguridad, ya que Toribio denuncia la existencia de una instrucción interna que indica no denunciar el mal estado de las carreteras, limitándose únicamente a informar de la situación, además de otra norma de régimen interior que lleva a buscar una causa para denunciar al conductor causante del accidente. Esto choca frontalmente con el procedimiento sancionador en materia de tráfico (Real Decreto 320/1994) y con el artículo 87 de la Ley de Seguridad Vial, que obligan a formular denuncia ante este tipo de infracciones. De momento, la Unión Internacional para la Defensa de los Motociclistas sigue abriendo expedientes para reclamar que se cumpla la ley y se refuerce la inversión, mientras queda ver hasta qué punto las administraciones deciden mover ficha para revertir el deterioro acumulado en las carreteras españolas. Foto | Joshua Sortino En Xataka | La DGT tiene tres helicópteros Pegasus completamente parados después de pagar 5,1 millones de euros - La noticia Juan Carlos Toribio, exguardia civil de Tráfico: \"La falta de dinero destinado a la conservación de carreteras es el mayor cáncer que tiene ahora mismo la carretera\" fue publicada originalmente en Genbeta por Redacción de Genbeta ."
-  },
-  {
-    "titulo": "Lululemon firma el bolso waterproof color azul anochecer más cómodo y estiloso para el día a día",
-    "medio": "Trendencias",
-    "fecha": 1796461227.0,
-    "link": "https://www.trendencias.com/shopping/lululemon-firma-bolso-waterproof-color-azul-anochecer-comodo-estiloso-para-dia-a-dia",
-    "resumen": "Cuando toca pasar todo el día fuera de casa, pocos accesorios tan necesarios como un bolso bandolera en el que quepa todo lo necesario para aguantar la jornada. Con mucha capacidad pero que a la vez, sea cómodo de llevar. Bolso de hombro desestructurado, 6 l Hoy en Lululemon — 68,00 € El precio podría variar. Obtenemos comisión por estos enlaces Un bolso que encaje prácticamente en cualquier registro: desde ir a la oficina hasta acompañarnos al gimnasio a la salida del trabajo, o justo todo lo contrario: que sea el que se venga nosotros a la sesión afterwork de tardeo. ¿Existe? Pues sí, y lo encontramos en Lululemon. Lululemon Se trata de un bolso desestructurado (o mejor dicho Slouchy), en un precioso tono azul anochecer que pondrá el toque de color en los estilismos monocolor, y que funciona igualmente bien con un conjunto de jersey oversize con mallas deportivas. Lo mejor de todo es que es repelente al agua, así que aunque esta nos coja desprevenidas sin paraguas nuestras pertenencias no sufrirán lo más mínimo. Cuenta con correa ajustable, para llevarlo cómodamente colgado al hombro para un aire más chic o cruzado tipo bandolera cuando queramos las manos libres. No le faltan un buen número de bolsillos en el que llevarlo todo en orden. Ahora en Lululemon por 68 euros, ideal para el día a día. Cómo combinar este bolso Lululemon @holliemercedes Tal y como nos demuestra la influencer y modelo Hollie Mercedes Peters, un bolso como este es perfecto para llevar tanto con abrigo sastre como con un plumífero y pantalones barrel en los outfits más casual. Si optamos por un conjunto monocolor será el toque de color vitamina, o en cambio podemos conjuntarlo con una paleta de colores tierra, verde metalizado y gris plomo que conseguirán una combinación cromática perfecta. Nota: Algunos de los enlaces de este artículo son afiliados y pueden reportar un beneficio económico a Trendencias. En caso de no disponibilidad, las ofertas pueden variar. Fotos | @holliemercedes| Lululemon En Trendencias | Qué es un bolso shopper | Tipos, usos y cuál comprar En Trendencias| La historia de Fátima, la abuela de Lamine Yamal: \"Este niño no es de Marruecos. Él nació y se educó aquí\" En Vitónica| Tres entrenadores coinciden sobre la princesa Leonor: \"A diferencia de muchas chicas de su edad, Leonor no asocia el deporte con lo estético, sino con bienestar, energía y equilibrio. Lo suyo es un estilo de vida\" - La noticia Lululemon firma el bolso waterproof color azul anochecer más cómodo y estiloso para el día a día fue publicada originalmente en Trendencias por Patricia García Varela ."
   },
   {
     "titulo": "Los 10 primeros empleados de Apple: quiénes son y qué fue de ellos",
