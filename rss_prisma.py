@@ -542,7 +542,9 @@ def generar_index_html(noticias, grupos, fecha_legible, fecha_iso, cachebuster, 
     html += '''            </select>
         </div>
 '''
-    html += f'        <p class="explicacion-indicador">{EXPLICACION_INDICADOR}</p>\n'
+    html += ('        <details class="explicacion-indicador">'
+             '<summary>¿Cómo interpretamos el indicador ideológico?</summary>'
+             f'<p>{EXPLICACION_INDICADOR}</p></details>\n')
     
     for i, grupo in enumerate(grupos[:15]):
         sesgo = analizar_sesgo(grupo, noticias)
@@ -1229,7 +1231,16 @@ def generar_vigilante_html(consulta, noticias_filtradas, grupos, fecha_legible, 
             font-size: 13px;
             color: var(--text-tertiary);
             line-height: 1.6;
-            margin: 12px 4px 0;
+            margin: 10px 4px 0;
+        }}
+        .explicacion-indicador summary {{
+            cursor: pointer;
+            font-size: 13px;
+            opacity: 0.85;
+        }}
+        .explicacion-indicador p {{
+            margin: 8px 0 0;
+            font-size: 13px;
         }}
         .sesgo-simple {{
             background: var(--accent-soft);
