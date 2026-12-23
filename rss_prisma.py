@@ -897,10 +897,11 @@ def generar_sobre_html(fecha_legible, fecha_iso, cachebuster, medios_unicos):
             font-style: italic;
         }}
         @media (max-width: 768px) {{
-            .about-card {{ padding: 24px 16px; }}
+            .about-container {{ max-width: 100%; }}
+            .about-card {{ padding: 20px 14px; }}
             .hero-about {{ margin-bottom: 24px; padding-bottom: 18px; }}
             .hero-about h1 {{ font-size: 1.7rem; line-height: 1.2; margin-bottom: 10px; }}
-            .hero-about p {{ font-size: 1rem; line-height: 1.5; }}
+            .hero-about p {{ font-size: 1rem; line-height: 1.5; max-width: none; }}
             .about-section {{ margin-bottom: 24px; }}
             .about-section h2 {{ font-size: 1.35rem; margin-bottom: 10px; }}
             .about-section h2::before {{ font-size: 1.1rem; }}
@@ -911,7 +912,7 @@ def generar_sobre_html(fecha_legible, fecha_iso, cachebuster, medios_unicos):
             .firma {{ font-size: 1rem; margin-top: 24px; padding-top: 18px; }}
         }}
         @media (max-width: 480px) {{
-            .about-card {{ padding: 20px 14px; }}
+            .about-card {{ padding: 18px 12px; }}
             .hero-about h1 {{ font-size: 1.45rem; }}
             .hero-about p {{ font-size: 0.95rem; }}
             .about-section h2 {{ font-size: 1.2rem; }}
