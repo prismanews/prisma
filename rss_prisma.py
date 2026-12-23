@@ -31,6 +31,7 @@ from sklearn.metrics.pairwise import cosine_similarity
 # ========== IMPORTAR CONFIGURACIÓN Y FEEDS ==========
 from config import *
 from feeds import feeds_espanoles, feeds_internacionales
+from agrupacion import clusterizar_con_guardia
 
 # ========== CONFIGURAR LOGGING ==========
 logging.basicConfig(
@@ -294,49 +295,23 @@ def deduplicar_noticias(noticias, embeddings):
     return filtradas, np.array(emb_filtrados)
 
 # ========== CLUSTERING ==========
-def clusterizar(embeddings):
-    grupos = []
-    
-    for i, emb in enumerate(embeddings):
-        mejor_grupo = None
-        mejor_score = 0
-        
-        for g_idx, grupo in enumerate(grupos):
-            centroide = np.mean(embeddings[grupo], axis=0)
-            score = cosine_similarity([emb], [centroide])[0][0]
-            
-            if score > mejor_score:
-                mejor_score = score
-                mejor_grupo = g_idx
-        
-        if mejor_score > UMBRAL_CLUSTER:
-            grupos[mejor_grupo].append(i)
-        else:
-            grupos.append([i])
-    
-    if not grupos or all(len(g) < 2 for g in grupos):
-        logging.info("No hay clusters claros, usando agrupación mínima")
-        grupos = []
-        usados = set()
-        
-        for i in range(len(embeddings)):
-            if i in usados:
-                continue
-            grupo = [i]
-            for j in range(i+1, len(embeddings)):
-                if j in usados:
-                    continue
-                sim = cosine_similarity([embeddings[i]], [embeddings[j]])[0][0]
-                if sim > UMBRAL_AGRUPACION_MIN:
-                    grupo.append(j)
-                    usados.add(j)
-            grupos.append(grupo)
-            usados.add(i)
+def clusterizar(embeddings, noticias=None):
+    """Agrupa titulares con doble condición (ver agrupacion.py).
+
+    Además de la cercanía semántica, un titular solo entra en una
+    tarjeta si comparte entidad o palabra clave con algún titular del
+    grupo y no se aleja de la historia semilla. Sin noticias no hay
+    titulares que comprobar y se mantiene el comportamiento anterior.
+    """
+    if noticias is None:
+        titulos = [""] * len(embeddings)
     else:
-        grupos = [g for g in grupos if len(g) >= 2]
-    
-    grupos.sort(key=len, reverse=True)
-    return grupos
+        titulos = [n["titulo"] for n in noticias]
+    return clusterizar_con_guardia(
+        embeddings, titulos,
+        umbral_cluster=UMBRAL_CLUSTER,
+        umbral_semilla=UMBRAL_CLUSTER_SEMILLA,
+    )
 
 # ========== ANÁLISIS DE SESGO SIMPLIFICADO ==========
 def analizar_sesgo(indices, noticias):
@@ -1619,7 +1594,7 @@ if __name__ == "__main__":
     logging.info(f"✅ {len(noticias)} noticias tras deduplicar")
     
     logging.info("📊 Clusterizando...")
-    grupos = clusterizar(embeddings)
+    grupos = clusterizar(embeddings, noticias)
     logging.info(f"✅ {len(grupos)} grupos formados")
     
     logging.info("📝 Generando index.html...")
