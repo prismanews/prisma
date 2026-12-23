@@ -6,7 +6,7 @@ PRISMA - Generador principal (VERSIÓN MEJORADA CON MODO VIGILANTE Y ANÁLISIS D
 
 import feedparser
 import re
-import html
+import html as html_mod
 import random
 from datetime import datetime
 from collections import Counter
@@ -711,7 +711,7 @@ def generar_index_html(noticias, grupos, fecha_legible, fecha_iso, cachebuster, 
         url_compartir = url_vista_previa(i + 1)
         cita = cita_historia(titular, items_datos, url_compartir,
                              ahora_ts)
-        cita_attr = html.escape(cita, quote=True)
+        cita_attr = html_mod.escape(cita, quote=True)
         # «cita» y «datos» en línea discreta propia: en móvil la de
         # compartir ya va justa y ningún enlace queda aislado.
         html += f'''
@@ -727,7 +727,7 @@ def generar_index_html(noticias, grupos, fecha_legible, fecha_iso, cachebuster, 
             </p>
             <details class="cita-manual">
                 <summary>cita en texto, para copiar a mano</summary>
-                <p>{html.escape(cita)}</p>
+                <p>{html_mod.escape(cita)}</p>
             </details>
         </div>
 '''
@@ -1115,8 +1115,8 @@ def generar_espana_html(noticias_espana, fecha_legible, fecha_iso, cachebuster, 
         noticias_espana, grupos_espana, feeds_internacionales_info)
     medios_lista = sorted({n["medio"] for n in noticias_espana})
     opciones_medios = "".join(
-        f'                <option value="{html.escape(medio, quote=True)}">'
-        f'{html.escape(medio)}</option>\n' for medio in medios_lista)
+        f'                <option value="{html_mod.escape(medio, quote=True)}">'
+        f'{html_mod.escape(medio)}</option>\n' for medio in medios_lista)
 
     html_pagina = f'''<!DOCTYPE html>
 <html lang="es">
