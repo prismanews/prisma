@@ -1463,3 +1463,51 @@ a:hover {
         font-size: 13px;
     }
 }
+
+/* ================ MÓVIL: CABECERA, COMPARTIR Y FLOTANTES ================
+   Capturas de Óscar en iPhone (23/12/2026): la cabecera fija ocupaba
+   media pantalla al hacer scroll, «Compartir» se rompía en vertical
+   (.card p pasa a columna en móvil) y los botones flotantes tapaban
+   texto y horas. Este bloque va al final para ganar en la cascada. */
+.card p.compartir-historia {
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 6px;
+}
+
+@media (max-width: 768px) {
+  /* Cabecera compacta y no fija: se va con el scroll y las tarjetas
+     ocupan la pantalla. Sin descripción larga en móvil. */
+  .header {
+    position: static;
+    padding: 10px 12px;
+    margin-bottom: 16px;
+  }
+  .header-content { gap: 6px; }
+  .header .explicacion { display: none; }
+  .header .claim { font-size: 11px; margin-bottom: 0; }
+  .header .stats { font-size: 11px; margin-top: 2px; }
+  .header .nav { margin-top: 2px; }
+  /* Compartir en una línea (dos como mucho), no en vertical. */
+  .card p.compartir-historia {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 4px 6px;
+    font-size: 13px;
+  }
+  /* Botones flotantes fuera en móvil: tapaban texto y horas. Ya hay
+     compartir por tarjeta. */
+  .compartir-flotante { display: none; }
+}
+
+@media (max-width: 480px) {
+  .header { padding: 8px 10px; margin-bottom: 12px; }
+  .header .claim { font-size: 10px; }
+  .header .stats { font-size: 10px; }
+  .hero-about h1 { font-size: 1.45rem; line-height: 1.2; }
+  .hero-about p { font-size: 0.95rem; line-height: 1.5; }
+  .about-section h2 { font-size: 1.2rem; }
+  .about-section p { font-size: 0.92rem; line-height: 1.6; }
+}

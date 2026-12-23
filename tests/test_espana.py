@@ -82,6 +82,25 @@ class TestRelevancia(unittest.TestCase):
             "Congreso aprueba la reforma electoral",
             "La votación en Madrid salió adelante con apoyo del PSOE."))
 
+    def test_intruso_cristiano_ronaldo_arabia(self):
+        # Observado en producción el 23/12/2026 (Al Jazeera English):
+        # sin entidad en el titular, España solo como fondo biográfico
+        # en el resumen («ex del Real Madrid, jugó en España»). Fuera.
+        self.assertFalse(es_relevante_espana(
+            "Cristiano Ronaldo goal helps Al-Nassr beat Al-Ahli to "
+            "win Saudi Super Cup",
+            "Cristiano Ronaldo scored as Al-Nassr beat Al-Ahli in "
+            "the Saudi Super Cup final. The former Real Madrid "
+            "forward, who played in Spain for nine years, lifted "
+            "the trophy in Riyadh."))
+
+    def test_entradilla_espanola_sigue_entrando(self):
+        # Si la historia es española, la entradilla lo dice: dentro.
+        self.assertTrue(es_relevante_espana(
+            "Eurovision announces host city for next year",
+            "The contest will be held in Madrid, Spain, after the "
+            "Spanish entry won last edition."))
+
     def test_sin_mencion_no_entra(self):
         self.assertFalse(es_relevante_espana(
             "France raises interest rates", "Paris announced the move."))
@@ -196,6 +215,26 @@ class TestTarjetasYCabecera(unittest.TestCase):
         self.assertIn("copiar enlace", html_tarjetas)
         self.assertIn("copiarEnlacePrisma", html_tarjetas)
         self.assertIn("wa.me", html_tarjetas)
+
+    def test_singular_cuenta_y_una_noticia_mas(self):
+        html_tarjetas = html_tarjetas_espana(
+            self.noticias, self.grupos, INFO, AHORA)
+        self.assertIn("1 medio</strong> cuenta esta historia",
+                      html_tarjetas)
+        self.assertIn("2 medios</strong> cuentan esta historia",
+                      html_tarjetas)
+        self.assertNotIn("1 medio</strong> cuentan", html_tarjetas)
+        # Tarjeta con 4 titulares distintos: resto = 1.
+        noticias = [
+            noticia("BBC World", "Spain wins Eurovision final", 15),
+            noticia("Le Monde", "Espagne remporte Eurovision", 16),
+            noticia("Die Welt", "Spanien gewinnt Eurovision", 17),
+            noticia("Reuters", "Spain celebrates Eurovision win", 18),
+        ]
+        html_tarjetas = html_tarjetas_espana(
+            noticias, [[0, 1, 2, 3]], INFO, AHORA)
+        self.assertIn("+ 1 noticia más", html_tarjetas)
+        self.assertNotIn("+ 1 noticias más", html_tarjetas)
 
     def test_escape_html(self):
         noticias = [noticia("BBC World",

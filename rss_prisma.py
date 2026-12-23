@@ -43,7 +43,7 @@ from enfoques import (html_lo_que_no_cuentan, html_mapa_enfoques,
                       medios_ausentes)
 from historias import (actualizar_historico, cargar_historico, clave_historia,
                        etiqueta_tiempo, fecha_iso as fecha_iso_noticia,
-                       guardar_historico, preparar_tarjeta)
+                       guardar_historico, preparar_tarjeta, etiqueta_noticias_mas)
 
 HISTORICO_FILE = "historico_historias.json"
 URL_PRISMA = "https://prismanews.github.io/prisma/"
@@ -636,7 +636,7 @@ def generar_index_html(noticias, grupos, fecha_legible, fecha_iso, cachebuster, 
             resto = len(tarjeta) - 3
             html += f'''
             <details class="ver-mas">
-                <summary>+ {resto} noticias más · línea de tiempo completa</summary>
+                <summary>{etiqueta_noticias_mas(resto)} · línea de tiempo completa</summary>
                 <div class="noticias-extra">
 '''
             for item in tarjeta[3:]:
@@ -895,6 +895,27 @@ def generar_sobre_html(fecha_legible, fecha_iso, cachebuster, medios_unicos):
             font-size: 1.2rem;
             color: var(--text-tertiary);
             font-style: italic;
+        }}
+        @media (max-width: 768px) {{
+            .about-card {{ padding: 24px 16px; }}
+            .hero-about {{ margin-bottom: 24px; padding-bottom: 18px; }}
+            .hero-about h1 {{ font-size: 1.7rem; line-height: 1.2; margin-bottom: 10px; }}
+            .hero-about p {{ font-size: 1rem; line-height: 1.5; }}
+            .about-section {{ margin-bottom: 24px; }}
+            .about-section h2 {{ font-size: 1.35rem; margin-bottom: 10px; }}
+            .about-section h2::before {{ font-size: 1.1rem; }}
+            .about-section p {{ font-size: 0.95rem; line-height: 1.6; margin-bottom: 12px; }}
+            .about-highlight {{ padding: 14px 16px; margin: 16px 0; }}
+            .contacto-box {{ padding: 18px 14px; margin: 24px 0 12px; }}
+            .contacto-box a {{ font-size: 1rem; padding: 8px 18px; }}
+            .firma {{ font-size: 1rem; margin-top: 24px; padding-top: 18px; }}
+        }}
+        @media (max-width: 480px) {{
+            .about-card {{ padding: 20px 14px; }}
+            .hero-about h1 {{ font-size: 1.45rem; }}
+            .hero-about p {{ font-size: 0.95rem; }}
+            .about-section h2 {{ font-size: 1.2rem; }}
+            .about-section p {{ font-size: 0.92rem; }}
         }}
     </style>
 </head>

@@ -23,7 +23,8 @@ import unicodedata
 import urllib.parse
 
 from agrupacion import clusterizar_con_guardia, etiqueta_medios
-from historias import etiqueta_tiempo, fecha_iso, preparar_tarjeta
+from historias import (etiqueta_noticias_mas, etiqueta_tiempo,
+                       fecha_iso, preparar_tarjeta)
 
 URL_ESPANA = "https://prismanews.github.io/prisma/espana.html"
 
@@ -103,9 +104,9 @@ def es_relevante_espana(titulo, resumen=""):
     """True solo si la noticia habla de verdad de España.
 
     - Entidad fuerte en el titular: entra.
-    - Sin entidad en el titular, el resumen tiene que traer dos
-      entidades fuertes distintas, o una fuerte y un contexto débil
-      en el titular. Una sola mención de pasada en el resumen (el
+    - Sin entidad en el titular, la entradilla del resumen (primera
+      frase) tiene que traer dos entidades fuertes distintas, o una
+      fuerte y un contexto débil en el titular. Una sola mención de pasada en el resumen (el
       diplomático que fue embajador en España, la lista de países
       donde pasa algo) no convierte la noticia en «sobre España».
     - Contexto débil a secas («congreso», «Ministerpräsident»,
@@ -115,7 +116,13 @@ def es_relevante_espana(titulo, resumen=""):
     titulo_norm = _normalizar(titulo)
     if _entidades_en(titulo_norm):
         return True
-    entidades_resumen = _entidades_en(_normalizar(resumen))
+    # Sin entidad en el titular, solo cuenta la entradilla del resumen
+    # (primera frase): una mención de fondo más adelante («el ex del
+    # Real Madrid, que jugó en España…» en una noticia de Arabia
+    # Saudí, intruso observado el 23/12/2026) no hace la noticia
+    # «sobre España». Si la historia es española, la entradilla lo dice.
+    entradilla = re.split(r"[.!?]", resumen or "", maxsplit=1)[0]
+    entidades_resumen = _entidades_en(_normalizar(entradilla))
     if len(entidades_resumen) >= 2:
         return True
     if len(entidades_resumen) == 1 and any(
@@ -275,7 +282,7 @@ def html_tarjetas_espana(noticias, grupos, info_medios, ahora_ts):
         html_tarjetas += f"""
         <div class="card" id="historia-{i + 1}" data-medios="{html.escape(','.join(medios_grupo), quote=True)}">
             <h2>{html.escape(titular)}</h2>
-            <div class="resumen">🌍 <strong>{etiqueta_medios(len(medios_grupo))}</strong> cuentan esta historia</div>
+            <div class="resumen">🌍 <strong>{etiqueta_medios(len(medios_grupo))}</strong> {"cuenta" if len(medios_grupo) == 1 else "cuentan"} esta historia</div>
 """
 
         def fila(item):
@@ -303,7 +310,7 @@ def html_tarjetas_espana(noticias, grupos, info_medios, ahora_ts):
             resto = len(tarjeta) - 3
             html_tarjetas += f"""
             <details class="ver-mas">
-                <summary>+ {resto} noticias más · línea de tiempo completa</summary>
+                <summary>{etiqueta_noticias_mas(resto)} · línea de tiempo completa</summary>
                 <div class="noticias-extra">
 """
             for item in tarjeta[3:]:

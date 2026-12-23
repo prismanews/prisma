@@ -6,8 +6,8 @@ sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
 
 from historias import (
     actualizar_historico, cargar_historico, clave_historia,
-    etiqueta_tiempo, guardar_historico, preparar_tarjeta,
-    tiempo_relativo,
+    etiqueta_noticias_mas, etiqueta_tiempo, guardar_historico,
+    preparar_tarjeta, tiempo_relativo,
 )
 
 AHORA = 1_800_000_000
@@ -154,3 +154,10 @@ class TestHistorico(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestEtiquetaNoticiasMas(unittest.TestCase):
+    def test_singular_y_plural(self):
+        self.assertEqual(etiqueta_noticias_mas(1), "+ 1 noticia más")
+        self.assertEqual(etiqueta_noticias_mas(2), "+ 2 noticias más")
+        self.assertEqual(etiqueta_noticias_mas(5), "+ 5 noticias más")
