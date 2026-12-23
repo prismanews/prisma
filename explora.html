@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <script>
+    (function () {
+        var tema = 'auto';
+        try {
+            var guardado = localStorage.getItem('prisma-tema');
+            if (guardado === 'claro' || guardado === 'oscuro' || guardado === 'auto') {
+                tema = guardado;
+            }
+        } catch (e) { /* sin localStorage: automático */ }
+        document.documentElement.setAttribute('data-tema', tema);
+        document.addEventListener('DOMContentLoaded', function () {
+            var botones = document.querySelectorAll('[data-tema-opcion]');
+            function marcar(actual) {
+                botones.forEach(function (b) {
+                    b.setAttribute('aria-pressed',
+                        b.getAttribute('data-tema-opcion') === actual ? 'true' : 'false');
+                });
+            }
+            marcar(tema);
+            botones.forEach(function (b) {
+                b.addEventListener('click', function () {
+                    tema = b.getAttribute('data-tema-opcion');
+                    document.documentElement.setAttribute('data-tema', tema);
+                    try { localStorage.setItem('prisma-tema', tema); } catch (e) {}
+                    marcar(tema);
+                });
+            });
+        });
+    })();
+    </script>
+    <title>Prisma Explora | Busca historias y compara medios</title>
+    <meta name="description" content="Busca en el archivo de Prisma por tema, medio y fecha: qué ha publicado cada medio, cuándo y cómo lo ha enfocado.">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://prismanews.github.io/prisma/explora.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Prisma">
+    <meta property="og:locale" content="es_ES">
+    <meta property="og:title" content="Prisma Explora | Busca historias y compara medios">
+    <meta property="og:description" content="Qué ha publicado cada medio, cuándo y cómo lo ha enfocado. Archivo buscable de historias comparadas.">
+    <meta property="og:image" content="https://prismanews.github.io/prisma/Logo.PNG">
+    <meta property="og:url" content="https://prismanews.github.io/prisma/explora.html">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="prisma.css?v=1798062815">
+    <style>
+        .explora-buscador { background: var(--bg-primary); border: 1px solid var(--border-light);
+            border-radius: var(--radius-lg); padding: 16px 20px; margin-bottom: 20px;
+            box-shadow: var(--shadow-sm); display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+        .explora-buscador input[type="search"] { flex: 1 1 220px; padding: 10px 16px;
+            border-radius: 40px; border: 1px solid var(--border-medium);
+            background: var(--bg-primary); color: var(--text-primary); font-size: 14px; }
+        .explora-buscador select { padding: 9px 12px; border-radius: 30px;
+            border: 1px solid var(--border-medium); background: var(--bg-primary);
+            color: var(--text-primary); font-size: 13px; cursor: pointer; }
+        .explora-conteo { font-size: 13px; color: var(--text-secondary); margin: 0 0 16px; }
+        .explora-card h2 { font-size: 20px; margin-bottom: 8px; }
+        .explora-meta { font-size: 13px; color: var(--text-secondary); margin: 0 0 10px; }
+        .explora-titulares { list-style: none; margin: 0; padding: 0; }
+        .explora-titulares li { padding: 6px 0; border-top: 1px solid var(--border-light);
+            font-size: 14px; color: var(--text-secondary); }
+        .explora-titulares strong { color: var(--accent); text-transform: uppercase;
+            font-size: 12px; letter-spacing: 0.5px; }
+        .explora-titulares time { font-size: 12px; white-space: nowrap; }
+        .explora-vacio { background: var(--bg-primary); border: 1px solid var(--border-light);
+            border-radius: var(--radius-lg); padding: 24px; color: var(--text-secondary); }
+        @media (max-width: 768px) {
+            .explora-buscador { padding: 12px; gap: 8px; }
+            .explora-buscador input[type="search"] { flex-basis: 100%; }
+            .explora-buscador select { flex: 1; min-width: 0; }
+            .explora-card h2 { font-size: 17px; }
+        }
+</style>
+</head>
+<body>
+    <header class="header glass">
+        <div class="header-content">
+            <div class="logo">
+                <img src="Logo.PNG" class="logo-img" alt="Prisma" onerror="this.style.display='none'">
+                <a href="index.html" class="logo-link">PRISMA</a>
+            </div>
+            <div class="header-text">
+                <p class="claim">EL COMPARADOR DE MEDIOS CON IA</p>
+                <p class="explicacion">Explora el archivo: busca un tema y mira <strong>qué ha publicado cada medio, cuándo y cómo lo ha enfocado</strong>.</p>
+                <div class="stats">📰 21 medios · <time datetime="2026-12-23T21:53:35.517084">Actualizado: 23/12/2026 21:53</time></div>
+            </div>
+            <nav class="nav">
+                <a href="index.html">Inicio</a>
+                <a href="explora.html" class="active">🔎 Explora</a>
+                <a href="sobre.html">Sobre Prisma</a>
+                <a href="espana.html">🌍 España en el mundo</a>
+                <a href="mailto:ovalero@gmail.com">Contacto</a>
+            </nav>
+            <div class="tema-selector" role="group" aria-label="Tema de la página">
+                <button type="button" data-tema-opcion="claro" aria-pressed="false" title="Modo claro" aria-label="Modo claro">☀️</button>
+                <button type="button" data-tema-opcion="oscuro" aria-pressed="false" title="Modo oscuro" aria-label="Modo oscuro">🌙</button>
+                <button type="button" data-tema-opcion="auto" aria-pressed="false" title="Automático: sigue tu dispositivo" aria-label="Automático: sigue tu dispositivo">⚙️</button>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+
+        <div class="explora-buscador">
+            <input type="search" id="explora-texto" autocomplete="off"
+                   placeholder="🔍 Busca un tema, un titular o un medio (ej. vivienda)"
+                   aria-label="Buscar en el archivo de historias">
+            <select id="explora-medio" aria-label="Filtrar por medio">
+                <option value="">Todos los medios</option>
+                <option value="Applesfera">Applesfera</option><option value="El Español">El Español</option><option value="El Mundo">El Mundo</option><option value="El País">El País</option><option value="Europa Press">Europa Press</option><option value="HuffPost">HuffPost</option><option value="Infolibre">Infolibre</option><option value="La Vanguardia">La Vanguardia</option><option value="Microsiervos">Microsiervos</option><option value="Moncloa.com">Moncloa.com</option><option value="OK Diario">OK Diario</option><option value="The Objective">The Objective</option><option value="Verne">Verne</option><option value="Xataka">Xataka</option><option value="Yorokobu">Yorokobu</option><option value="eldiario.es">eldiario.es</option>
+            </select>
+            <select id="explora-fecha" aria-label="Filtrar por fecha">
+                <option value="todo">Todas las fechas</option>
+                <option value="hoy">Hoy</option>
+                <option value="ayer">Ayer</option>
+                <option value="7dias">Últimos 7 días</option>
+            </select>
+        </div>
+        <p class="explora-conteo" id="explora-conteo"></p>
+        <div class="explora-vacio" id="explora-sin-resultados" style="display:none">
+            Ninguna historia del archivo coincide con esa búsqueda.
+            Prueba con otro tema o amplía la fecha.
+        </div>
+        
+        <article class="card explora-card" data-busqueda="hoy: clint, eastwood y ultimo el mundo infolibre la vanguardia eldiario.es muere clint eastwood, el ultimo gran vaquero del cine, a los 96 anos clint eastwood, el director que nos enseno las heridas humanas clint eastwood: herencias del clasicismo clint eastwood, el ultimo hombre del oeste"
+                 data-medios="[&quot;El Mundo&quot;, &quot;Infolibre&quot;, &quot;La Vanguardia&quot;, &quot;eldiario.es&quot;]" data-dia="2026-12-23"
+                 data-ts="1798062816">
+            <h2>Hoy: Clint, eastwood y último</h2>
+            <p class="explora-meta">Última actividad: 23/12/2026 · 22:53 · 4 medios · 4 titulares · <a href="index.html#historia-2">ver en portada</a></p>
+            <ul class="explora-titulares">
+                <li><strong>Infolibre:</strong> <a href="https://www.infolibre.es/cultura/cine/muere-clint-eastwood-ultimo-gran-vaquero-cine-96-anos_1_2243176.html" target="_blank" rel="noopener">Muere Clint Eastwood, el último gran vaquero del cine, a los 96 años</a> <time datetime="2026-12-23T07:59:51+00:00">23/12 · 08:59 · hace 13 horas</time></li><li><strong>El Mundo:</strong> <a href="https://www.elmundo.es/cultura/2026/12/23/6b2beecbe85ece930c8b45ac.html" target="_blank" rel="noopener">Clint Eastwood, el director que nos enseñó las heridas humanas</a> <time datetime="2026-12-23T16:13:43+00:00">23/12 · 17:13 · hace 5 horas</time></li><li><strong>La Vanguardia:</strong> <a href="https://www.lavanguardia.com/cultura/20261223/11716020/clint-eastwood-herencias-clasicismo.html" target="_blank" rel="noopener">Clint Eastwood: herencias del clasicismo</a> <time datetime="2026-12-23T18:20:04+00:00">23/12 · 19:20 · hace 3 horas</time></li><li><strong>eldiario.es:</strong> <a href="https://www.eldiario.es/cultura/cine/clint-eastwood-ultimo-hombre-oeste_129_13757341.html" target="_blank" rel="noopener">Clint Eastwood, el último hombre del Oeste</a> <time datetime="2026-12-23T19:31:47+00:00">23/12 · 20:31 · hace 2 horas</time></li>
+            </ul>
+        </article>
+        <article class="card explora-card" data-busqueda="hoy: alvarez, toledo y congreso el mundo europa press infolibre alvarez de toledo busca regenerar el congreso ejerciendo con &quot;independencia&quot; y con el espanol como &quot;lengua comun&quot; colau dice que alvarez de toledo empieza &quot;mal&quot; al frente del congreso y le acusa de querer confrontar y crispar alvarez de toledo promete reformar el reglamento del congreso y reivindica el uso del espanol en la camara alvarez de toledo destituye de manera fulminante al letrado mayor del congreso"
+                 data-medios="[&quot;El Mundo&quot;, &quot;Europa Press&quot;, &quot;Infolibre&quot;]" data-dia="2026-12-23"
+                 data-ts="1798062816">
+            <h2>Hoy: Álvarez, toledo y congreso</h2>
+            <p class="explora-meta">Última actividad: 23/12/2026 · 22:53 · 3 medios · 4 titulares · <a href="index.html#historia-4">ver en portada</a></p>
+            <ul class="explora-titulares">
+                <li><strong>Europa Press:</strong> <a href="https://www.europapress.es/nacional/noticia-alvarez-toledo-promete-regenerar-congreso-presidir-independencia-espanol-lengua-comun-20261223141331.html" target="_blank" rel="noopener">Álvarez de Toledo busca regenerar el Congreso ejerciendo con &quot;independencia&quot; y con el español como &quot;lengua común&quot;</a> <time datetime="2026-12-23T13:13:31+00:00">23/12 · 14:13 · hace 8 horas</time></li><li><strong>Europa Press:</strong> <a href="https://www.europapress.es/nacional/noticia-colau-dice-alvarez-toledo-empieza-mal-frente-congreso-le-acusa-querer-confrontar-crispar-20261223150322.html" target="_blank" rel="noopener">Colau dice que Álvarez de Toledo empieza &quot;mal&quot; al frente del Congreso y le acusa de querer confrontar y crispar</a> <time datetime="2026-12-23T14:03:22+00:00">23/12 · 15:03 · hace 7 horas</time></li><li><strong>Infolibre:</strong> <a href="https://www.infolibre.es/politica/alvarez-toledo-promete-reformar-reglamento-congreso-reivindica-espanol-camara_1_2243242.html" target="_blank" rel="noopener">Álvarez de Toledo promete reformar el Reglamento del Congreso y reivindica el uso del español en la Cámara</a> <time datetime="2026-12-23T15:15:01+00:00">23/12 · 16:15 · hace 6 horas</time></li><li><strong>El Mundo:</strong> <a href="https://www.elmundo.es/espana/2026/12/23/6b2bec5bfc6c834a598b4579.html" target="_blank" rel="noopener">Álvarez de Toledo destituye de manera fulminante al letrado mayor del Congreso</a> <time datetime="2026-12-23T15:47:53+00:00">23/12 · 16:47 · hace 6 horas</time></li>
+            </ul>
+        </article>
+        <article class="card explora-card" data-busqueda="claves: nasa, ultimas y imagenes ok diario xataka la nasa ha mirado la tierra como lo harian unos extraterrestres, y el reflejo del mar nos delata las ultimas imagenes de mars odyssey: la nasa despide a la nave que paso 25 anos cartografiando marte"
+                 data-medios="[&quot;OK Diario&quot;, &quot;Xataka&quot;]" data-dia="2026-12-23"
+                 data-ts="1798062816">
+            <h2>Claves: Nasa, últimas y imágenes</h2>
+            <p class="explora-meta">Última actividad: 23/12/2026 · 22:53 · 2 medios · 2 titulares · <a href="index.html#historia-7">ver en portada</a></p>
+            <ul class="explora-titulares">
+                <li><strong>Xataka:</strong> <a href="https://www.xataka.com/espacio/nasa-ha-mirado-tierra-como-harian-unos-extraterrestres-reflejo-mar-nos-delata" target="_blank" rel="noopener">La NASA ha mirado la Tierra como lo harían unos extraterrestres, y el reflejo del mar nos delata</a> <time datetime="2026-12-23T19:00:29+00:00">23/12 · 20:00 · hace 2 horas</time></li><li><strong>OK Diario:</strong> <a href="https://okdiario.com/techy/nasa-mars-odyssey-ultimas-imagenes-marte-fin-mision-21460716" target="_blank" rel="noopener">Las últimas imágenes de Mars Odyssey: la NASA despide a la nave que pasó 25 años cartografiando Marte</a> <time datetime="2026-12-23T20:52:48+00:00">23/12 · 21:52 · hace 1 hora</time></li>
+            </ul>
+        </article>
+        <article class="card explora-card" data-busqueda="tema: comprobar, miercoles y diciembre el pais huffpost comprobar bonoloto hoy: resultado del miercoles 23 de diciembre y numeros premiados cupon diario de la once: comprobar sorteo del miercoles 23 de diciembre"
+                 data-medios="[&quot;El País&quot;, &quot;HuffPost&quot;]" data-dia="2026-12-23"
+                 data-ts="1798062816">
+            <h2>Tema: Comprobar, miércoles y diciembre</h2>
+            <p class="explora-meta">Última actividad: 23/12/2026 · 22:53 · 2 medios · 2 titulares · <a href="index.html#historia-8">ver en portada</a></p>
+            <ul class="explora-titulares">
+                <li><strong>HuffPost:</strong> <a href="https://www.huffingtonpost.es/loterias/comprobar-bonoloto-hoy-resultado-miercoles-23-diciembre-numeros-premiados-f202612.html" target="_blank" rel="noopener">Comprobar Bonoloto hoy: resultado del miércoles 23 de diciembre y números premiados</a> <time datetime="2026-12-23T19:37:23+00:00">23/12 · 20:37 · hace 2 horas</time></li><li><strong>El País:</strong> <a href="https://elpais.com/sorteos/2026-12-23/cupon-diario-de-la-once-comprobar-sorteo-del-miercoles-23-de-diciembre.html" target="_blank" rel="noopener">Cupón diario de la ONCE: comprobar sorteo del miércoles 23 de diciembre</a> <time datetime="2026-12-23T20:27:10+00:00">23/12 · 21:27 · hace 1 hora</time></li>
+            </ul>
+        </article>
+        <article class="card explora-card" data-busqueda="hoy: dron, finlandia y fuerza el espanol eldiario.es dos cazas f-18 de finlandia derriban con un misil aim-120 un dron ruso que habia penetrado en su espacio aereo la fuerza aerea finlandesa confirma que el dron derribado en finlandia procedia de rusia"
+                 data-medios="[&quot;El Español&quot;, &quot;eldiario.es&quot;]" data-dia="2026-12-23"
+                 data-ts="1798062816">
+            <h2>Hoy: Dron, finlandia y fuerza</h2>
+            <p class="explora-meta">Última actividad: 23/12/2026 · 22:53 · 2 medios · 2 titulares · <a href="index.html#historia-9">ver en portada</a></p>
+            <ul class="explora-titulares">
+                <li><strong>El Español:</strong> <a href="https://www.elespanol.com/observatorio-defensa/20261223/cazas-f-18-finlandia-derriban-misil-aim-120-dron-ruso-penetrado-espacio-aereo/1003744506043_0.html" target="_blank" rel="noopener">Dos cazas F-18 de Finlandia derriban con un misil AIM-120 un dron ruso que había penetrado en su espacio aéreo</a> <time datetime="2026-12-23T17:11:52+00:00">23/12 · 18:11 · hace 4 horas</time></li><li><strong>eldiario.es:</strong> <a href="https://www.eldiario.es/internacional/fuerza-aerea-finlandesa-confirma-dron-derribado-finlandia-procedia-rusia_1_13757342.html" target="_blank" rel="noopener">La Fuerza Aérea finlandesa confirma que el dron derribado en Finlandia procedía de Rusia</a> <time datetime="2026-12-23T19:20:51+00:00">23/12 · 20:20 · hace 2 horas</time></li>
+            </ul>
+        </article>
+        <article class="card explora-card" data-busqueda="tema: congreso, nombra y portavoz europa press moncloa.com pepa millan, francina armengol, rafael simancas y jaime de olano, nuevos vicepresidentes del congreso vox nombra portavoz del gpvox en el congreso a carlos hernandez quero y mantiene a figaredo como secretario general"
+                 data-medios="[&quot;Europa Press&quot;, &quot;Moncloa.com&quot;]" data-dia="2026-12-23"
+                 data-ts="1798062816">
+            <h2>Tema: Congreso, nombra y portavoz</h2>
+            <p class="explora-meta">Última actividad: 23/12/2026 · 22:53 · 2 medios · 2 titulares · <a href="index.html#historia-10">ver en portada</a></p>
+            <ul class="explora-titulares">
+                <li><strong>Europa Press:</strong> <a href="https://www.europapress.es/nacional/noticia-pepa-millan-francina-armengol-rafael-simancas-jaime-olano-nuevos-vicepresidentes-congreso-20261223123350.html" target="_blank" rel="noopener">Pepa Millán, Francina Armengol, Rafael Simancas y Jaime de Olano, nuevos vicepresidentes del Congreso</a> <time datetime="2026-12-23T11:33:50+00:00">23/12 · 12:33 · hace 10 horas</time></li><li><strong>Moncloa.com:</strong> <a href="https://www.moncloa.com/2026/12/23/vox-portavoz-congreso-hernandez-quero-3492745/" target="_blank" rel="noopener">Vox nombra portavoz del GPVOX en el Congreso a Carlos Hernández Quero y mantiene a Figaredo como secretario general</a> <time datetime="2026-12-23T19:01:45+00:00">23/12 · 20:01 · hace 2 horas</time></li>
+            </ul>
+        </article>
+        <article class="card explora-card" data-busqueda="en foco: catherine, pollard y historia europa press the objective eldiario.es la asamblea de la onu nombra secretaria general interina a catherine pollard catherine pollard jura su cargo como primera secretaria general en funciones en la historia de la onu catherine pollard hace historia al convertirse en la primera mujer al frente de la onu"
+                 data-medios="[&quot;Europa Press&quot;, &quot;The Objective&quot;, &quot;eldiario.es&quot;]" data-dia="2026-12-23"
+                 data-ts="1798062816">
+            <h2>En foco: Catherine, pollard y historia</h2>
+            <p class="explora-meta">Última actividad: 23/12/2026 · 22:53 · 3 medios · 3 titulares · <a href="index.html#historia-3">ver en portada</a></p>
+            <ul class="explora-titulares">
+                <li><strong>eldiario.es:</strong> <a href="https://www.eldiario.es/internacional/asamblea-onu-nombra-secretaria-general-interina-catherine-pollard_1_13757372.html" target="_blank" rel="noopener">La Asamblea de la ONU nombra secretaria general interina a Catherine Pollard</a> <time datetime="2026-12-23T20:17:36+00:00">23/12 · 21:17 · hace 1 hora</time></li><li><strong>Europa Press:</strong> <a href="https://www.europapress.es/internacional/noticia-catherine-pollard-jura-cargo-primera-secretaria-general-funciones-historia-onu-20261223212547.html" target="_blank" rel="noopener">Catherine Pollard jura su cargo como primera secretaria general en funciones en la historia de la ONU</a> <time datetime="2026-12-23T20:25:47+00:00">23/12 · 21:25 · hace 1 hora</time></li><li><strong>The Objective:</strong> <a href="https://theobjective.com/internacional/2026-12-23/catherine-pollard-historia-primera-mujer-frente-onu/" target="_blank" rel="noopener">Catherine Pollard hace historia al convertirse en la primera mujer al frente de la ONU</a> <time datetime="2026-12-23T21:04:17+00:00">23/12 · 22:04 · hace 49 minutos</time></li>
+            </ul>
+        </article>
+        <article class="card explora-card" data-busqueda="relevante: fill, f5a623st1 y fillrule yorokobu .st0, .st1 {fill: #f5a623;}.st1 {fill-rule: evenodd;} gaudi, un genio sin papeles .st0, .st1 {fill: #f5a623;}.st1 {fill-rule: evenodd;} desde las entranas: el viaje de la casqueria tradicional madrilena a la alta cocina"
+                 data-medios="[&quot;Yorokobu&quot;]" data-dia="2026-12-23"
+                 data-ts="1798062816">
+            <h2>Relevante: Fill, f5a623st1 y fillrule</h2>
+            <p class="explora-meta">Última actividad: 23/12/2026 · 22:53 · 1 medio · 2 titulares · <a href="index.html#historia-12">ver en portada</a></p>
+            <ul class="explora-titulares">
+                <li><strong>Yorokobu:</strong> <a href="https://yorokobu.es/gaudi-un-genio-sin-papeles/" target="_blank" rel="noopener">.st0, .st1 {fill: #F5A623;}.st1 {fill-rule: evenodd;} Gaudí, un genio sin papeles</a> <time datetime="2026-12-17T08:55:24+00:00">17/12 · hace 6 días · 09:55</time></li><li><strong>Yorokobu:</strong> <a href="https://yorokobu.es/la-tasqueria/" target="_blank" rel="noopener">.st0, .st1 {fill: #F5A623;}.st1 {fill-rule: evenodd;} Desde las entrañas: el viaje de la casquería tradicional madrileña a la alta cocina</a> <time datetime="2026-12-22T07:26:44+00:00">22/12 · ayer · 08:26</time></li>
+            </ul>
+        </article>
+        <article class="card explora-card" data-busqueda="hoy: consultas, ronda y diciembre el mundo europa press huffpost la vanguardia moncloa.com the objective eldiario.es felipe vi convoca la ronda de consultas para la investidura el 28 y 29 de diciembre sin un acuerdo por ahora entre pp y vox felipe vi cita a los partidos el 28 y 29 de diciembre para sondear los apoyos a feijoo para su investidura el rey convoca la ronda de consultas con los partidos para proponer un candidato a presidente del gobierno el rey recibira a los partidos el 28 y 29 de diciembre para las consultas de investidura felipe vi celebrara los dias 28 y 29 de diciembre la ronda de consultas para encargar a feijoo la formacion de gobierno felipe vi convoca su undecima ronda de consultas el 28 y 29 de diciembre para la investidura de feijoo: iguala en 12 anos la marca de juan carlos i en 38 la zarzuela fija la ronda de consultas del rey para el 28 y 29 de diciembre: las claves de la investidura de feijoo felipe vi activa la ronda de consultas del rey tras recibir a los presidentes de congreso y senado"
+                 data-medios="[&quot;El Mundo&quot;, &quot;Europa Press&quot;, &quot;HuffPost&quot;, &quot;La Vanguardia&quot;, &quot;Moncloa.com&quot;, &quot;The Objective&quot;, &quot;eldiario.es&quot;]" data-dia="2026-12-23"
+                 data-ts="1798062816">
+            <h2>Hoy: Consultas, ronda y diciembre</h2>
+            <p class="explora-meta">Última actividad: 23/12/2026 · 22:53 · 7 medios · 8 titulares · <a href="index.html#historia-1">ver en portada</a></p>
+            <ul class="explora-titulares">
+                <li><strong>eldiario.es:</strong> <a href="https://www.eldiario.es/politica/felipe-vi-convoca-ronda-consultas-investidura-28-29-diciembre-acuerdo-ahora-pp-vox_1_13757336.html" target="_blank" rel="noopener">Felipe VI convoca la ronda de consultas para la investidura el 28 y 29 de diciembre sin un acuerdo por ahora entre PP y Vox</a> <time datetime="2026-12-23T19:20:00+00:00">23/12 · 20:20 · hace 2 horas</time></li><li><strong>Europa Press:</strong> <a href="https://www.europapress.es/nacional/noticia-felipe-vi-cita-partidos-28-29-diciembre-sondear-apoyos-feijoo-investidura-20261223202133.html" target="_blank" rel="noopener">Felipe VI cita a los partidos el 28 y 29 de diciembre para sondear los apoyos a Feijóo para su investidura</a> <time datetime="2026-12-23T19:21:33+00:00">23/12 · 20:21 · hace 2 horas</time></li><li><strong>La Vanguardia:</strong> <a href="https://www.lavanguardia.com/politica/20261223/11716055/rey-recibira-partidos-lunes-martes-proponer-candidato-investidura-presidente-gobierno-servimedia20261223.html" target="_blank" rel="noopener">El Rey convoca la ronda de consultas con los partidos para proponer un candidato a presidente del Gobierno</a> <time datetime="2026-12-23T19:21:38+00:00">23/12 · 20:21 · hace 2 horas</time></li><li><strong>The Objective:</strong> <a href="https://theobjective.com/espana/politica/2026-12-23/rey-recibira-partidos-28-29-diciembre-consultas-investidura/" target="_blank" rel="noopener">El Rey recibirá a los partidos el 28 y 29 de diciembre para las consultas de investidura</a> <time datetime="2026-12-23T19:30:46+00:00">23/12 · 20:30 · hace 2 horas</time></li><li><strong>HuffPost:</strong> <a href="https://www.huffingtonpost.es/politica/felipe-vi-celebrara-dias-28-29-diciembre-ronda-consultas-encargar-feijoo-formacion-gobierno-f202612.html" target="_blank" rel="noopener">Felipe VI celebrará los días 28 y 29 de diciembre la ronda de consultas para encargar a Feijóo la formación de Gobierno</a> <time datetime="2026-12-23T20:20:06+00:00">23/12 · 21:20 · hace 1 hora</time></li><li><strong>El Mundo:</strong> <a href="https://www.elmundo.es/espana/2026/12/23/6b2ba266fdddff171d8b45a1.html" target="_blank" rel="noopener">Felipe VI convoca su undécima ronda de consultas el 28 y 29 de diciembre para la investidura de Feijóo: iguala en 12 años la marca de Juan Carlos I en 38</a> <time datetime="2026-12-23T20:32:11+00:00">23/12 · 21:32 · hace 1 hora</time></li><li><strong>Moncloa.com:</strong> <a href="https://www.moncloa.com/2026/12/23/ronda-consultas-rey-investidura-feijoo-3492794/" target="_blank" rel="noopener">La Zarzuela fija la ronda de consultas del Rey para el 28 y 29 de diciembre: las claves de la investidura de Feijóo</a> <time datetime="2026-12-23T21:24:39+00:00">23/12 · 22:24 · hace 28 minutos</time></li><li><strong>Moncloa.com:</strong> <a href="https://www.moncloa.com/2026/12/23/ronda-consultas-rey-zarzuela-investidura-3492804/" target="_blank" rel="noopener">Felipe VI activa la ronda de consultas del Rey tras recibir a los presidentes de Congreso y Senado</a> <time datetime="2026-12-23T21:24:48+00:00">23/12 · 22:24 · hace 28 minutos</time></li>
+            </ul>
+        </article>
+        <article class="card explora-card" data-busqueda="portada: banco, central y primer el espanol el pais la lista estudiantil de serbia elige a un exgobernador del banco central como candidato a primer ministro los estudiantes eligen al exjefe del banco central dejan soskic como primer ministro para cerrar la era de vucic en serbia"
+                 data-medios="[&quot;El Español&quot;, &quot;El País&quot;]" data-dia="2026-12-23"
+                 data-ts="1798062816">
+            <h2>Portada: Banco, central y primer</h2>
+            <p class="explora-meta">Última actividad: 23/12/2026 · 22:53 · 2 medios · 2 titulares · <a href="index.html#historia-6">ver en portada</a></p>
+            <ul class="explora-titulares">
+                <li><strong>El País:</strong> <a href="https://elpais.com/internacional/2026-12-23/la-lista-estudiantil-de-serbia-elige-a-un-exgobernador-del-banco-central-como-candidato-a-primer-ministro.html" target="_blank" rel="noopener">La Lista Estudiantil de Serbia elige a un exgobernador del banco central como candidato a primer ministro</a> <time datetime="2026-12-23T18:38:02+00:00">23/12 · 19:38 · hace 3 horas</time></li><li><strong>El Español:</strong> <a href="https://www.elespanol.com/mundo/europa/20261223/estudiantes-eligen-exjefe-banco-central-dejan-soskic-primer-ministro-cerrar-vucic-serbia/1003744506296_0.html" target="_blank" rel="noopener">Los estudiantes eligen al exjefe del Banco Central Dejan Soskic como primer ministro para cerrar la era de Vucic en Serbia</a> <time datetime="2026-12-23T21:16:49+00:00">23/12 · 22:16 · hace 36 minutos</time></li>
+            </ul>
+        </article>
+        <article class="card explora-card" data-busqueda="relevante: apple, alerta y ataque applesfera chantaje a apple: unos hackers amenazan con publicar datos de productos sin lanzar apple alerta de un &quot;ataque extremadamente sofisticado&quot;. tiene solucion, pero depende de nosotros"
+                 data-medios="[&quot;Applesfera&quot;]" data-dia="2026-12-23"
+                 data-ts="1798062816">
+            <h2>Relevante: Apple, alerta y ataque</h2>
+            <p class="explora-meta">Última actividad: 23/12/2026 · 22:53 · 1 medio · 2 titulares · <a href="index.html#historia-11">ver en portada</a></p>
+            <ul class="explora-titulares">
+                <li><strong>Applesfera:</strong> <a href="https://www.applesfera.com/seguridad/chantaje-a-apple-unos-hackers-amenazan-publicar-datos-productos-lanzar" target="_blank" rel="noopener">Chantaje a Apple: unos hackers amenazan con publicar datos de productos sin lanzar</a> <time datetime="2026-12-23T10:00:32+00:00">23/12 · 11:00 · hace 11 horas</time></li><li><strong>Applesfera:</strong> <a href="https://www.applesfera.com/seguridad/apple-alerta-ataque-extremadamente-sofisticado-tiene-solucion-depende-nosotros" target="_blank" rel="noopener">Apple alerta de un &quot;ataque extremadamente sofisticado&quot;. Tiene solución, pero depende de nosotros</a> <time datetime="2026-12-23T13:00:31+00:00">23/12 · 14:00 · hace 8 horas</time></li>
+            </ul>
+        </article>
+        <article class="card explora-card" data-busqueda="portada: tregua, ucrania y rusia el mundo europa press ucrania llega a nochebuena con una tregua que expira la noche de navidad tras otra sangrienta jornada con al menos 15 muertos en ataques rusos contra zaporiyia y kiev rusia anuncia el comienzo de la primera tregua de estas navidades en ucrania"
+                 data-medios="[&quot;El Mundo&quot;, &quot;Europa Press&quot;]" data-dia="2026-12-23"
+                 data-ts="1798062816">
+            <h2>Portada: Tregua, ucrania y rusia</h2>
+            <p class="explora-meta">Última actividad: 23/12/2026 · 22:53 · 2 medios · 2 titulares · <a href="index.html#historia-5">ver en portada</a></p>
+            <ul class="explora-titulares">
+                <li><strong>El Mundo:</strong> <a href="https://www.elmundo.es/internacional/2026/12/23/6b2be3eefdddff9f458b45b2.html" target="_blank" rel="noopener">Ucrania llega a Nochebuena con una tregua que expira la noche de Navidad tras otra sangrienta jornada con al menos 15 muertos en ataques rusos contra Zaporiyia y Kiev</a> <time datetime="2026-12-23T21:07:33+00:00">23/12 · 22:07 · hace 46 minutos</time></li><li><strong>Europa Press:</strong> <a href="https://www.europapress.es/internacional/noticia-rusia-anuncia-comienzo-primera-tregua-navidades-ucrania-20261223221858.html" target="_blank" rel="noopener">Rusia anuncia el comienzo de la primera tregua de estas Navidades en Ucrania</a> <time datetime="2026-12-23T21:18:58+00:00">23/12 · 22:18 · hace 34 minutos</time></li>
+            </ul>
+        </article>
+        <article class="card explora-card" data-busqueda="hoy: verne, nuestro y gran verne hasta pronto: verne se despide de sus lectores verne, nuestro gran medio digital"
+                 data-medios="[&quot;Verne&quot;]" data-dia="2026-12-23"
+                 data-ts="1798062816">
+            <h2>Hoy: Verne, nuestro y gran</h2>
+            <p class="explora-meta">Última actividad: 23/12/2026 · 22:53 · 1 medio · 2 titulares · <a href="index.html#historia-13">ver en portada</a></p>
+            <ul class="explora-titulares">
+                <li><strong>Verne:</strong> <a href="https://verne.elpais.com/verne/2021/03/02/articulo/1614682425_888407.html" target="_blank" rel="noopener">Hasta pronto: Verne se despide de sus lectores</a> <time datetime="2021-03-05T11:55:21+00:00">05/03 · hace 2119 días · 12:55</time></li><li><strong>Verne:</strong> <a href="https://verne.elpais.com/verne/2021/03/02/articulo/1614687109_114497.html" target="_blank" rel="noopener">Verne, nuestro gran medio digital</a> <time datetime="2021-03-05T11:56:07+00:00">05/03 · hace 2119 días · 12:56</time></li>
+            </ul>
+        </article>
+        <article class="card explora-card" data-busqueda="tema: reducir, congreso y mitad el mundo el pais the objective pp y vox plantean recortar a la mitad la subvencion fija a los grupos y la oposicion denuncia un intento de &quot;asfixiar&quot; a las minorias la mesa del congreso cesa al letrado mayor y propone reducir a la mitad la asignacion por grupo parlamentario pp y vox pactan reducir hasta 30.000 euros las asignaciones de los partidos en el congreso"
+                 data-medios="[&quot;El Mundo&quot;, &quot;El País&quot;, &quot;The Objective&quot;]" data-dia="2026-12-23"
+                 data-ts="1798061183">
+            <h2>Tema: Reducir, congreso y mitad</h2>
+            <p class="explora-meta">Última actividad: 23/12/2026 · 22:26 · 3 medios · 3 titulares</p>
+            <ul class="explora-titulares">
+                <li><strong>El Mundo:</strong> <a href="https://www.elmundo.es/espana/2026/12/23/6b2c0851e4d4d8f5718b456f.html" target="_blank" rel="noopener">PP y Vox plantean recortar a la mitad la subvención fija a los grupos y la oposición denuncia un intento de &quot;asfixiar&quot; a las minorías</a> <time datetime="2026-12-23T17:52:08+00:00">23/12 · 18:52 · hace 4 horas</time></li><li><strong>El País:</strong> <a href="https://elpais.com/espana/2026-12-23/la-mesa-del-congreso-cesa-al-letrado-mayor-y-propone-reducir-a-la-mitad-la-asignacion-por-grupo-parlamentario.html" target="_blank" rel="noopener">La Mesa del Congreso cesa al letrado mayor y propone reducir a la mitad la asignación por grupo parlamentario</a> <time datetime="2026-12-23T18:16:03+00:00">23/12 · 19:16 · hace 3 horas</time></li><li><strong>The Objective:</strong> <a href="https://theobjective.com/espana/politica/2026-12-23/pp-vox-reducir-asignaciones-mensuales/" target="_blank" rel="noopener">PP y Vox pactan reducir hasta 30.000 euros las asignaciones de los partidos en el Congreso</a> <time datetime="2026-12-23T19:08:21+00:00">23/12 · 20:08 · hace 2 horas</time></li>
+            </ul>
+        </article>
+        <article class="card explora-card" data-busqueda="relevante: estacion, espacial y internacional microsiervos xataka falla uno de los dos circuitos de refrigeracion de la estacion espacial internacional la nasa programa al menos dos paseos espaciales para reparar el sistema de refrigeracion de la estacion espacial internacional los astronautas de la estacion espacial internacional esperaban una nochebuena tranquila. hasta que algo se volvio a romper"
+                 data-medios="[&quot;Microsiervos&quot;, &quot;Xataka&quot;]" data-dia="2026-12-23"
+                 data-ts="1798061183">
+            <h2>Relevante: Estación, espacial y internacional</h2>
+            <p class="explora-meta">Última actividad: 23/12/2026 · 22:26 · 2 medios · 3 titulares</p>
+            <ul class="explora-titulares">
+                <li><strong>Microsiervos:</strong> <a href="http://www.microsiervos.com/archivo/espacio/falla-uno-de-dos-circuitos-refrigeracion-estacion-espacial.html" target="_blank" rel="noopener">Falla uno de los dos circuitos de refrigeración de la Estación Espacial Internacional</a> <time datetime="2026-12-22T13:00:00+00:00">22/12 · ayer · 14:00</time></li><li><strong>Microsiervos:</strong> <a href="http://www.microsiervos.com/archivo/espacio/nasa-programa-paseos-espaciales-reparacion-sistema-refrigeracion-estacion-espacial-internacional.html" target="_blank" rel="noopener">La NASA programa al menos dos paseos espaciales para reparar el sistema de refrigeración de la Estación Espacial Internacional</a> <time datetime="2026-12-23T09:30:00+00:00">23/12 · 10:30 · hace 12 horas</time></li><li><strong>Xataka:</strong> <a href="https://www.xataka.com/espacio/estacion-espacial-internacional-tiene-problema-su-refrigeracion-dos-astronautas-tendran-que-trabajar-nochebuena-para-solucionarlo" target="_blank" rel="noopener">Los astronautas de la Estación Espacial Internacional esperaban una Nochebuena tranquila. Hasta que algo se volvió a romper</a> <time datetime="2026-12-23T16:30:26+00:00">23/12 · 17:30 · hace 5 horas</time></li>
+            </ul>
+        </article>
+        <article class="card explora-card" data-busqueda="portada: spacex, acusa y ucrania microsiervos the objective spacex consigue un exito rotundo con el starship 16 spacex acusa a ucrania de utilizar starlink sin autorizacion en operaciones con drones"
+                 data-medios="[&quot;Microsiervos&quot;, &quot;The Objective&quot;]" data-dia="2026-12-23"
+                 data-ts="1798061183">
+            <h2>Portada: Spacex, acusa y ucrania</h2>
+            <p class="explora-meta">Última actividad: 23/12/2026 · 22:26 · 2 medios · 2 titulares</p>
+            <ul class="explora-titulares">
+                <li><strong>Microsiervos:</strong> <a href="http://www.microsiervos.com/archivo/espacio/spacex-exito-rotundo-starhsip-16.html" target="_blank" rel="noopener">SpaceX consigue un éxito rotundo con el Starship 16</a> <time datetime="2026-12-22T20:00:00+00:00">22/12 · ayer · 21:00</time></li><li><strong>The Objective:</strong> <a href="https://theobjective.com/tecnologia/2026-12-23/spacex-ucrania-utilizar-starlink-sin-autorizacion/" target="_blank" rel="noopener">SpaceX acusa a Ucrania de utilizar Starlink sin autorización en operaciones con drones</a> <time datetime="2026-12-23T20:50:33+00:00">23/12 · 21:50 · hace 1 hora</time></li>
+            </ul>
+        </article>
+        <article class="card explora-card" data-busqueda="portada: clint, eastwood y emocionante huffpost la vanguardia “no me gustaba doblar a clint eastwood porque era muy hieratico, hablaba con monosilabos” la emocionante despedida de arnold schwarzenegger a clint eastwood: &quot;apenas decia una palabra y no podias mirar a nadie mas&quot;"
+                 data-medios="[&quot;HuffPost&quot;, &quot;La Vanguardia&quot;]" data-dia="2026-12-23"
+                 data-ts="1798061183">
+            <h2>Portada: Clint, eastwood y emocionante</h2>
+            <p class="explora-meta">Última actividad: 23/12/2026 · 22:26 · 2 medios · 2 titulares</p>
+            <ul class="explora-titulares">
+                <li><strong>La Vanguardia:</strong> <a href="https://www.lavanguardia.com/cultura/20261223/11716016/eastwood-doblaje-hieratico-constantino-romero.html" target="_blank" rel="noopener">“No me gustaba doblar a Clint Eastwood porque era muy hierático, hablaba con monosílabos”</a> <time datetime="2026-12-23T17:59:41+00:00">23/12 · 18:59 · hace 3 horas</time></li><li><strong>HuffPost:</strong> <a href="https://www.huffingtonpost.es/virales/la-emocionante-despedida-arnold-schwarzenegger-clint-eastwood-apenas-decia-palabra-podia-mirar-nadie-mas-f202612.html" target="_blank" rel="noopener">La emocionante despedida de Arnold Schwarzenegger a Clint Eastwood: &quot;Apenas decía una palabra y no podías mirar a nadie más&quot;</a> <time datetime="2026-12-23T19:08:52+00:00">23/12 · 20:08 · hace 2 horas</time></li>
+            </ul>
+        </article>
+        <article class="card explora-card" data-busqueda="tema: tregua, ucrania y rusia el mundo el pais europa press rusia bombardea ucrania y mata al menos a 15 personas horas antes de la tregua de navidad ucrania llega a nochebuena con una tregua que expira la noche de navidad tras otra sangrienta jornada con al menos 15 muertos en ataques rusos contra zaporiyia y kiev rusia anuncia el comienzo de la primera tregua de estas navidades en ucrania"
+                 data-medios="[&quot;El Mundo&quot;, &quot;El País&quot;, &quot;Europa Press&quot;]" data-dia="2026-12-23"
+                 data-ts="1798061183">
+            <h2>Tema: Tregua, ucrania y rusia</h2>
+            <p class="explora-meta">Última actividad: 23/12/2026 · 22:26 · 3 medios · 3 titulares</p>
+            <ul class="explora-titulares">
+                <li><strong>El País:</strong> <a href="https://elpais.com/internacional/2026-12-23/rusia-bombardea-ucrania-y-mata-al-menos-a-12-personas-en-visperas-de-la-tregua-de-navidad.html" target="_blank" rel="noopener">Rusia bombardea Ucrania y mata al menos a 15 personas horas antes de la tregua de Navidad</a> <time datetime="2026-12-23T18:00:18+00:00">23/12 · 19:00 · hace 3 horas</time></li><li><strong>El Mundo:</strong> <a href="https://www.elmundo.es/internacional/2026/12/23/6b2be3eefdddff9f458b45b2.html" target="_blank" rel="noopener">Ucrania llega a Nochebuena con una tregua que expira la noche de Navidad tras otra sangrienta jornada con al menos 15 muertos en ataques rusos contra Zaporiyia y Kiev</a> <time datetime="2026-12-23T19:08:01+00:00">23/12 · 20:08 · hace 2 horas</time></li><li><strong>Europa Press:</strong> <a href="https://www.europapress.es/internacional/noticia-rusia-anuncia-comienzo-primera-tregua-navidades-ucrania-20261223221858.html" target="_blank" rel="noopener">Rusia anuncia el comienzo de la primera tregua de estas Navidades en Ucrania</a> <time datetime="2026-12-23T21:18:58+00:00">23/12 · 22:18 · hace 34 minutos</time></li>
+            </ul>
+        </article>
+        <article class="card explora-card" data-busqueda="relevante: diciembre, felipe y consultas el mundo europa press huffpost the objective eldiario.es felipe vi convoca la ronda de consultas para la investidura el 28 y 29 de diciembre sin un acuerdo por ahora entre pp y vox felipe vi cita a los partidos el 28 y 29 de diciembre para sondear los apoyos a feijoo para su investidura el rey recibira a los partidos el 28 y 29 de diciembre para las consultas de investidura felipe vi celebrara los dias 28 y 29 de diciembre la ronda de consultas para encargar a feijoo la formacion de gobierno felipe vi convoca su undecima ronda de consultas el 28 y 29 de diciembre para la investidura de feijoo: iguala en 12 anos la marca de juan carlos i en 38"
+                 data-medios="[&quot;El Mundo&quot;, &quot;Europa Press&quot;, &quot;HuffPost&quot;, &quot;The Objective&quot;, &quot;eldiario.es&quot;]" data-dia="2026-12-23"
+                 data-ts="1798060250">
+            <h2>Relevante: Diciembre, felipe y consultas</h2>
+            <p class="explora-meta">Última actividad: 23/12/2026 · 22:10 · 5 medios · 5 titulares</p>
+            <ul class="explora-titulares">
+                <li><strong>eldiario.es:</strong> <a href="https://www.eldiario.es/politica/felipe-vi-convoca-ronda-consultas-investidura-28-29-diciembre-acuerdo-ahora-pp-vox_1_13757336.html" target="_blank" rel="noopener">Felipe VI convoca la ronda de consultas para la investidura el 28 y 29 de diciembre sin un acuerdo por ahora entre PP y Vox</a> <time datetime="2026-12-23T19:20:00+00:00">23/12 · 20:20 · hace 2 horas</time></li><li><strong>Europa Press:</strong> <a href="https://www.europapress.es/nacional/noticia-felipe-vi-cita-partidos-28-29-diciembre-sondear-apoyos-feijoo-investidura-20261223202133.html" target="_blank" rel="noopener">Felipe VI cita a los partidos el 28 y 29 de diciembre para sondear los apoyos a Feijóo para su investidura</a> <time datetime="2026-12-23T19:21:33+00:00">23/12 · 20:21 · hace 2 horas</time></li><li><strong>The Objective:</strong> <a href="https://theobjective.com/espana/politica/2026-12-23/rey-recibira-partidos-28-29-diciembre-consultas-investidura/" target="_blank" rel="noopener">El Rey recibirá a los partidos el 28 y 29 de diciembre para las consultas de investidura</a> <time datetime="2026-12-23T19:30:46+00:00">23/12 · 20:30 · hace 2 horas</time></li><li><strong>HuffPost:</strong> <a href="https://www.huffingtonpost.es/politica/felipe-vi-celebrara-dias-28-29-diciembre-ronda-consultas-encargar-feijoo-formacion-gobierno-f202612.html" target="_blank" rel="noopener">Felipe VI celebrará los días 28 y 29 de diciembre la ronda de consultas para encargar a Feijóo la formación de Gobierno</a> <time datetime="2026-12-23T20:20:06+00:00">23/12 · 21:20 · hace 1 hora</time></li><li><strong>El Mundo:</strong> <a href="https://www.elmundo.es/espana/2026/12/23/6b2ba266fdddff171d8b45a1.html" target="_blank" rel="noopener">Felipe VI convoca su undécima ronda de consultas el 28 y 29 de diciembre para la investidura de Feijóo: iguala en 12 años la marca de Juan Carlos I en 38</a> <time datetime="2026-12-23T20:32:11+00:00">23/12 · 21:32 · hace 1 hora</time></li>
+            </ul>
+        </article>
+        <article class="card explora-card" data-busqueda="tema: ucrania, tregua y navidad el mundo el pais rusia bombardea ucrania y mata al menos a 15 personas horas antes de la tregua de navidad ucrania llega a nochebuena con una tregua que expira la noche de navidad tras otra sangrienta jornada con al menos 15 muertos en ataques rusos contra zaporiyia y kiev"
+                 data-medios="[&quot;El Mundo&quot;, &quot;El País&quot;]" data-dia="2026-12-23"
+                 data-ts="1798060250">
+            <h2>Tema: Ucrania, tregua y navidad</h2>
+            <p class="explora-meta">Última actividad: 23/12/2026 · 22:10 · 2 medios · 2 titulares</p>
+            <ul class="explora-titulares">
+                <li><strong>El País:</strong> <a href="https://elpais.com/internacional/2026-12-23/rusia-bombardea-ucrania-y-mata-al-menos-a-12-personas-en-visperas-de-la-tregua-de-navidad.html" target="_blank" rel="noopener">Rusia bombardea Ucrania y mata al menos a 15 personas horas antes de la tregua de Navidad</a> <time datetime="2026-12-23T18:00:18+00:00">23/12 · 19:00 · hace 3 horas</time></li><li><strong>El Mundo:</strong> <a href="https://www.elmundo.es/internacional/2026/12/23/6b2be3eefdddff9f458b45b2.html" target="_blank" rel="noopener">Ucrania llega a Nochebuena con una tregua que expira la noche de Navidad tras otra sangrienta jornada con al menos 15 muertos en ataques rusos contra Zaporiyia y Kiev</a> <time datetime="2026-12-23T19:08:01+00:00">23/12 · 20:08 · hace 2 horas</time></li>
+            </ul>
+        </article>
+        <article class="card explora-card" data-busqueda="relevante: apple, cuenta y tiktok applesfera moncloa.com chantaje a apple: unos hackers amenazan con publicar datos de productos sin lanzar cuenta apple tiktok hackeada: el usuario @apple pasa a otra cuenta sin seguidores"
+                 data-medios="[&quot;Applesfera&quot;, &quot;Moncloa.com&quot;]" data-dia="2026-12-23"
+                 data-ts="1798060250">
+            <h2>Relevante: Apple, cuenta y tiktok</h2>
+            <p class="explora-meta">Última actividad: 23/12/2026 · 22:10 · 2 medios · 2 titulares</p>
+            <ul class="explora-titulares">
+                <li><strong>Applesfera:</strong> <a href="https://www.applesfera.com/seguridad/chantaje-a-apple-unos-hackers-amenazan-publicar-datos-productos-lanzar" target="_blank" rel="noopener">Chantaje a Apple: unos hackers amenazan con publicar datos de productos sin lanzar</a> <time datetime="2026-12-23T10:00:32+00:00">23/12 · 11:00 · hace 11 horas</time></li><li><strong>Moncloa.com:</strong> <a href="https://www.moncloa.com/2026/12/23/cuenta-apple-tiktok-hackeada-3492740/" target="_blank" rel="noopener">Cuenta Apple TikTok hackeada: el usuario @apple pasa a otra cuenta sin seguidores</a> <time datetime="2026-12-23T19:01:33+00:00">23/12 · 20:01 · hace 2 horas</time></li>
+            </ul>
+        </article>
+        <article class="card explora-card" data-busqueda="claves: catherine, pollard y secretaria europa press eldiario.es la asamblea de la onu nombra secretaria general interina a catherine pollard catherine pollard jura su cargo como primera secretaria general en funciones en la historia de la onu"
+                 data-medios="[&quot;Europa Press&quot;, &quot;eldiario.es&quot;]" data-dia="2026-12-23"
+                 data-ts="1798059545">
+            <h2>Claves: Catherine, pollard y secretaria</h2>
+            <p class="explora-meta">Última actividad: 23/12/2026 · 21:59 · 2 medios · 2 titulares</p>
+            <ul class="explora-titulares">
+                <li><strong>eldiario.es:</strong> <a href="https://www.eldiario.es/internacional/asamblea-onu-nombra-secretaria-general-interina-catherine-pollard_1_13757372.html" target="_blank" rel="noopener">La Asamblea de la ONU nombra secretaria general interina a Catherine Pollard</a> <time datetime="2026-12-23T20:17:36+00:00">23/12 · 21:17 · hace 1 hora</time></li><li><strong>Europa Press:</strong> <a href="https://www.europapress.es/internacional/noticia-catherine-pollard-jura-cargo-primera-secretaria-general-funciones-historia-onu-20261223212547.html" target="_blank" rel="noopener">Catherine Pollard jura su cargo como primera secretaria general en funciones en la historia de la ONU</a> <time datetime="2026-12-23T20:25:47+00:00">23/12 · 21:25 · hace 1 hora</time></li>
+            </ul>
+        </article>
+        <article class="card explora-card" data-busqueda="portada: francia, adelanta y semana el mundo el pais francia adelanta una semana las presidenciales para que no coincidan con el primero de mayo francia adelanta una semana las dos jornadas de las presidenciales para evitar que el 1 de mayo sea jornada de reflexion"
+                 data-medios="[&quot;El Mundo&quot;, &quot;El País&quot;]" data-dia="2026-12-23"
+                 data-ts="1798059545">
+            <h2>Portada: Francia, adelanta y semana</h2>
+            <p class="explora-meta">Última actividad: 23/12/2026 · 21:59 · 2 medios · 2 titulares</p>
+            <ul class="explora-titulares">
+                <li><strong>El País:</strong> <a href="https://elpais.com/internacional/2026-12-23/francia-adelanta-una-semana-las-presidenciales-para-que-no-coincidan-con-el-primero-de-mayo.html" target="_blank" rel="noopener">Francia adelanta una semana las presidenciales para que no coincidan con el Primero de Mayo</a> <time datetime="2026-12-23T17:26:19+00:00">23/12 · 18:26 · hace 4 horas</time></li><li><strong>El Mundo:</strong> <a href="https://www.elmundo.es/internacional/2026/12/23/6b2bf02921efa0756e8b4588.html" target="_blank" rel="noopener">Francia adelanta una semana las dos jornadas de las presidenciales para evitar que el 1 de mayo sea jornada de reflexión</a> <time datetime="2026-12-23T19:12:53+00:00">23/12 · 20:12 · hace 2 horas</time></li>
+            </ul>
+        </article>
+        <p class="explora-conteo">Archivo de los últimos 30 días, construido
+        ejecución a ejecución desde los feeds analizados. Cada titular enlaza
+        a su fuente original; Prisma no decide qué medio tiene razón.</p>
+
+    <script>
+        (function () {
+            var texto = document.getElementById('explora-texto');
+            var medio = document.getElementById('explora-medio');
+            var fecha = document.getElementById('explora-fecha');
+            var conteo = document.getElementById('explora-conteo');
+            var sinResultados = document.getElementById('explora-sin-resultados');
+            var tarjetas = Array.prototype.slice.call(
+                document.querySelectorAll('.explora-card'));
+            function normalizar(s) {
+                return (s || '').toLowerCase()
+                    .normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+            }
+            function diaLocal(d) {
+                var m = String(d.getMonth() + 1).padStart(2, '0');
+                var dia = String(d.getDate()).padStart(2, '0');
+                return d.getFullYear() + '-' + m + '-' + dia;
+            }
+            function filtrar() {
+                var terminos = normalizar(texto.value).split(/\s+/)
+                    .filter(Boolean);
+                var hoy = new Date();
+                var ayer = new Date(hoy.getTime() - 86400000);
+                var limite7 = hoy.getTime() / 1000 - 7 * 86400;
+                var visibles = 0;
+                tarjetas.forEach(function (tarjeta) {
+                    var ok = terminos.every(function (t) {
+                        return tarjeta.dataset.busqueda.indexOf(t) !== -1;
+                    });
+                    if (ok && medio.value) {
+                        var medios = JSON.parse(tarjeta.dataset.medios);
+                        ok = medios.indexOf(medio.value) !== -1;
+                    }
+                    if (ok && fecha.value === 'hoy') {
+                        ok = tarjeta.dataset.dia === diaLocal(hoy);
+                    } else if (ok && fecha.value === 'ayer') {
+                        ok = tarjeta.dataset.dia === diaLocal(ayer);
+                    } else if (ok && fecha.value === '7dias') {
+                        ok = Number(tarjeta.dataset.ts) >= limite7;
+                    }
+                    tarjeta.style.display = ok ? '' : 'none';
+                    if (ok) visibles++;
+                });
+                conteo.textContent = visibles + (visibles === 1
+                    ? ' historia' : ' historias');
+                sinResultados.style.display = visibles ? 'none' : '';
+            }
+            [texto, medio, fecha].forEach(function (control) {
+                control.addEventListener('input', filtrar);
+                control.addEventListener('change', filtrar);
+            });
+            filtrar();
+        })();
+    </script>
+
+    </div>
+</body>
+</html>
