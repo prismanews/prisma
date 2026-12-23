@@ -11,13 +11,14 @@ import urllib.parse
 from datetime import datetime
 import numpy as np
 import os
-import pickle
 import hashlib
 from sentence_transformers import SentenceTransformer
 from sklearn.metrics.pairwise import cosine_similarity
 
 # Importar config
 from config import *
+from agrupacion import etiqueta_medios
+from cache_embeddings import cargar_cache as _cargar_cache_modelo, guardar_cache as _guardar_cache_modelo
 
 # ========== CONFIGURACIÓN ==========
 CACHE_BUSQUEDAS = "busquedas_cache.pkl"
@@ -26,27 +27,18 @@ MAX_RESULTADOS = 100
 
 # ========== CARGAR MODELO (UNA SOLA VEZ) ==========
 print("🔄 Cargando modelo IA...")
-modelo = SentenceTransformer("all-MiniLM-L6-v2")
+modelo = SentenceTransformer(MODELO_EMBEDDINGS)
 
 # ========== FUNCIONES DE CACHÉ ==========
 def get_cache_key(texto):
     return hashlib.md5(texto.encode('utf-8')).hexdigest()
 
 def cargar_cache():
-    if os.path.exists(CACHE_BUSQUEDAS):
-        try:
-            with open(CACHE_BUSQUEDAS, 'rb') as f:
-                return pickle.load(f)
-        except:
-            return {}
-    return {}
+    # Invalidada si cambió el modelo de embeddings (ver cache_embeddings.py).
+    return _cargar_cache_modelo(CACHE_BUSQUEDAS, MODELO_EMBEDDINGS)
 
 def guardar_cache(cache):
-    try:
-        with open(CACHE_BUSQUEDAS, 'wb') as f:
-            pickle.dump(cache, f)
-    except:
-        pass
+    _guardar_cache_modelo(CACHE_BUSQUEDAS, MODELO_EMBEDDINGS, cache)
 
 # ========== BÚSQUEDA SEMÁNTICA MEJORADA ==========
 def buscar_noticias_semantico(consulta, noticias, embedding_cache, top_n=50):
@@ -243,7 +235,7 @@ def generar_html_resultados(consulta, resultados, sugerencias):
         
         <div class="stats-busqueda">
             <span>📊 {len(resultados)} noticias encontradas</span>
-            <span>📰 {len(set(r['medio'] for r in resultados))} medios diferentes</span>
+            <span>📰 {etiqueta_medios(len(set(r['medio'] for r in resultados)), ' diferente', ' diferentes')}</span>
         </div>
 """
     
