@@ -46,6 +46,8 @@ from historias import (actualizar_historico, cargar_historico, clave_historia,
                        guardar_historico, preparar_tarjeta, etiqueta_noticias_mas)
 
 from tema import HTML_SELECTOR_TEMA, SCRIPT_TEMA_HEAD
+from fichas import (DIR_FICHAS, MAX_MEDIOS_FICHA, escribir_fichas,
+                    etiqueta_enfoque, nombre_ficha, svg_ficha)
 
 HISTORICO_FILE = "historico_historias.json"
 URL_PRISMA = "https://prismanews.github.io/prisma/"
@@ -579,6 +581,7 @@ def generar_index_html(noticias, grupos, fecha_legible, fecha_iso, cachebuster, 
         </div>
 '''
     
+    fichas = {}
     for i, grupo in enumerate(grupos[:15]):
         sesgo, filas_mapa = analizar_sesgo(grupo, noticias)
         resumen = resumen_prisma(grupo, noticias)
@@ -659,15 +662,39 @@ def generar_index_html(noticias, grupos, fecha_legible, fecha_iso, cachebuster, 
         texto_compartir = urllib.parse.quote(
             f"En Prisma: {titular} — cómo lo cuentan {etiqueta_medios(resumen['num_medios'])}")
         url_historia = f"{URL_PRISMA}#historia-{i + 1}"
+        # Ficha compartible (SVG 1080x1350) en fichas/: un titular
+        # por medio, enfoque solo si hay orientación estimada.
+        enfoque_por_medio = {f["medio"]: etiqueta_enfoque(f)
+                             for f in filas_mapa}
+        items_ficha, medios_vistos = [], set()
+        for item in tarjeta:
+            n = item["noticia"]
+            if n["medio"] in medios_vistos:
+                continue
+            medios_vistos.add(n["medio"])
+            items_ficha.append({
+                "medio": n["medio"], "titulo": n["titulo"],
+                "hora": etiqueta_tiempo(n, ahora_ts),
+                "enfoque": enfoque_por_medio.get(n["medio"]),
+            })
+            if len(items_ficha) >= MAX_MEDIOS_FICHA:
+                break
+        fichas[nombre_ficha(i + 1)] = svg_ficha(
+            titular, items_ficha, fecha_legible, url_historia,
+            total_medios=resumen['num_medios'])
         html += f'''
             <p class="compartir-historia">Compartir:
                 <a href="https://wa.me/?text={texto_compartir}%20{url_historia}" target="_blank" rel="noopener">WhatsApp</a> ·
                 <a href="https://twitter.com/intent/tweet?text={texto_compartir}&url={url_historia}" target="_blank" rel="noopener">X</a> ·
-                <a href="{url_historia}" onclick="return copiarEnlacePrisma(this, '{url_historia}')">copiar enlace</a>
+                <a href="{url_historia}" onclick="return copiarEnlacePrisma(this, '{url_historia}')">copiar enlace</a> ·
+                <a href="{DIR_FICHAS}/{nombre_ficha(i + 1)}" download>ficha para compartir</a>
             </p>
         </div>
 '''
     
+    # Fichas de esta generación; escribir_fichas limpia las antiguas.
+    # OJO workflow: hay que añadir fichas/ al git add para publicarlas.
+    escribir_fichas(fichas)
     html += '''
         <div class="cta-section">
             <h3>¿Te gusta Prisma?</h3>
