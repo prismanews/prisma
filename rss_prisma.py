@@ -49,7 +49,8 @@ from tema import HTML_SELECTOR_TEMA, SCRIPT_TEMA_HEAD
 from fichas import (DIR_FICHAS, MAX_MEDIOS_FICHA, escribir_fichas,
                     etiqueta_enfoque, html_vista_previa, nombre_ficha,
                     nombre_vista_previa, png_ficha, url_vista_previa)
-from explora import csv_historia, html_explora, nombre_csv, preparar_historias
+from explora import (cita_historia, csv_historia, html_explora, nombre_csv,
+                     preparar_historias)
 
 HISTORICO_FILE = "historico_historias.json"
 URL_PRISMA = "https://prismanews.github.io/prisma/"
@@ -505,6 +506,10 @@ def generar_index_html(noticias, grupos, fecha_legible, fecha_iso, cachebuster, 
         .noticia-fecha {{ color: var(--text-secondary, #888); font-size: 12px; white-space: nowrap; }}
         .segunda-aportacion {{ color: var(--text-secondary, #888); font-size: 12px; }}
         .compartir-historia {{ font-size: 13px; margin-top: 10px; }}
+        .citar-historia {{ margin-top: 2px; }}
+        .cita-manual {{ font-size: 12px; margin-top: 2px; color: var(--text-secondary, #888); }}
+        .cita-manual summary {{ cursor: pointer; padding: 4px 0; }}
+        .cita-manual p {{ margin: 4px 0 0; line-height: 1.5; user-select: all; }}
         .ver-mas {{
             margin-top: 12px;
             border: 1px solid var(--border-light);
@@ -689,26 +694,41 @@ def generar_index_html(noticias, grupos, fecha_legible, fecha_iso, cachebuster, 
             titular, i + 1, url_historia)
         # Datos descargables (CSV) de la historia, en fichas/ para no
         # necesitar carpeta nueva en el workflow: medio, titular,
-        # fecha/hora ISO, URL y enfoque solo si hay señal.
-        fichas[nombre_csv(i + 1)] = csv_historia([{
+        # fecha/hora ISO, URL y enfoque solo si hay señal. La cita
+        # automática se genera desde estos mismos items.
+        items_datos = [{
             "medio": item["noticia"]["medio"],
             "titulo": item["noticia"]["titulo"],
             "fecha": item["noticia"].get("fecha") or 0,
+            "fecha_conocida": item["noticia"].get("fecha_conocida", True),
             "link": item["noticia"]["link"],
             "enfoque": enfoque_por_medio.get(item["noticia"]["medio"]),
-        } for item in tarjeta])
+        } for item in tarjeta]
+        fichas[nombre_csv(i + 1)] = csv_historia(items_datos)
         # Compartir/copiar apuntan a la vista previa pública: es la
         # URL cuyo og:image (la ficha PNG) leen WhatsApp y X. La
         # historia completa queda enlazada desde la vista previa.
         url_compartir = url_vista_previa(i + 1)
+        cita = cita_historia(titular, items_datos, url_compartir,
+                             ahora_ts)
+        cita_attr = html.escape(cita, quote=True)
+        # «cita» y «datos» en línea discreta propia: en móvil la de
+        # compartir ya va justa y ningún enlace queda aislado.
         html += f'''
             <p class="compartir-historia">Compartir:
                 <a href="https://wa.me/?text={texto_compartir}%20{url_compartir}" target="_blank" rel="noopener">WhatsApp</a> ·
                 <a href="https://twitter.com/intent/tweet?text={texto_compartir}&url={url_compartir}" target="_blank" rel="noopener">X</a> ·
                 <a href="{url_compartir}" onclick="return copiarEnlacePrisma(this, '{url_compartir}')">copiar enlace</a> ·
-                <a href="{DIR_FICHAS}/{nombre_vista_previa(i + 1)}">ficha</a> ·
+                <a href="{DIR_FICHAS}/{nombre_vista_previa(i + 1)}">ficha</a>
+            </p>
+            <p class="compartir-historia citar-historia">Para citar:
+                <a href="#" data-cita="{cita_attr}" onclick="return copiarCitaPrisma(this)">cita</a> ·
                 <a href="{DIR_FICHAS}/{nombre_csv(i + 1)}" download>datos</a>
             </p>
+            <details class="cita-manual">
+                <summary>cita en texto, para copiar a mano</summary>
+                <p>{html.escape(cita)}</p>
+            </details>
         </div>
 '''
     
@@ -762,6 +782,23 @@ def generar_index_html(noticias, grupos, fecha_legible, fecha_iso, cachebuster, 
                 return false;
             }}
             return true;
+        }}
+        function copiarCitaPrisma(enlace) {{
+            function abrirManual() {{
+                var tarjeta = enlace.closest('.card');
+                var manual = tarjeta && tarjeta.querySelector('.cita-manual');
+                if (manual) {{ manual.open = true; }}
+            }}
+            if (navigator.clipboard && navigator.clipboard.writeText) {{
+                navigator.clipboard.writeText(enlace.dataset.cita).then(function() {{
+                    var original = enlace.textContent;
+                    enlace.textContent = '¡cita copiada!';
+                    setTimeout(function() {{ enlace.textContent = original; }}, 2000);
+                }}).catch(abrirManual);
+            }} else {{
+                abrirManual();
+            }}
+            return false;
         }}
         function compartirPrisma() {{
             if (navigator.share) {{

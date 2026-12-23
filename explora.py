@@ -17,6 +17,10 @@ Módulo puro (sin red ni modelo): lo usa rss_prisma.py al generar.
 - ``csv_historia`` exporta una historia para trabajar con ella:
   medio, titular, fecha/hora ISO, URL y enfoque estimado solo si
   hay señal (sin señal, la celda va vacía, nunca inventada).
+- ``cita_historia`` genera la cita automática para copiar, desde
+  los mismos items que el CSV: máximo 3 medios, hora del feed o
+  «sin hora en el feed» (nunca inventada), enlace permanente a la
+  vista previa y fecha de consulta.
 """
 
 import csv
@@ -177,6 +181,84 @@ def csv_historia(items):
         escritor.writerow([item.get("medio", ""), item.get("titulo", ""),
                            iso, item.get("link", ""), enfoque])
     return "\ufeff" + salida.getvalue()
+
+
+# ========== CITA AUTOMÁTICA ==========
+
+MAX_MEDIOS_CITA = 3
+
+_MESES = ("enero", "febrero", "marzo", "abril", "mayo", "junio",
+          "julio", "agosto", "septiembre", "octubre", "noviembre",
+          "diciembre")
+
+
+def _fecha_larga(momento):
+    return (f"{momento.day} de {_MESES[momento.month - 1]} "
+            f"de {momento.year}")
+
+
+def cita_historia(tema, items, url_permanente, consulta_ts):
+    """Cita lista para copiar, desde los mismos items que el CSV.
+
+    items: [{medio, titulo, fecha (ts), fecha_conocida?, ...}] en
+    orden cronológico. Se cita un titular por medio, máximo
+    MAX_MEDIOS_CITA, y «y N medios más» si la historia tiene más.
+    La hora es la indicada por el feed (Europe/Madrid); sin fecha
+    conocida no se inventa: «sin hora en el feed».
+    """
+    por_medio, vistos = [], set()
+    for item in items or []:
+        medio = (item.get("medio") or "").strip()
+        titulo = (item.get("titulo") or "").strip()
+        if not medio or not titulo or medio in vistos:
+            continue
+        vistos.add(medio)
+        fecha = item.get("fecha") or 0
+        if item.get("fecha_conocida") is False:
+            fecha = 0
+        por_medio.append({"medio": medio, "titulo": titulo,
+                          "fecha": fecha})
+    citados = por_medio[:MAX_MEDIOS_CITA]
+    resto = len(por_medio) - len(citados)
+
+    momentos = [datetime.fromtimestamp(c["fecha"], tz=ZONA)
+                if c["fecha"] else None for c in citados]
+    dias = {m.date() for m in momentos if m}
+    # Fecha única al final solo si todos los citados tienen fecha
+    # y es el mismo día; si no, cada uno lleva la suya.
+    fecha_unica = len(dias) == 1 and all(momentos)
+
+    segmentos = []
+    for citado, momento in zip(citados, momentos):
+        segmento = f"{citado['medio']} publicó «{citado['titulo']}»"
+        if momento:
+            segmento += f" a las {momento.strftime('%H:%M')}"
+            if not fecha_unica:
+                segmento += f" del {_fecha_larga(momento)}"
+        else:
+            segmento += " (sin hora en el feed)"
+        segmentos.append(segmento)
+    if resto:
+        segmentos.append(
+            "1 medio más" if resto == 1 else f"{resto} medios más")
+
+    if len(segmentos) > 1:
+        lista = ", ".join(segmentos[:-1]) + " y " + segmentos[-1]
+    elif segmentos:
+        lista = segmentos[0]
+    else:
+        lista = "ningún medio ha publicado todavía"
+
+    tema = (tema or "esta historia").strip().rstrip(".")
+    cita = (f"En la historia comparada por Prisma sobre {tema}, "
+            f"{lista}")
+    if fecha_unica:
+        cita += f" del {_fecha_larga(next(m for m in momentos if m))}"
+    cita += (". La comparación recoge los titulares y horarios "
+             "disponibles en los feeds analizados. "
+             f"Fuente: Prisma · {url_permanente} · Consultado el "
+             f"{_fecha_larga(datetime.fromtimestamp(consulta_ts, tz=ZONA))}.")
+    return cita
 
 
 # ========== PÁGINA EXPLORA ==========
