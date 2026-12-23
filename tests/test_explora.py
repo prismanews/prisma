@@ -7,7 +7,7 @@ import unittest
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
 
-from explora import (csv_historia, html_explora, nombre_csv,
+from explora import (cita_historia, csv_historia, html_explora, nombre_csv,
                      normalizar_busqueda, preparar_historias)
 from fichas import escribir_fichas
 
@@ -146,6 +146,74 @@ class TestCsvHistoria(unittest.TestCase):
                 os.path.join(tmp, nombre_csv(2))))
 
 
+class TestCitaHistoria(unittest.TestCase):
+    URL = "https://prismanews.github.io/prisma/fichas/historia-1.html"
+
+    def item(self, medio, titulo, fecha, **extra):
+        base = {"medio": medio, "titulo": titulo, "fecha": fecha,
+                "link": "https://example.com/x", "enfoque": None}
+        base.update(extra)
+        return base
+
+    def test_cita_completa_dos_medios(self):
+        cita = cita_historia("las consultas de investidura", [
+            self.item("eldiario.es", "Felipe VI abre consultas",
+                      AHORA - 7200),
+            self.item("The Objective", "El Rey recibe a los partidos",
+                      AHORA - 3600),
+        ], self.URL, AHORA)
+        self.assertTrue(cita.startswith(
+            "En la historia comparada por Prisma sobre las consultas "
+            "de investidura, eldiario.es publicó «Felipe VI abre "
+            "consultas» a las "))
+        self.assertIn(" y The Objective publicó «El Rey recibe a "
+                      "los partidos» a las ", cita)
+        self.assertIn(" del 23 de diciembre de 2026.", cita)
+        self.assertIn("La comparación recoge los titulares y horarios "
+                      "disponibles en los feeds analizados.", cita)
+        self.assertTrue(cita.endswith(
+            f"Fuente: Prisma · {self.URL} · Consultado el "
+            "23 de diciembre de 2026."))
+
+    def test_maximo_tres_medios_y_resto(self):
+        items = [self.item(f"Medio {n}", f"Titular {n}", AHORA - n * 600)
+                 for n in range(5)]
+        # Segunda aportación del mismo medio: no se cita dos veces
+        items.append(self.item("Medio 0", "Otro titular", AHORA))
+        cita = cita_historia("vivienda", items, self.URL, AHORA)
+        self.assertEqual(cita.count("publicó"), 3)
+        self.assertIn("y 2 medios más del 23 de diciembre de 2026.",
+                      cita)
+        self.assertNotIn("Titular 3", cita)
+        self.assertNotIn("Otro titular", cita)
+
+    def test_un_medio_mas_en_singular(self):
+        items = [self.item(f"Medio {n}", f"Titular {n}", AHORA)
+                 for n in range(4)]
+        cita = cita_historia("vivienda", items, self.URL, AHORA)
+        self.assertIn("y 1 medio más", cita)
+
+    def test_sin_hora_no_se_inventa(self):
+        cita = cita_historia("vivienda", [
+            self.item("El País", "Sin fecha en el feed", 0),
+            self.item("El Mundo", "Fecha no conocida", AHORA,
+                      fecha_conocida=False),
+        ], self.URL, AHORA)
+        self.assertEqual(cita.count("(sin hora en el feed)"), 2)
+        self.assertNotIn("a las", cita)
+        # La única fecha es la de consulta
+        self.assertEqual(cita.count("23 de diciembre de 2026"), 1)
+
+    def test_dias_distintos_cada_uno_con_su_fecha(self):
+        cita = cita_historia("vivienda", [
+            self.item("El País", "Ayer", AHORA - 90000),
+            self.item("El Mundo", "Hoy", AHORA - 3600),
+        ], self.URL, AHORA)
+        self.assertIn("del 22 de diciembre de 2026", cita)
+        self.assertIn("del 23 de diciembre de 2026. La comparación",
+                      cita)
+
+
 class TestIntegracionPortada(unittest.TestCase):
     def test_enlace_datos_y_explora_en_navegacion(self):
         ruta = os.path.join(os.path.dirname(__file__), "..", "rss_prisma.py")
@@ -153,6 +221,13 @@ class TestIntegracionPortada(unittest.TestCase):
             codigo = f.read()
         self.assertIn('>datos</a>', codigo)
         self.assertIn("csv_historia(", codigo)
+        # Cita automática: enlace, copiado con confirmación y
+        # desplegable manual si no hay portapapeles
+        self.assertIn(">cita</a>", codigo)
+        self.assertIn("cita_historia(titular, items_datos", codigo)
+        self.assertIn("¡cita copiada!", codigo)
+        self.assertIn('class="cita-manual"', codigo)
+        self.assertIn("Para citar:", codigo)
         self.assertIn('open("explora.html"', codigo)
         # Explora en las 4 navegaciones principales
         self.assertGreaterEqual(
