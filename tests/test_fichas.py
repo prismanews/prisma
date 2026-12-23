@@ -1,0 +1,130 @@
+import os
+import re
+import sys
+import tempfile
+import unittest
+import xml.etree.ElementTree as ET
+
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
+
+from fichas import (ALTO, ANCHO, escribir_fichas, etiqueta_enfoque,
+                    nombre_ficha, partir_lineas, svg_ficha)
+
+ITEMS = [
+    {"medio": "El País", "titulo": "La vivienda sube otro mes",
+     "hora": "09:00 · hace 2 horas", "enfoque": "progresista"},
+    {"medio": "El Mundo", "titulo": "El precio de la vivienda se dispara",
+     "hora": "11:30 · hace 1 hora", "enfoque": None},
+]
+
+
+def ficha(items=ITEMS, total=None, titular="Vivienda, precio y alquiler"):
+    return svg_ficha(titular, items, "23/12/2026 21:30",
+                     "https://prismanews.github.io/prisma/#historia-1",
+                     total_medios=total)
+
+
+class TestSvgFicha(unittest.TestCase):
+    def test_formato_redes_y_diseno_oscar(self):
+        svg = ficha()
+        self.assertIn(f'width="{ANCHO}"', svg)
+        self.assertIn(f'height="{ALTO}"', svg)
+        self.assertEqual((ANCHO, ALTO), (1080, 1350))
+        self.assertIn("PRISMA · COMPARADOR DE NARRATIVAS", svg)
+        self.assertIn("Una misma noticia. Distintas formas de contarla.", svg)
+        self.assertIn("Vivienda, precio y alquiler", svg)
+        self.assertIn("EL PAÍS · 09:00 · hace 2 horas", svg)
+        self.assertIn("23/12/2026 21:30", svg)
+        self.assertIn("https://prismanews.github.io/prisma/#historia-1", svg)
+        self.assertIn("No determina qué medio tiene razón", svg)
+        self.assertIn("Más contexto · Menos ruido", svg)
+        ET.fromstring(svg)  # XML válido
+
+    def test_enfoque_solo_con_senal(self):
+        svg = ficha()
+        self.assertEqual(svg.count("Enfoque estimado:"), 1)
+        self.assertIn("Enfoque estimado: progresista", svg)
+        sin_senal = [dict(i, enfoque=None) for i in ITEMS]
+        self.assertNotIn("Enfoque estimado:", ficha(sin_senal))
+
+    def test_maximo_cuatro_medios_y_resto(self):
+        items = [{"medio": f"Medio {i}", "titulo": f"Titular {i}",
+                  "hora": "10:00", "enfoque": None} for i in range(7)]
+        svg = ficha(items, total=7)
+        for i in range(4):
+            self.assertIn(f"MEDIO {i}", svg)
+        self.assertNotIn("MEDIO 4", svg)
+        self.assertIn("y 3 medios más", svg)
+        self.assertIn("y 1 medio más", ficha(items, total=5))
+
+    def test_escapa_xml(self):
+        svg = ficha([{"medio": "A & B", "titulo": 'Dice <b>"hola"</b> & más',
+                      "hora": "", "enfoque": None}],
+                    titular="Tema <script> & comillas")
+        self.assertNotIn("<script>", svg)
+        self.assertIn("&lt;script&gt;", svg)
+        self.assertIn("A &amp; B", svg)
+        ET.fromstring(svg)
+
+    def test_titulares_largos_no_se_salen(self):
+        items = [{"medio": f"Medio {i}",
+                  "titulo": "Un titular muy largo " * 8,
+                  "hora": "20:20 · hace 1 hora",
+                  "enfoque": "conservador"} for i in range(6)]
+        svg = ficha(items, total=6, titular="Historia " * 12)
+        ys = [int(y) for y in re.findall(r'<text x="\d+" y="(\d+)"', svg)]
+        self.assertLessEqual(max(ys), ALTO - 40)
+        self.assertIn("…", svg)
+
+
+class TestEtiquetaEnfoque(unittest.TestCase):
+    def test_solo_orientacion_estimada(self):
+        self.assertEqual(etiqueta_enfoque({"posicion": 25}), "progresista")
+        self.assertEqual(etiqueta_enfoque({"posicion": 78}), "conservador")
+        self.assertIsNone(etiqueta_enfoque({"posicion": None}))
+        self.assertIsNone(etiqueta_enfoque({"posicion": 50}))
+        self.assertIsNone(etiqueta_enfoque(None))
+
+
+class TestPartirLineas(unittest.TestCase):
+    def test_parte_y_recorta(self):
+        self.assertEqual(partir_lineas("uno dos tres", 7),
+                         ["uno dos", "tres"])
+        lineas = partir_lineas("palabra " * 20, 20, max_lineas=2)
+        self.assertEqual(len(lineas), 2)
+        self.assertTrue(lineas[-1].endswith("…"))
+
+
+class TestEscribirFichas(unittest.TestCase):
+    def test_limpia_antiguas_y_escribe(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            directorio = os.path.join(tmp, "fichas")
+            os.makedirs(directorio)
+            with open(os.path.join(directorio, "historia-99.svg"), "w") as f:
+                f.write("vieja")
+            with open(os.path.join(directorio, "notas.txt"), "w") as f:
+                f.write("no tocar")
+            rutas = escribir_fichas(
+                {nombre_ficha(1): ficha(), nombre_ficha(2): ficha()},
+                directorio)
+            self.assertEqual(len(rutas), 2)
+            self.assertFalse(os.path.exists(
+                os.path.join(directorio, "historia-99.svg")))
+            self.assertTrue(os.path.exists(
+                os.path.join(directorio, "notas.txt")))
+            with open(rutas[0], encoding="utf-8") as f:
+                self.assertIn("COMPARADOR DE NARRATIVAS", f.read())
+
+
+class TestIntegracionPortada(unittest.TestCase):
+    def test_enlace_ficha_en_tarjeta(self):
+        with open(os.path.join(os.path.dirname(__file__), "..",
+                               "rss_prisma.py"), encoding="utf-8") as f:
+            codigo = f.read()
+        self.assertIn("ficha para compartir", codigo)
+        self.assertIn("escribir_fichas(fichas)", codigo)
+        self.assertIn("etiqueta_enfoque(f)", codigo)
+
+
+if __name__ == "__main__":
+    unittest.main()
