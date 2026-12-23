@@ -8,7 +8,8 @@ import xml.etree.ElementTree as ET
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
 
 from fichas import (ALTO, ANCHO, escribir_fichas, etiqueta_enfoque,
-                    nombre_ficha, partir_lineas, svg_ficha)
+                    html_vista_previa, nombre_ficha, nombre_vista_previa,
+                    partir_lineas, png_ficha, svg_ficha)
 
 ITEMS = [
     {"medio": "El País", "titulo": "La vivienda sube otro mes",
@@ -102,18 +103,24 @@ class TestEscribirFichas(unittest.TestCase):
             os.makedirs(directorio)
             with open(os.path.join(directorio, "historia-99.svg"), "w") as f:
                 f.write("vieja")
+            with open(os.path.join(directorio, "historia-98.png"), "wb") as f:
+                f.write(b"vieja")
             with open(os.path.join(directorio, "notas.txt"), "w") as f:
                 f.write("no tocar")
+            png = png_ficha("Vivienda", ITEMS, "23/12/2026 21:30",
+                            "https://prismanews.github.io/prisma/#historia-1")
             rutas = escribir_fichas(
-                {nombre_ficha(1): ficha(), nombre_ficha(2): ficha()},
-                directorio)
+                {nombre_ficha(1): png, nombre_ficha(2): png}, directorio)
             self.assertEqual(len(rutas), 2)
             self.assertFalse(os.path.exists(
                 os.path.join(directorio, "historia-99.svg")))
+            self.assertFalse(os.path.exists(
+                os.path.join(directorio, "historia-98.png")))
+            self.assertTrue(rutas[0].endswith(".png"))
             self.assertTrue(os.path.exists(
                 os.path.join(directorio, "notas.txt")))
-            with open(rutas[0], encoding="utf-8") as f:
-                self.assertIn("COMPARADOR DE NARRATIVAS", f.read())
+            with open(rutas[0], "rb") as f:
+                self.assertTrue(f.read().startswith(b"\x89PNG"))
 
 
 class TestIntegracionPortada(unittest.TestCase):
@@ -124,6 +131,49 @@ class TestIntegracionPortada(unittest.TestCase):
         self.assertIn("ficha para compartir", codigo)
         self.assertIn("escribir_fichas(fichas)", codigo)
         self.assertIn("etiqueta_enfoque(f)", codigo)
+        # El botón abre vista previa, no descarga directa.
+        self.assertIn("nombre_vista_previa(i + 1)", codigo)
+        self.assertNotIn('nombre_ficha(i + 1)}" download', codigo)
+
+
+
+class TestPngFicha(unittest.TestCase):
+    def test_png_dimensiones_y_nombre(self):
+        import io
+        from PIL import Image
+        datos = png_ficha("Vivienda, precio y alquiler", ITEMS,
+                          "23/12/2026 21:30",
+                          "https://prismanews.github.io/prisma/#historia-1",
+                          total_medios=7)
+        self.assertTrue(datos.startswith(b"\x89PNG"))
+        img = Image.open(io.BytesIO(datos))
+        self.assertEqual(img.size, (1080, 1350))
+        self.assertEqual(nombre_ficha(3), "historia-3.png")
+
+    def test_png_titulares_largos(self):
+        items = [{"medio": f"Medio {i}", "titulo": "Un titular muy largo " * 8,
+                  "hora": "20:20 · hace 1 hora", "enfoque": "conservador"}
+                 for i in range(6)]
+        datos = png_ficha("Historia " * 12, items, "23/12/2026",
+                          "https://prismanews.github.io/prisma/#historia-1",
+                          total_medios=6)
+        self.assertGreater(len(datos), 10000)
+
+
+
+class TestVistaPrevia(unittest.TestCase):
+    def test_vista_previa_con_descarga_y_compartir(self):
+        html = html_vista_previa("Vivienda <b>precio</b>", 3,
+                                 "https://prismanews.github.io/prisma/#historia-3")
+        self.assertEqual(nombre_vista_previa(3), "historia-3.html")
+        self.assertIn('<img class="ficha" src="historia-3.png"', html)
+        self.assertIn('href="historia-3.png" download', html)
+        self.assertIn("Descargar imagen PNG", html)
+        self.assertIn("wa.me", html)
+        self.assertIn("twitter.com/intent/tweet", html)
+        self.assertIn("historia completa en Prisma", html)
+        self.assertNotIn("<b>precio</b>", html)
+        self.assertIn("&lt;b&gt;", html)
 
 
 if __name__ == "__main__":
