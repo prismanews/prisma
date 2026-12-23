@@ -15,6 +15,7 @@ import hashlib
 import json
 import os
 import time
+import calendar
 import logging
 import urllib.request
 import socket
@@ -34,6 +35,13 @@ from agrupacion import clusterizar_con_guardia, etiqueta_medios
 from cache_embeddings import cargar_cache, guardar_cache
 from sesgo import (REFERENCIAS_PROGRESISTAS, REFERENCIAS_CONSERVADORAS,
                    EXPLICACION_INDICADOR, similitud_top_k, clasificar_encuadre)
+from historias import (actualizar_historico, cargar_historico, clave_historia,
+                       etiqueta_tiempo, fecha_iso as fecha_iso_noticia,
+                       guardar_historico, preparar_tarjeta)
+
+HISTORICO_FILE = "historico_historias.json"
+URL_PRISMA = "https://prismanews.github.io/prisma/"
+
 
 # ========== CONFIGURAR LOGGING ==========
 logging.basicConfig(
@@ -84,14 +92,15 @@ def son_duplicados_texto(texto1, texto2, umbral_texto=0.8):
     return ratio > umbral_texto
 
 def extraer_fecha_noticia(entry):
+    """(timestamp, conocida). feedparser entrega la fecha en UTC."""
     try:
         if hasattr(entry, 'published_parsed') and entry.published_parsed:
-            return time.mktime(entry.published_parsed)
+            return calendar.timegm(entry.published_parsed), True
         elif hasattr(entry, 'updated_parsed') and entry.updated_parsed:
-            return time.mktime(entry.updated_parsed)
-    except:
+            return calendar.timegm(entry.updated_parsed), True
+    except Exception:
         pass
-    return time.time()
+    return time.time(), False
 
 def obtener_feed_seguro(url, medio, max_intentos=2):
     for intento in range(max_intentos):
@@ -145,7 +154,7 @@ def recoger_noticias_paralelo(feeds_dict, max_por_feed, max_total, filtrar_espan
                 continue
             
             try:
-                entradas = sorted(feed.entries, key=extraer_fecha_noticia, reverse=True)[:max_por_feed]
+                entradas = sorted(feed.entries, key=lambda e: extraer_fecha_noticia(e)[0], reverse=True)[:max_por_feed]
                 for entry in entradas:
                     if "title" in entry and "link" in entry:
                         titulo = limpiar_html(entry.title)
@@ -158,12 +167,14 @@ def recoger_noticias_paralelo(feeds_dict, max_por_feed, max_total, filtrar_espan
                             if not menciona_espana(texto_completo):
                                 continue
                         
+                        fecha_noticia, fecha_conocida = extraer_fecha_noticia(entry)
                         noticias.append({
                             "medio": medio,
                             "titulo": titulo,
                             "resumen": resumen,
                             "link": entry.link.strip(),
-                            "fecha": extraer_fecha_noticia(entry)
+                            "fecha": fecha_noticia,
+                            "fecha_conocida": fecha_conocida
                         })
             except Exception as e:
                 logging.error(f"Error procesando entradas de {medio}: {e}")
@@ -385,11 +396,17 @@ def generar_index_html(noticias, grupos, fecha_legible, fecha_iso, cachebuster, 
     <meta name="description" content="Analizamos automáticamente {medios_unicos} medios para detectar enfoques editoriales, sesgos y tendencias, actualizado cada dos horas.">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://prismanews.github.io/prisma/">
-    <meta property="og:title" content="Prisma noticias IA">
-    <meta property="og:description" content="Comparador inteligente de noticias con IA">
-    <meta property="og:image" content="Logo.PNG">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Prisma">
+    <meta property="og:locale" content="es_ES">
+    <meta property="og:title" content="Prisma | Comparador IA de noticias">
+    <meta property="og:description" content="Cómo cuentan la misma historia {medios_unicos} medios: enfoques, encuadres y evolución de los titulares, actualizado cada dos horas.">
+    <meta property="og:image" content="https://prismanews.github.io/prisma/Logo.PNG">
     <meta property="og:url" content="https://prismanews.github.io/prisma/">
     <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Prisma | Comparador IA de noticias">
+    <meta name="twitter:description" content="Cómo cuentan la misma historia {medios_unicos} medios, actualizado cada dos horas.">
+    <meta name="twitter:image" content="https://prismanews.github.io/prisma/Logo.PNG">
     <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=yes">
     <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
     <meta http-equiv="Pragma" content="no-cache">
@@ -446,6 +463,9 @@ def generar_index_html(noticias, grupos, fecha_legible, fecha_iso, cachebuster, 
             transform: translateY(-2px);
             box-shadow: var(--shadow-primary);
         }}
+        .noticia-fecha {{ color: var(--text-secondary, #888); font-size: 12px; white-space: nowrap; }}
+        .segunda-aportacion {{ color: var(--text-secondary, #888); font-size: 12px; }}
+        .compartir-historia {{ font-size: 13px; margin-top: 10px; }}
         .ver-mas {{
             margin-top: 12px;
             border: 1px solid var(--border-light);
@@ -533,7 +553,7 @@ def generar_index_html(noticias, grupos, fecha_legible, fecha_iso, cachebuster, 
         medios_str = ",".join(medios_grupo)
         
         html += f'''
-        <div class="card" data-medios="{medios_str}">
+        <div class="card" id="historia-{i + 1}" data-medios="{medios_str}">
             <h2>{titular}</h2>
             <div class="resumen">
                 {resumen['emoji']} <strong>Resumen IA:</strong>
@@ -560,30 +580,50 @@ def generar_index_html(noticias, grupos, fecha_legible, fecha_iso, cachebuster, 
 """
         html += "            </div>\n"
 
-        for idx in grupo[:3]:
-            n = noticias[idx]
-            html += f'''
-            <p><strong>{n['medio']}:</strong> <a href="{n['link']}" target="_blank" rel="noopener">{n['titulo']}</a></p>
-'''
-        
-        if len(grupo) > 3:
-            resto = len(grupo) - 3
+        # Línea de tiempo: titulares en orden cronológico, sin duplicar
+        # medio con titulares casi idénticos, con hora y tiempo relativo.
+        ahora_ts = time.time()
+        tarjeta = preparar_tarjeta(grupo, noticias)
+
+        def fila_titular(item):
+            n = item["noticia"]
+            tiempo = etiqueta_tiempo(n, ahora_ts)
+            marca = ""
+            if tiempo:
+                marca = (f' <time class="noticia-fecha" datetime="{fecha_iso_noticia(n["fecha"])}">'
+                         f"{tiempo}</time>")
+            segunda = ' <span class="segunda-aportacion">(segunda aportación)</span>' if item["segunda_aportacion"] else ""
+            return (f'<p><strong>{n["medio"]}:</strong>{segunda} '
+                    f'<a href="{n["link"]}" target="_blank" rel="noopener">{n["titulo"]}</a>{marca}</p>\n')
+
+        for item in tarjeta[:3]:
+            html += fila_titular(item)
+
+        if len(tarjeta) > 3:
+            resto = len(tarjeta) - 3
             html += f'''
             <details class="ver-mas">
-                <summary>+ {resto} noticias más</summary>
+                <summary>+ {resto} noticias más · línea de tiempo completa</summary>
                 <div class="noticias-extra">
 '''
-            for idx in grupo[3:]:
-                n = noticias[idx]
-                html += f'''
-                    <p><strong>{n['medio']}:</strong> <a href="{n['link']}" target="_blank" rel="noopener">{n['titulo']}</a></p>
-'''
+            for item in tarjeta[3:]:
+                html += fila_titular(item)
             html += '''
                 </div>
             </details>
 '''
-        
-        html += '''        </div>
+
+        # Compartir esta historia (enlaces simples, sin JS pesado)
+        texto_compartir = urllib.parse.quote(
+            f"En Prisma: {titular} — cómo lo cuentan {etiqueta_medios(resumen['num_medios'])}")
+        url_historia = f"{URL_PRISMA}#historia-{i + 1}"
+        html += f'''
+            <p class="compartir-historia">Compartir:
+                <a href="https://wa.me/?text={texto_compartir}%20{url_historia}" target="_blank" rel="noopener">WhatsApp</a> ·
+                <a href="https://twitter.com/intent/tweet?text={texto_compartir}&url={url_historia}" target="_blank" rel="noopener">X</a> ·
+                <a href="{url_historia}">enlace</a>
+            </p>
+        </div>
 '''
     
     html += '''
@@ -1530,6 +1570,28 @@ if __name__ == "__main__":
     grupos = clusterizar(embeddings, noticias)
     logging.info(f"✅ {len(grupos)} grupos formados")
     
+    logging.info("🕰️ Actualizando histórico de historias...")
+    try:
+        historico = cargar_historico(HISTORICO_FILE)
+        historias_actuales = []
+        for grupo in grupos[:15]:
+            tarjeta = preparar_tarjeta(grupo, noticias)
+            historias_actuales.append({
+                "clave": clave_historia([noticias[j]["titulo"] for j in grupo]),
+                "titulo": titular_prisma(grupo, noticias),
+                "titulares": [{
+                    "medio": item["noticia"]["medio"],
+                    "titulo": item["noticia"]["titulo"],
+                    "link": item["noticia"]["link"],
+                    "fecha": item["noticia"]["fecha"],
+                } for item in tarjeta],
+            })
+        historico = actualizar_historico(historico, historias_actuales, time.time())
+        guardar_historico(HISTORICO_FILE, historico)
+        logging.info(f"✅ Histórico: {len(historico['historias'])} historias")
+    except Exception as e:
+        logging.warning(f"Histórico no actualizado: {e}")
+
     logging.info("📝 Generando index.html...")
     fecha = datetime.now()
     fecha_legible = fecha.strftime("%d/%m/%Y %H:%M")
