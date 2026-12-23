@@ -72,6 +72,52 @@ class TestPrepararTarjeta(unittest.TestCase):
         self.assertTrue(tarjeta[1]["segunda_aportacion"])
 
 
+class TestOrdenEstricto(unittest.TestCase):
+    def test_estacion_espacial_ayer_antes_que_hoy(self):
+        # Caso de producción 23/12: Microsiervos ayer, su segunda
+        # aportación hoy por la mañana y Xataka hoy por la tarde.
+        # La línea de tiempo debe leerse estrictamente cronológica
+        # y la etiqueta debe decir «ayer» delante de la hora.
+        noticias = [
+            noticia("Xataka", "Astronautas esperan Nochebuena tranquila",
+                    AHORA - 3 * 3600, "https://x.es/1"),
+            noticia("Microsiervos", "La NASA programa dos paseos espaciales",
+                    AHORA - 10 * 3600, "https://m.es/2"),
+            noticia("Microsiervos", "Falla uno de los circuitos de refrigeración",
+                    AHORA - 30 * 3600, "https://m.es/1"),
+        ]
+        tarjeta = preparar_tarjeta([0, 1, 2], noticias)
+        fechas = [t["noticia"]["fecha"] for t in tarjeta]
+        self.assertEqual(fechas, sorted(fechas))
+        self.assertEqual([t["noticia"]["link"] for t in tarjeta],
+                         ["https://m.es/1", "https://m.es/2", "https://x.es/1"])
+        self.assertFalse(tarjeta[0]["segunda_aportacion"])
+        self.assertTrue(tarjeta[1]["segunda_aportacion"])
+        self.assertTrue(
+            etiqueta_tiempo(noticias[2], AHORA).startswith("ayer · "))
+
+    def test_fecha_cero_o_ausente_va_al_final(self):
+        noticias = [
+            noticia("Sin Fecha", "Titular sin fecha real", 0, "https://s.es/1"),
+            noticia("El País", "Titular con fecha", AHORA - 3600,
+                    "https://b.es/1"),
+            noticia("Sin Fecha Dos", "Otro titular sin fecha", None,
+                    "https://s.es/2"),
+        ]
+        tarjeta = preparar_tarjeta([0, 1, 2], noticias)
+        self.assertEqual([t["noticia"]["medio"] for t in tarjeta],
+                         ["El País", "Sin Fecha", "Sin Fecha Dos"])
+
+    def test_empate_conserva_orden_original(self):
+        noticias = [
+            noticia("A", "Titular primero en el feed", AHORA, "https://a.es/1"),
+            noticia("B", "Titular segundo en el feed", AHORA, "https://b.es/1"),
+        ]
+        tarjeta = preparar_tarjeta([1, 0], noticias)
+        self.assertEqual([t["noticia"]["medio"] for t in tarjeta],
+                         ["B", "A"])
+
+
 class TestHistorico(unittest.TestCase):
     def test_clave_estable_con_titulares_nuevos(self):
         a = clave_historia(["Álvarez de Toledo presidirá el Congreso",

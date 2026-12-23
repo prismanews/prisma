@@ -34,7 +34,10 @@ from feeds import feeds_espanoles, feeds_internacionales
 from agrupacion import clusterizar_con_guardia, etiqueta_medios
 from cache_embeddings import cargar_cache, guardar_cache
 from sesgo import (REFERENCIAS_PROGRESISTAS, REFERENCIAS_CONSERVADORAS,
-                   EXPLICACION_INDICADOR, similitud_top_k, clasificar_encuadre)
+                   EXPLICACION_INDICADOR, similitud_top_k, clasificar_encuadre,
+                   clasificar_medio, posicion_mapa)
+from enfoques import (html_lo_que_no_cuentan, html_mapa_enfoques,
+                      medios_ausentes)
 from historias import (actualizar_historico, cargar_historico, clave_historia,
                        etiqueta_tiempo, fecha_iso as fecha_iso_noticia,
                        guardar_historico, preparar_tarjeta)
@@ -271,17 +274,43 @@ def clusterizar(embeddings, noticias=None):
     )
 
 # ========== ANÁLISIS DE ENCUADRE (ver sesgo.py) ==========
-def analizar_sesgo(indices, noticias):
-    textos = [noticias[i]["titulo"] for i in indices]
-    if len(textos) < 2:
-        return clasificar_encuadre(0.0, 0.0, len(textos))
-    emb = modelo.encode(textos, batch_size=16, show_progress_bar=False)
+def _sims_encuadre(emb):
     centroide = np.mean(emb, axis=0).reshape(1, -1)
     sim_prog = similitud_top_k(
         cosine_similarity(centroide, referencias_politicas["progresista"])[0])
     sim_cons = similitud_top_k(
         cosine_similarity(centroide, referencias_politicas["conservador"])[0])
-    return clasificar_encuadre(sim_prog, sim_cons, len(textos))
+    return sim_prog, sim_cons
+
+def analizar_sesgo(indices, noticias):
+    """(clasificación de la tarjeta, filas del mapa por medio).
+
+    Una sola codificación: el centroide de todos los titulares para
+    la cabecera y el centroide de cada medio para su fila del mapa.
+    Sin orientación consistente, la fila va sin punto (posicion None).
+    """
+    textos = [noticias[i]["titulo"] for i in indices]
+    if len(textos) < 2:
+        return clasificar_encuadre(0.0, 0.0, len(textos)), []
+    emb = modelo.encode(textos, batch_size=16, show_progress_bar=False)
+    sesgo = clasificar_encuadre(*_sims_encuadre(emb), len(textos))
+    por_medio = {}
+    for posicion, i in enumerate(indices):
+        por_medio.setdefault(noticias[i]["medio"], []).append(posicion)
+    filas = []
+    for medio, posiciones in por_medio.items():
+        clasificacion = clasificar_medio(*_sims_encuadre(emb[posiciones]))
+        filas.append({
+            "medio": medio,
+            "estado": clasificacion["estado"],
+            "posicion": posicion_mapa(clasificacion),
+        })
+    # Con punto, de progresista a conservador; sin punto, al final
+    # por orden alfabético, para que el mapa se lea de un vistazo.
+    filas.sort(key=lambda f: (f["posicion"] is None,
+                              f["posicion"] if f["posicion"] is not None else 0,
+                              f["medio"]))
+    return sesgo, filas
 
 def titular_prisma(indices, noticias):
     palabras = []
@@ -544,7 +573,7 @@ def generar_index_html(noticias, grupos, fecha_legible, fecha_iso, cachebuster, 
 '''
     
     for i, grupo in enumerate(grupos[:15]):
-        sesgo = analizar_sesgo(grupo, noticias)
+        sesgo, filas_mapa = analizar_sesgo(grupo, noticias)
         resumen = resumen_prisma(grupo, noticias)
         titular = titular_prisma(grupo, noticias)
         
@@ -577,6 +606,8 @@ def generar_index_html(noticias, grupos, fecha_legible, fecha_iso, cachebuster, 
                     <span>Conservador {sesgo['pct_cons']}%</span>
                 </div>
 """
+        # Mapa de enfoques: dónde cae cada medio en esta historia.
+        html += html_mapa_enfoques(filas_mapa)
         html += "            </div>\n"
 
         # Línea de tiempo: titulares en orden cronológico, sin duplicar
@@ -611,6 +642,11 @@ def generar_index_html(noticias, grupos, fecha_legible, fecha_iso, cachebuster, 
                 </div>
             </details>
 '''
+
+        # Lo que no cuentan: ausentes en los feeds y el periodo
+        # analizados, sin afirmar omisión deliberada (ver enfoques.py).
+        html += html_lo_que_no_cuentan(
+            medios_ausentes(medios_lista, medios_grupo), len(medios_lista))
 
         # Compartir esta historia (enlaces simples, sin JS pesado)
         texto_compartir = urllib.parse.quote(

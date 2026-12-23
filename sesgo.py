@@ -104,11 +104,40 @@ def clasificar_encuadre(sim_prog, sim_cons, n_titulares):
     Devuelve dict con estado, texto, pct_prog/pct_cons (None si no se
     asigna porcentaje) y las similitudes, para transparencia.
     """
+    if n_titulares < 2:
+        return {"sim_prog": round(sim_prog, 3),
+                "sim_cons": round(sim_cons, 3),
+                "pct_prog": None, "pct_cons": None,
+                "estado": "insuficiente", "texto": "⚪ Datos insuficientes"}
+    return _clasificar(sim_prog, sim_cons)
+
+
+def clasificar_medio(sim_prog, sim_cons):
+    """Encuadre de los titulares de UN medio en una historia (mapa).
+
+    Mismos umbrales que la tarjeta: un solo titular es evidencia más
+    débil que un centroide, así que no se relaja nada para que salga
+    un punto. Sin orientación consistente no hay posición en el mapa.
+    """
+    return _clasificar(sim_prog, sim_cons)
+
+
+def posicion_mapa(clasificacion):
+    """Posición 0-100 en el eje progresista(0)-conservador(100).
+
+    Solo con orientación estimada; sin señal o mixto devuelve None
+    para que no se pinte un punto ideológico donde no lo hay. La
+    posición reutiliza el porcentaje acotado 15-85: nunca en los
+    extremos, porque es una estimación, no una medida exacta.
+    """
+    if clasificacion.get("estado") != "orientacion":
+        return None
+    return clasificacion["pct_cons"]
+
+
+def _clasificar(sim_prog, sim_cons):
     base = {"sim_prog": round(sim_prog, 3), "sim_cons": round(sim_cons, 3),
             "pct_prog": None, "pct_cons": None}
-    if n_titulares < 2:
-        return {**base, "estado": "insuficiente",
-                "texto": "⚪ Datos insuficientes"}
     diferencia = sim_prog - sim_cons
     if max(sim_prog, sim_cons) < UMBRAL_SIMILITUD:
         return {**base, "estado": "sin_senal",
