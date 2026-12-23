@@ -18,6 +18,7 @@ from sklearn.metrics.pairwise import cosine_similarity
 # Importar config
 from config import *
 from agrupacion import etiqueta_medios
+from tema import SCRIPT_TEMA_HEAD
 from cache_embeddings import cargar_cache as _cargar_cache_modelo, guardar_cache as _guardar_cache_modelo
 
 # ========== CONFIGURACIÓN ==========
@@ -128,6 +129,7 @@ def generar_html_resultados(consulta, resultados, sugerencias):
 <html lang="es">
 <head>
     <meta charset="UTF-8">
+    {SCRIPT_TEMA_HEAD}
     <title>Prisma - Búsqueda: {consulta}</title>
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="stylesheet" href="prisma.css">

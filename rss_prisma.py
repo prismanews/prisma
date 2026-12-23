@@ -45,6 +45,8 @@ from historias import (actualizar_historico, cargar_historico, clave_historia,
                        etiqueta_tiempo, fecha_iso as fecha_iso_noticia,
                        guardar_historico, preparar_tarjeta, etiqueta_noticias_mas)
 
+from tema import HTML_SELECTOR_TEMA, SCRIPT_TEMA_HEAD
+
 HISTORICO_FILE = "historico_historias.json"
 URL_PRISMA = "https://prismanews.github.io/prisma/"
 
@@ -424,6 +426,7 @@ def generar_index_html(noticias, grupos, fecha_legible, fecha_iso, cachebuster, 
 <html lang="es">
 <head>
     <meta charset="UTF-8">
+    {SCRIPT_TEMA_HEAD}
     <title>Prisma | Comparador IA de noticias</title>
     <meta name="description" content="Analizamos automáticamente {medios_unicos} medios para detectar enfoques editoriales, sesgos y tendencias, actualizado cada dos horas.">
     <meta name="robots" content="index, follow">
@@ -547,6 +550,7 @@ def generar_index_html(noticias, grupos, fecha_legible, fecha_iso, cachebuster, 
                 <a href="espana.html">🌍 España en el mundo</a>
                 <a href="mailto:ovalero@gmail.com">Contacto</a>
             </nav>
+            {HTML_SELECTOR_TEMA}
         </div>
     </header>
 
@@ -761,6 +765,7 @@ def generar_sobre_html(fecha_legible, fecha_iso, cachebuster, medios_unicos):
 <html lang="es">
 <head>
     <meta charset="UTF-8">
+    {SCRIPT_TEMA_HEAD}
     <title>Sobre Prisma | Comparador IA de noticias</title>
     <meta name="description" content="Prisma es un comparador inteligente de noticias que analiza titulares de distintos medios para ofrecer contexto, detectar tendencias y reducir ruido informativo.">
     <meta name="robots" content="index, follow">
@@ -938,6 +943,7 @@ def generar_sobre_html(fecha_legible, fecha_iso, cachebuster, medios_unicos):
                 <a href="espana.html">🌍 España en el mundo</a>
                 <a href="mailto:ovalero@gmail.com">Contacto</a>
             </nav>
+            {HTML_SELECTOR_TEMA}
         </div>
     </header>
 
@@ -1031,6 +1037,7 @@ def generar_espana_html(noticias_espana, fecha_legible, fecha_iso, cachebuster, 
 <html lang="es">
 <head>
     <meta charset="UTF-8">
+    {SCRIPT_TEMA_HEAD}
     <title>España en el mundo | Visión internacional · Prisma</title>
     <meta name="description" content="Lo que la prensa internacional publica sobre España, agrupado por historias: qué publica cada medio, cuándo y en qué idioma. Actualizado cada dos horas.">
     <meta name="robots" content="index, follow">
@@ -1115,6 +1122,7 @@ def generar_espana_html(noticias_espana, fecha_legible, fecha_iso, cachebuster, 
                 <a href="espana.html" class="active">🌍 España en el mundo</a>
                 <a href="mailto:ovalero@gmail.com">Contacto</a>
             </nav>
+            {HTML_SELECTOR_TEMA}
         </div>
     </header>
 
@@ -1206,6 +1214,7 @@ def generar_vigilante_html(consulta, noticias_filtradas, grupos, fecha_legible, 
 <html lang="es">
 <head>
     <meta charset="UTF-8">
+    {SCRIPT_TEMA_HEAD}
     <title>Prisma Vigilante | Comparador IA</title>
     <meta name="description" content="Busca cualquier tema y descubre cómo lo tratan los medios.">
     <meta name="robots" content="index, follow">
@@ -1435,6 +1444,7 @@ def generar_vigilante_html(consulta, noticias_filtradas, grupos, fecha_legible, 
                 <a href="espana.html">🌍 España en el mundo</a>
                 <a href="mailto:ovalero@gmail.com">Contacto</a>
             </nav>
+            {HTML_SELECTOR_TEMA}
         </div>
     </header>
 
