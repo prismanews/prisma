@@ -52,7 +52,7 @@ def main():
         # Calcular embeddings y clusterizar
         titulos = [n["titulo"] for n in noticias_filtradas]
         embeddings = modelo.encode(titulos, batch_size=32, show_progress_bar=False)
-        grupos = clusterizar(embeddings)
+        grupos = clusterizar(embeddings, noticias_filtradas)
         print(f"📊 {len(grupos)} enfoques detectados")
     
     # Generar HTML

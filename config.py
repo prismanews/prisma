@@ -1,5 +1,8 @@
 # ========== CONFIGURACIÓN PRISMA ==========
 UMBRAL_CLUSTER = 0.63
+# Similitud mínima con el titular semilla de la tarjeta: evita que el
+# grupo derive eslabón a eslabón lejos de la historia original.
+UMBRAL_CLUSTER_SEMILLA = 0.55
 UMBRAL_DUPLICADO = 0.87
 UMBRAL_AGRUPACION_MIN = 0.5
 MAX_NOTICIAS_FEED_ES = 8
