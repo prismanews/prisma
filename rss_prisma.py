@@ -48,7 +48,7 @@ from historias import (actualizar_historico, cargar_historico, clave_historia,
 from tema import HTML_SELECTOR_TEMA, SCRIPT_TEMA_HEAD
 from fichas import (DIR_FICHAS, MAX_MEDIOS_FICHA, escribir_fichas,
                     etiqueta_enfoque, html_vista_previa, nombre_ficha,
-                    nombre_vista_previa, png_ficha)
+                    nombre_vista_previa, png_ficha, url_vista_previa)
 
 HISTORICO_FILE = "historico_historias.json"
 URL_PRISMA = "https://prismanews.github.io/prisma/"
@@ -685,11 +685,15 @@ def generar_index_html(noticias, grupos, fecha_legible, fecha_iso, cachebuster, 
             total_medios=resumen['num_medios'])
         fichas[nombre_vista_previa(i + 1)] = html_vista_previa(
             titular, i + 1, url_historia)
+        # Compartir/copiar apuntan a la vista previa pública: es la
+        # URL cuyo og:image (la ficha PNG) leen WhatsApp y X. La
+        # historia completa queda enlazada desde la vista previa.
+        url_compartir = url_vista_previa(i + 1)
         html += f'''
             <p class="compartir-historia">Compartir:
-                <a href="https://wa.me/?text={texto_compartir}%20{url_historia}" target="_blank" rel="noopener">WhatsApp</a> ·
-                <a href="https://twitter.com/intent/tweet?text={texto_compartir}&url={url_historia}" target="_blank" rel="noopener">X</a> ·
-                <a href="{url_historia}" onclick="return copiarEnlacePrisma(this, '{url_historia}')">copiar enlace</a> ·
+                <a href="https://wa.me/?text={texto_compartir}%20{url_compartir}" target="_blank" rel="noopener">WhatsApp</a> ·
+                <a href="https://twitter.com/intent/tweet?text={texto_compartir}&url={url_compartir}" target="_blank" rel="noopener">X</a> ·
+                <a href="{url_compartir}" onclick="return copiarEnlacePrisma(this, '{url_compartir}')">copiar enlace</a> ·
                 <a href="{DIR_FICHAS}/{nombre_vista_previa(i + 1)}">ficha para compartir</a>
             </p>
         </div>

@@ -20,6 +20,11 @@ ANCHO = 1080
 ALTO = 1350
 MAX_MEDIOS_FICHA = 4
 DIR_FICHAS = "fichas"
+URL_BASE_PRISMA = "https://prismanews.github.io/prisma/"
+URL_IMAGEN_GENERAL = URL_BASE_PRISMA + "Logo.PNG"
+DESCRIPCION_SOCIAL = ("Una misma noticia. Distintas formas de contarla. "
+                      "Comparación de enfoques publicados. No determina "
+                      "qué medio tiene razón.")
 
 _FONDO = "#0f172a"
 _TARJETA = "#1e293b"
@@ -294,7 +299,16 @@ def nombre_vista_previa(numero):
     return f"historia-{numero}.html"
 
 
-def html_vista_previa(titular, numero, url_historia):
+def url_vista_previa(numero):
+    """URL pública de la vista previa (la que leen WhatsApp/X)."""
+    return f"{URL_BASE_PRISMA}{DIR_FICHAS}/{nombre_vista_previa(numero)}"
+
+
+def url_imagen_ficha(numero):
+    return f"{URL_BASE_PRISMA}{DIR_FICHAS}/{nombre_ficha(numero)}"
+
+
+def html_vista_previa(titular, numero, url_historia, hay_ficha=True):
     """Página sencilla de vista previa: ver, descargar PNG y compartir.
 
     Sin JavaScript pesado: imagen vertical, botón de descarga PNG,
@@ -302,15 +316,30 @@ def html_vista_previa(titular, numero, url_historia):
     """
     import urllib.parse
     png = nombre_ficha(numero)
+    # og:image absoluta al PNG de la historia; sin ficha, logo general.
+    imagen_social = url_imagen_ficha(numero) if hay_ficha else URL_IMAGEN_GENERAL
+    titulo_social = escape(f"Prisma: {titular}", {'"': "&quot;"})
+    descripcion = escape(DESCRIPCION_SOCIAL, {'"': "&quot;"})
     texto = urllib.parse.quote(
         f"En Prisma: {titular} — una misma noticia, distintas formas "
         "de contarla")
-    url = urllib.parse.quote(url_historia, safe="")
+    # Compartir apunta a esta vista previa: WhatsApp/X leen su og:image.
+    url = urllib.parse.quote(url_vista_previa(numero), safe="")
     return f"""<!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ficha para compartir — Prisma</title>
-<meta property="og:image" content="{png}">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Prisma">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="{titulo_social}">
+<meta property="og:description" content="{descripcion}">
+<meta property="og:image" content="{imagen_social}">
+<meta property="og:url" content="{url_vista_previa(numero)}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{titulo_social}">
+<meta name="twitter:description" content="{descripcion}">
+<meta name="twitter:image" content="{imagen_social}">
 <style>
 body{{margin:0;background:#0f172a;color:#f8fafc;font-family:Arial,Helvetica,sans-serif;
 display:flex;flex-direction:column;align-items:center;padding:20px;box-sizing:border-box}}
