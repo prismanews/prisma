@@ -40,6 +40,49 @@ class TestCompartenHistoria(unittest.TestCase):
         ))
 
 
+class TestEntidadGenericaNoBasta(unittest.TestCase):
+    def test_casos_flojos_23_dic_2026(self):
+        # Unidos solo por «diciembre/miércoles» o por «dron».
+        self.assertFalse(comparten_historia(
+            "Las noticias del 23 de diciembre de 2026",
+            "Comprobar Bonoloto hoy: resultado del miércoles 23 de diciembre y números premiados"))
+        self.assertFalse(comparten_historia(
+            "Comprobar Bonoloto hoy: resultado del miércoles 23 de diciembre y números premiados",
+            "Cuántos capitulos de La Promesa emite La 1 este jueves 24 de diciembre y a qué hora"))
+        self.assertFalse(comparten_historia(
+            "La Fuerza Aérea finlandesa confirma que el dron derribado en Finlandia procedía de Rusia",
+            "Irán eleva a 12 los incidentes de petroleros en Ormuz y afirma capturar un dron de EEUU"))
+
+    def test_controles_buenos_siguen_agrupando(self):
+        buenos = [
+            ("Álvarez de Toledo busca regenerar el Congreso",
+             "Álvarez de Toledo promete reformar el Reglamento del Congreso"),
+            ("Felipe VI convoca la ronda de consultas para la investidura",
+             "El Rey recibirá a los partidos para las consultas de investidura"),
+            ("Muere Clint Eastwood, el último gran vaquero del cine",
+             "Clint Eastwood: herencias del clasicismo"),
+            ("Falla un circuito de la Estación Espacial Internacional",
+             "Los astronautas de la Estación Espacial Internacional esperaban una Nochebuena tranquila"),
+            ("Francia adelanta una semana las presidenciales",
+             "Francia adelanta las dos jornadas de las presidenciales"),
+            ("Rusia bombardea Ucrania horas antes de la tregua de Navidad",
+             "Ucrania llega a Nochebuena con una tregua que expira la noche de Navidad"),
+            ("Pedro Rollán, reelegido presidente del Senado",
+             "Rollán reivindica en el Senado la mayoría absoluta"),
+            ("La Fiscalía Europea pide al Supremo un juez",
+             "La Fiscalía Europea eleva al Tribunal Supremo la investigación"),
+            ("Chantaje a Apple: unos hackers amenazan con publicar datos",
+             "Cuenta Apple TikTok hackeada: el usuario @apple pasa a otra cuenta"),
+        ]
+        for a, b in buenos:
+            self.assertTrue(comparten_historia(a, b), (a, b))
+
+    def test_dos_coincidencias_debiles_si_cuentan(self):
+        self.assertTrue(comparten_historia(
+            "Noticias de Navidad: así será el puente de diciembre",
+            "Puente de diciembre y Navidad: noticias de tráfico"))
+
+
 class TestClusterizarConGuardia(unittest.TestCase):
     def test_agrupa_misma_historia(self):
         titulos = [
@@ -91,6 +134,16 @@ class TestClusterizarConGuardia(unittest.TestCase):
         grupos = clusterizar_con_guardia(embeddings, noticias, umbral_cluster=0.55, umbral_semilla=0.50)
         self.assertIn([0, 1], grupos)
         self.assertNotIn(2, [i for g in grupos if 0 in g for i in g])
+
+
+    def test_grupo_flojo_no_se_forma_aunque_se_parezcan(self):
+        titulos = [
+            "Las noticias del 23 de diciembre de 2026",
+            "Comprobar Bonoloto hoy: resultado del miércoles 23 de diciembre y números premiados",
+            "Cuántos capitulos de La Promesa emite La 1 este jueves 24 de diciembre y a qué hora",
+        ]
+        embeddings = [[1.0, 0.0], [0.98, 0.05], [0.97, 0.08]]
+        self.assertEqual(clusterizar_con_guardia(embeddings, titulos), [])
 
 
 if __name__ == "__main__":
