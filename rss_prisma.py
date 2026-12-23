@@ -32,6 +32,8 @@ from config import *
 from feeds import feeds_espanoles, feeds_internacionales
 from agrupacion import clusterizar_con_guardia, etiqueta_medios
 from cache_embeddings import cargar_cache, guardar_cache
+from sesgo import (REFERENCIAS_PROGRESISTAS, REFERENCIAS_CONSERVADORAS,
+                   EXPLICACION_INDICADOR, similitud_top_k, clasificar_encuadre)
 
 # ========== CONFIGURAR LOGGING ==========
 logging.basicConfig(
@@ -46,58 +48,10 @@ logging.basicConfig(
 # ========== MODELO IA ==========
 modelo = SentenceTransformer(MODELO_EMBEDDINGS)
 
-# ========== REFERENCIAS DE SESGO (SOLO PROGRESISTA/CONSERVADOR) ==========
+# ========== REFERENCIAS DE ENCUADRE (ver sesgo.py) ==========
 referencias_politicas = {
-    "progresista": modelo.encode([
-        # --- DERECHOS SOCIALES ---
-        "derecho a la vivienda",
-        "sanidad pública universal",
-        "pensiones públicas dignas",
-        "educación pública gratuita",
-        "servicios sociales",
-        "derechos laborales",
-        "sindicatos",
-        "igualdad real",
-        "brecha salarial",
-        "derechos LGTBI",
-        "feminismo",
-        "acogida refugiados",
-        "derechos humanos inmigrantes",
-        "memoria histórica",
-        "transición ecológica",
-        "cambio climático",
-        "alquiler asequible",
-        "vivienda pública",
-        "justicia social",
-        "salario mínimo",
-    ]),
-    
-    "conservador": modelo.encode([
-        # --- SEGURIDAD Y ORDEN ---
-        "seguridad ciudadana",
-        "mano dura",
-        "control fronteras",
-        "penas más duras",
-        "ley mordaza",
-        "orden público",
-        "unidad de españa",
-        "constitución española",
-        "nación española",
-        "bajar impuestos",
-        "libertad económica",
-        "emprendedores",
-        "reforma laboral",
-        "libre mercado",
-        "inmigración ilegal",
-        "devoluciones",
-        "familia tradicional",
-        "valores tradicionales",
-        "tauromaquia",
-        "cadena perpetua",
-        "autoridad",
-        "fuerzas armadas",
-        "monarquía",
-    ]),
+    "progresista": modelo.encode(REFERENCIAS_PROGRESISTAS),
+    "conservador": modelo.encode(REFERENCIAS_CONSERVADORAS),
 }
 
 # ========== FUNCIONES DE UTILIDAD ==========
@@ -305,42 +259,18 @@ def clusterizar(embeddings, noticias=None):
         umbral_semilla=UMBRAL_CLUSTER_SEMILLA,
     )
 
-# ========== ANÁLISIS DE SESGO SIMPLIFICADO ==========
+# ========== ANÁLISIS DE ENCUADRE (ver sesgo.py) ==========
 def analizar_sesgo(indices, noticias):
     textos = [noticias[i]["titulo"] for i in indices]
+    if len(textos) < 2:
+        return clasificar_encuadre(0.0, 0.0, len(textos))
     emb = modelo.encode(textos, batch_size=16, show_progress_bar=False)
     centroide = np.mean(emb, axis=0).reshape(1, -1)
-    
-    prog = cosine_similarity(centroide, referencias_politicas["progresista"]).mean()
-    cons = cosine_similarity(centroide, referencias_politicas["conservador"]).mean()
-    
-    total = prog + cons
-    if total > 0:
-        pct_prog = (prog / total) * 100
-        pct_cons = (cons / total) * 100
-    else:
-        pct_prog = 50
-        pct_cons = 50
-    
-    diff = abs(pct_prog - pct_cons)
-    if diff < 5:
-        texto = "⚪ Cobertura muy equilibrada"
-    elif pct_prog > pct_cons:
-        if diff > 15:
-            texto = "🔵 Enfoque marcadamente progresista"
-        else:
-            texto = "🔵 Enfoque ligeramente progresista"
-    else:
-        if diff > 15:
-            texto = "🟠 Enfoque marcadamente conservador"
-        else:
-            texto = "🟠 Enfoque ligeramente conservador"
-    
-    return {
-        "texto": texto,
-        "pct_prog": round(pct_prog),
-        "pct_cons": round(pct_cons)
-    }
+    sim_prog = similitud_top_k(
+        cosine_similarity(centroide, referencias_politicas["progresista"])[0])
+    sim_cons = similitud_top_k(
+        cosine_similarity(centroide, referencias_politicas["conservador"])[0])
+    return clasificar_encuadre(sim_prog, sim_cons, len(textos))
 
 def titular_prisma(indices, noticias):
     palabras = []
@@ -592,6 +522,7 @@ def generar_index_html(noticias, grupos, fecha_legible, fecha_iso, cachebuster, 
     html += '''            </select>
         </div>
 '''
+    html += f'        <p class="explicacion-indicador">{EXPLICACION_INDICADOR}</p>\n'
     
     for i, grupo in enumerate(grupos[:15]):
         sesgo = analizar_sesgo(grupo, noticias)
@@ -612,8 +543,12 @@ def generar_index_html(noticias, grupos, fecha_legible, fecha_iso, cachebuster, 
             <div class="sesgo-simple">
                 <div class="sesgo-header">
                     <span class="sesgo-texto">{sesgo['texto']}</span>
-                    <span class="sesgo-info" title="Basado en análisis semántico de los titulares">ⓘ</span>
+                    <span class="sesgo-info" title="{EXPLICACION_INDICADOR}">ⓘ</span>
                 </div>
+'''
+        
+        if sesgo['pct_prog'] is not None:
+            html += f"""
                 <div class="sesgo-barra">
                     <div class="barra-progresista" style="width: {sesgo['pct_prog']}%;"></div>
                     <div class="barra-conservadora" style="width: {sesgo['pct_cons']}%;"></div>
@@ -622,9 +557,9 @@ def generar_index_html(noticias, grupos, fecha_legible, fecha_iso, cachebuster, 
                     <span>Progresista {sesgo['pct_prog']}%</span>
                     <span>Conservador {sesgo['pct_cons']}%</span>
                 </div>
-            </div>
-'''
-        
+"""
+        html += "            </div>\n"
+
         for idx in grupo[:3]:
             n = noticias[idx]
             html += f'''
@@ -1237,6 +1172,12 @@ def generar_vigilante_html(consulta, noticias_filtradas, grupos, fecha_legible, 
             color: var(--text-secondary);
             border-left: 4px solid var(--primary);
             line-height: 1.6;
+        }}
+        .explicacion-indicador {{
+            font-size: 13px;
+            color: var(--text-tertiary);
+            line-height: 1.6;
+            margin: 12px 4px 0;
         }}
         .sesgo-simple {{
             background: var(--accent-soft);
