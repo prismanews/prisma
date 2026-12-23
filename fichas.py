@@ -1,4 +1,4 @@
-"""Ficha compartible por historia: imagen SVG 1080x1350 (formato redes).
+"""Ficha compartible por historia: imagen PNG 1080x1350 (SVG como extra) (formato redes).
 
 Módulo puro, sin dependencias: recibe datos ya calculados (titular de
 la historia, medios con su titular y hora, enfoque estimado solo si
@@ -149,23 +149,189 @@ def svg_ficha(titular, items, fecha_legible, url_historia,
 
 
 def nombre_ficha(numero):
-    return f"historia-{numero}.svg"
+    return f"historia-{numero}.png"
 
 
 def escribir_fichas(fichas, directorio=DIR_FICHAS):
-    """Escribe {nombre: svg} limpiando antes las fichas antiguas.
+    """Escribe {nombre: bytes|str} limpiando antes las fichas antiguas.
 
-    Solo borra *.svg dentro del directorio de fichas, para no
+    Solo borra *.png, *.svg y *.html dentro del directorio de fichas, para no
     acumular historias de generaciones anteriores. Devuelve las
     rutas escritas, ordenadas.
     """
     os.makedirs(directorio, exist_ok=True)
-    for antigua in glob.glob(os.path.join(directorio, "*.svg")):
-        os.remove(antigua)
+    for patron in ("*.png", "*.svg", "*.html"):
+        for antigua in glob.glob(os.path.join(directorio, patron)):
+            os.remove(antigua)
     rutas = []
-    for nombre, svg in sorted(fichas.items()):
+    for nombre, contenido in sorted(fichas.items()):
         ruta = os.path.join(directorio, nombre)
-        with open(ruta, "w", encoding="utf-8") as f:
-            f.write(svg)
+        if isinstance(contenido, bytes):
+            with open(ruta, "wb") as f:
+                f.write(contenido)
+        else:
+            with open(ruta, "w", encoding="utf-8") as f:
+                f.write(contenido)
         rutas.append(ruta)
     return rutas
+
+
+# --- PNG con Pillow: formato que WhatsApp/Instagram abren sin más ---
+# Pillow ya viene con sentence-transformers en el workflow; si en el
+# futuro se instala suelto, basta declarar `pillow` en el pip install.
+import io
+
+_FUENTES = {
+    False: ["/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+            "/usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf",
+            "/usr/share/fonts/truetype/noto/NotoSans-Regular.ttf",
+            "DejaVuSans.ttf", "Arial.ttf"],
+    True: ["/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
+           "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf",
+           "/usr/share/fonts/truetype/noto/NotoSans-Bold.ttf",
+           "DejaVuSans-Bold.ttf", "Arial Bold.ttf"],
+}
+
+
+def _fuente(tamano, negrita=False):
+    from PIL import ImageFont
+    for ruta in _FUENTES[bool(negrita)]:
+        try:
+            return ImageFont.truetype(ruta, tamano)
+        except Exception:
+            continue
+    try:
+        return ImageFont.load_default(size=tamano)
+    except TypeError:
+        return ImageFont.load_default()
+
+
+def _lineas_px(draw, texto, fuente, max_px, max_lineas=None):
+    palabras = str(texto or "").split()
+    lineas, actual = [], ""
+    for palabra in palabras:
+        candidata = f"{actual} {palabra}".strip()
+        if draw.textlength(candidata, font=fuente) <= max_px or not actual:
+            actual = candidata
+        else:
+            lineas.append(actual)
+            actual = palabra
+    if actual:
+        lineas.append(actual)
+    if max_lineas and len(lineas) > max_lineas:
+        lineas = lineas[:max_lineas]
+        while lineas[-1] and draw.textlength(
+                lineas[-1].rstrip(" .,;:") + "…", font=fuente) > max_px:
+            lineas[-1] = lineas[-1].rsplit(" ", 1)[0] if " " in lineas[-1] else ""
+        lineas[-1] = lineas[-1].rstrip(" .,;:") + "…"
+    return lineas or [""]
+
+
+def png_ficha(titular, items, fecha_legible, url_historia,
+              total_medios=None):
+    """PNG 1080x1350 en bytes, mismo diseño que svg_ficha."""
+    from PIL import Image, ImageDraw
+    items = list(items or [])
+    mostrados = items[:MAX_MEDIOS_FICHA]
+    total = total_medios if total_medios is not None else len(items)
+    restantes = max(0, total - len(mostrados))
+    img = Image.new("RGB", (ANCHO, ALTO), _FONDO)
+    d = ImageDraw.Draw(img)
+    d.rectangle([0, 0, ANCHO, 14], fill=_NARANJA)
+
+    def texto(x, y, contenido, tamano, color=_TEXTO, negrita=False):
+        d.text((x, y), str(contenido), font=_fuente(tamano, negrita),
+               fill=color, anchor="ls")
+
+    texto(64, 92, "PRISMA · COMPARADOR DE NARRATIVAS", 34, _NARANJA, True)
+    texto(64, 140, "Una misma noticia. Distintas formas de contarla.",
+          36, _TEXTO_SUAVE)
+    y = 216
+    f_titular = _fuente(52, True)
+    for linea in _lineas_px(d, titular, f_titular, ANCHO - 128,
+                            max_lineas=2 if len(mostrados) >= 4 else 3):
+        texto(64, y, linea, 52, _TEXTO, True)
+        y += 62
+    y += 18
+    texto(64, y, fecha_legible, 30, _TEXTO_SUAVE)
+    y += 44
+    f_item = _fuente(34)
+    for item in mostrados:
+        lineas = _lineas_px(d, item.get("titulo", ""), f_item, ANCHO - 192,
+                            max_lineas=2 if len(mostrados) >= 4 else 3)
+        alto = 62 + len(lineas) * 38 + (42 if item.get("enfoque") else 14)
+        d.rounded_rectangle([64, y, ANCHO - 64, y + alto], radius=20,
+                            fill=_TARJETA)
+        cabecera = str(item.get("medio", "")).upper()
+        if item.get("hora"):
+            cabecera += f" · {item['hora']}"
+        texto(96, y + 40, cabecera, 30, _NARANJA, True)
+        yy = y + 40
+        for linea in lineas:
+            yy += 38
+            texto(96, yy, linea, 34)
+        if item.get("enfoque"):
+            color = _AZUL if item["enfoque"] == "progresista" else _NARANJA
+            texto(96, yy + 38, f"Enfoque estimado: {item['enfoque']}",
+                  28, color)
+        y += alto + 16
+    if restantes:
+        etiqueta = (f"y {restantes} medio más" if restantes == 1
+                    else f"y {restantes} medios más")
+        texto(64, y + 6, etiqueta, 32, _TEXTO_SUAVE)
+    texto(64, ALTO - 150,
+          "Comparación de enfoques detectados.", 28, _TEXTO_SUAVE)
+    texto(64, ALTO - 114,
+          "No determina qué medio tiene razón.", 28, _TEXTO_SUAVE)
+    texto(64, ALTO - 78, url_historia, 27, _AZUL)
+    texto(64, ALTO - 40, "Más contexto · Menos ruido", 30, _TEXTO, True)
+    buf = io.BytesIO()
+    img.save(buf, format="PNG")
+    return buf.getvalue()
+
+
+def nombre_vista_previa(numero):
+    return f"historia-{numero}.html"
+
+
+def html_vista_previa(titular, numero, url_historia):
+    """Página sencilla de vista previa: ver, descargar PNG y compartir.
+
+    Sin JavaScript pesado: imagen vertical, botón de descarga PNG,
+    compartir por WhatsApp/X y vuelta a la historia en Prisma.
+    """
+    import urllib.parse
+    png = nombre_ficha(numero)
+    texto = urllib.parse.quote(
+        f"En Prisma: {titular} — una misma noticia, distintas formas "
+        "de contarla")
+    url = urllib.parse.quote(url_historia, safe="")
+    return f"""<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ficha para compartir — Prisma</title>
+<meta property="og:image" content="{png}">
+<style>
+body{{margin:0;background:#0f172a;color:#f8fafc;font-family:Arial,Helvetica,sans-serif;
+display:flex;flex-direction:column;align-items:center;padding:20px;box-sizing:border-box}}
+h1{{font-size:20px;text-align:center;max-width:560px}}
+img.ficha{{width:min(92vw,480px);height:auto;border-radius:16px}}
+.acciones{{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:18px 0}}
+.acciones a{{background:#1e293b;color:#f8fafc;text-decoration:none;font-weight:bold;
+padding:12px 18px;border-radius:999px}}
+.acciones a.principal{{background:#fb923c;color:#0f172a}}
+p{{color:#cbd5e1;text-align:center;max-width:560px}}
+a.volver{{color:#60a5fa}}
+</style></head><body>
+<h1>{escape(str(titular))}</h1>
+<img class="ficha" src="{png}" alt="Ficha de Prisma: una misma noticia, distintas formas de contarla">
+<div class="acciones">
+<a class="principal" href="{png}" download>Descargar imagen PNG</a>
+<a href="https://wa.me/?text={texto}%20{url}" target="_blank" rel="noopener">Compartir en WhatsApp</a>
+<a href="https://twitter.com/intent/tweet?text={texto}&amp;url={url}" target="_blank" rel="noopener">Compartir en X</a>
+</div>
+<p>Descarga la imagen y súbela a WhatsApp, Instagram, Facebook o Threads.
+Comparación de enfoques detectados. No determina qué medio tiene razón.</p>
+<p><a class="volver" href="{escape(str(url_historia))}">Ver la historia completa en Prisma</a></p>
+</body></html>
+"""
