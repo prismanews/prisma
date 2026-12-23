@@ -30,7 +30,10 @@ from sklearn.metrics.pairwise import cosine_similarity
 
 # ========== IMPORTAR CONFIGURACIÓN Y FEEDS ==========
 from config import *
-from feeds import feeds_espanoles, feeds_internacionales
+from feeds import (feeds_espanoles, feeds_internacionales,
+                   feeds_internacionales_info)
+from espana import (agrupar_historias, es_relevante_espana,
+                    html_tarjetas_espana, resumen_cabecera)
 from agrupacion import clusterizar_con_guardia, etiqueta_medios
 from cache_embeddings import cargar_cache, guardar_cache
 from sesgo import (REFERENCIAS_PROGRESISTAS, REFERENCIAS_CONSERVADORAS,
@@ -163,12 +166,12 @@ def recoger_noticias_paralelo(feeds_dict, max_por_feed, max_total, filtrar_espan
                         titulo = limpiar_html(entry.title)
                         resumen = limpiar_html(entry.summary) if hasattr(entry, "summary") else ""
                         
-                        if filtrar_espana:
-                            texto_completo = titulo + " " + resumen
-                            if medio in MEDIOS_SOLO_LOCALES and not menciona_espana(texto_completo):
-                                continue
-                            if not menciona_espana(texto_completo):
-                                continue
+                        if filtrar_espana and not es_relevante_espana(titulo, resumen):
+                            # Entidad española real en el titular (o
+                            # doble señal en el resumen): una mención
+                            # débil tipo «congreso» o «Valencia» ya
+                            # no cuela intrusos (ver espana.py).
+                            continue
                         
                         fecha_noticia, fecha_conocida = extraer_fecha_noticia(entry)
                         noticias.append({
@@ -983,49 +986,49 @@ def generar_sobre_html(fecha_legible, fecha_iso, cachebuster, medios_unicos):
     return html
     
 # ========== GENERAR ESPANA.HTML ==========
-def generar_espana_html(noticias_espana, fecha_legible, fecha_iso, cachebuster, medios_unicos):
-    
-    if not noticias_espana:
-        noticias_html = "<p class='sin-noticias'>🌍 No hay noticias sobre España en este momento. Pronto se actualizará.</p>"
-    else:
-        noticias_html = ""
-        for n in noticias_espana[:40]:
-            fecha_str = ""
-            if "fecha" in n:
-                fecha = datetime.fromtimestamp(n["fecha"])
-                hoy = datetime.now()
-                if fecha.date() == hoy.date():
-                    diff_horas = max(1, int((hoy - fecha).seconds / 3600))
-                    fecha_str = f"<span class='noticia-fecha'>hace {diff_horas}h</span>"
-                elif (hoy - fecha).days == 1:
-                    fecha_str = "<span class='noticia-fecha'>ayer</span>"
-                else:
-                    fecha_str = f"<span class='noticia-fecha'>{fecha.strftime('%d/%m')}</span>"
-            
-            noticias_html += f"""
-            <div class="noticia-item" data-medio="{n['medio']}">
-                <span class="noticia-medio">{n['medio']}</span>
-                <span class="noticia-titulo"><a href="{n['link']}" target="_blank" rel="noopener">{n['titulo']}</a></span>
-                {fecha_str}
-            </div>
-            """
-    
-    html = f'''<!DOCTYPE html>
+def generar_espana_html(noticias_espana, fecha_legible, fecha_iso, cachebuster, medios_unicos, grupos_espana=None):
+    """«España en el mundo» por historias, como la portada.
+
+    grupos_espana: grupos de índices ya agrupados con la doble
+    condición (ver espana.agrupar_historias). Sin grupos, cada
+    noticia va en su tarjeta: nunca se vuelve a la lista plana.
+    """
+    if grupos_espana is None:
+        grupos_espana = [[i] for i in range(len(noticias_espana))]
+    tarjetas_html = html_tarjetas_espana(
+        noticias_espana, grupos_espana, feeds_internacionales_info,
+        time.time())
+    cabecera = resumen_cabecera(
+        noticias_espana, grupos_espana, feeds_internacionales_info)
+    medios_lista = sorted({n["medio"] for n in noticias_espana})
+    opciones_medios = "".join(
+        f'                <option value="{html.escape(medio, quote=True)}">'
+        f'{html.escape(medio)}</option>\n' for medio in medios_lista)
+
+    html_pagina = f'''<!DOCTYPE html>
 <html lang="es">
 <head>
     <meta charset="UTF-8">
     <title>España en el mundo | Visión internacional · Prisma</title>
-    <meta name="description" content="Lo que la prensa internacional publica sobre España. Análisis actualizado cada dos horas de medios de todo el mundo.">
+    <meta name="description" content="Lo que la prensa internacional publica sobre España, agrupado por historias: qué publica cada medio, cuándo y en qué idioma. Actualizado cada dos horas.">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://prismanews.github.io/prisma/espana.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Prisma">
+    <meta property="og:locale" content="es_ES">
     <meta property="og:title" content="🌍 España en el mundo | Prisma">
-    <meta property="og:description" content="Sigue la actualidad de España vista por la prensa internacional.">
-    <meta property="og:image" content="Logo.PNG">
+    <meta property="og:description" content="Sigue la actualidad de España vista por la prensa internacional, historia a historia.">
+    <meta property="og:image" content="https://prismanews.github.io/prisma/Logo.PNG">
+    <meta property="og:url" content="https://prismanews.github.io/prisma/espana.html">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="🌍 España en el mundo | Prisma">
+    <meta name="twitter:description" content="Cómo cuentan España los medios de fuera, actualizado cada dos horas.">
+    <meta name="twitter:image" content="https://prismanews.github.io/prisma/Logo.PNG">
     <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=yes">
     <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
     <meta http-equiv="Pragma" content="no-cache">
     <meta http-equiv="Expires" content="0">
-    
+
     <!-- Google Analytics -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-9WZC3GQSN8"></script>
     <script>
@@ -1034,8 +1037,43 @@ def generar_espana_html(noticias_espana, fecha_legible, fecha_iso, cachebuster, 
         gtag('js', new Date());
         gtag('config', 'G-9WZC3GQSN8');
     </script>
-    
+
     <link rel="stylesheet" href="prisma.css?v={cachebuster}">
+    <style>
+        .noticia-fecha {{ color: var(--text-secondary, #888); font-size: 12px; white-space: nowrap; }}
+        .noticia-idioma {{ color: var(--text-secondary, #888); font-size: 12px; white-space: nowrap; }}
+        .segunda-aportacion {{ color: var(--text-secondary, #888); font-size: 12px; }}
+        .compartir-historia {{ font-size: 13px; margin-top: 10px; }}
+        .ver-mas {{
+            margin-top: 12px;
+            border: 1px solid var(--border-light);
+            border-radius: var(--radius-md);
+            background: var(--bg-secondary);
+        }}
+        .ver-mas summary {{
+            padding: 10px 14px;
+            cursor: pointer;
+            color: var(--primary);
+            font-weight: 600;
+            font-size: 13px;
+            list-style: none;
+            position: relative;
+        }}
+        .ver-mas summary::after {{
+            content: "▼";
+            font-size: 10px;
+            position: absolute;
+            right: 14px;
+            transition: transform 0.2s;
+        }}
+        .ver-mas[open] summary::after {{
+            transform: rotate(180deg);
+        }}
+        .ver-mas .noticias-extra {{
+            padding: 0 14px 14px 14px;
+            border-top: 1px solid var(--border-light);
+        }}
+    </style>
 </head>
 <body>
     <header class="header glass">
@@ -1061,24 +1099,24 @@ def generar_espana_html(noticias_espana, fecha_legible, fecha_iso, cachebuster, 
     <div class="container">
         <div class="internacional-header">
             <h2><span>🌍</span> España en el mundo</h2>
-            <p>Lo que la prensa internacional publica sobre España.</p>
+            <p>Lo que la prensa internacional publica sobre España, agrupado por historias: qué publica cada medio, cuándo y en qué idioma. Los titulares van en su idioma original, sin traducir.</p>
             <div class="stats" style="margin-top: 16px; justify-content: flex-start;">
-                <span>📰 {len(noticias_espana)} noticias encontradas</span>
+                <span>📰 {cabecera} · actualizado cada dos horas</span>
             </div>
         </div>
-        
+
         <div class="filtro-medios">
             <label for="filtro-medio">📋 Filtrar por medio:</label>
             <select id="filtro-medio">
                 <option value="todos">🌐 Todos los medios</option>
-            </select>
+{opciones_medios}            </select>
         </div>
-        
-        <div class="lista-noticias" id="lista-noticias">
-            {noticias_html}
+
+        <div id="lista-historias">
+            {tarjetas_html}
         </div>
     </div>
-    
+
     <div class="compartir-flotante">
         <a href="https://twitter.com/intent/tweet?text=🌍%20España%20en%20el%20mundo%20según%20Prisma&url=https://prismanews.github.io/prisma/espana.html" target="_blank" class="share-btn twitter">🐦</a>
         <a href="https://www.facebook.com/sharer/sharer.php?u=https://prismanews.github.io/prisma/espana.html" target="_blank" class="share-btn facebook">📘</a>
@@ -1101,34 +1139,33 @@ def generar_espana_html(noticias_espana, fecha_legible, fecha_iso, cachebuster, 
             }});
         }}
 
-        const medios = new Set();
-        document.querySelectorAll('.noticia-item').forEach(item => {{
-            medios.add(item.dataset.medio);
-        }});
-        
+        function copiarEnlacePrisma(enlace, url) {{
+            if (navigator.clipboard && navigator.clipboard.writeText) {{
+                navigator.clipboard.writeText(url).then(function() {{
+                    var original = enlace.textContent;
+                    enlace.textContent = '¡copiado!';
+                    setTimeout(function() {{ enlace.textContent = original; }}, 2000);
+                }});
+                return false;
+            }}
+            return true;
+        }}
+
         const select = document.getElementById('filtro-medio');
-        [...medios].sort().forEach(medio => {{
-            const option = document.createElement('option');
-            option.value = medio;
-            option.textContent = medio;
-            select.appendChild(option);
-        }});
-        
         select.addEventListener('change', function(e) {{
             const medio = e.target.value;
-            document.querySelectorAll('.noticia-item').forEach(item => {{
-                if (medio === 'todos' || item.dataset.medio === medio) {{
-                    item.style.display = 'flex';
-                }} else {{
-                    item.style.display = 'none';
-                }}
+            document.querySelectorAll('#lista-historias .card').forEach(tarjeta => {{
+                const medios = (tarjeta.dataset.medios || '').split(',');
+                tarjeta.style.display =
+                    (medio === 'todos' || medios.includes(medio)) ? '' : 'none';
             }});
         }});
     </script>
 </body>
 </html>
 '''
-    return html
+    return html_pagina
+
 
 # ========== GENERAR VIGILANTE.HTML (con búsqueda real desde JSON) ==========
 def generar_vigilante_html(consulta, noticias_filtradas, grupos, fecha_legible, fecha_iso, cachebuster, medios_unicos):
@@ -1687,9 +1724,22 @@ if __name__ == "__main__":
     noticias_espana.sort(key=lambda x: x["fecha"], reverse=True)
     noticias_espana = noticias_espana[:MAX_NOTICIAS_INTERNACIONAL]
     logging.info(f"✅ {len(noticias_espana)} noticias sobre España encontradas")
-    
+
+    # Agrupar por historia con la misma doble condición y el mismo
+    # modelo multilingüe que la portada; las sueltas van de 1 medio.
+    grupos_espana = []
+    if noticias_espana:
+        embeddings_espana = calcular_embeddings(noticias_espana, embedding_cache)
+        if CACHE_EMBEDDINGS:
+            guardar_cache_embeddings(embedding_cache)
+        grupos_espana = agrupar_historias(
+            embeddings_espana, noticias_espana,
+            umbral_cluster=UMBRAL_CLUSTER,
+            umbral_semilla=UMBRAL_CLUSTER_SEMILLA)
+        logging.info(f"✅ {len(grupos_espana)} historias sobre España")
+
     logging.info("📝 Generando espana.html...")
-    html_espana = generar_espana_html(noticias_espana, fecha_legible, fecha_iso, cachebuster, medios_unicos)
+    html_espana = generar_espana_html(noticias_espana, fecha_legible, fecha_iso, cachebuster, medios_unicos, grupos_espana)
     with open("espana.html", "w", encoding="utf-8") as f:
         f.write(html_espana)
     
