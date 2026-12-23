@@ -49,6 +49,7 @@ from tema import HTML_SELECTOR_TEMA, SCRIPT_TEMA_HEAD
 from fichas import (DIR_FICHAS, MAX_MEDIOS_FICHA, escribir_fichas,
                     etiqueta_enfoque, html_vista_previa, nombre_ficha,
                     nombre_vista_previa, png_ficha, url_vista_previa)
+from explora import csv_historia, html_explora, nombre_csv, preparar_historias
 
 HISTORICO_FILE = "historico_historias.json"
 URL_PRISMA = "https://prismanews.github.io/prisma/"
@@ -549,6 +550,7 @@ def generar_index_html(noticias, grupos, fecha_legible, fecha_iso, cachebuster, 
             </div>
             <nav class="nav">
                 <a href="index.html" class="active">Inicio</a>
+                <a href="explora.html">🔎 Explora</a>
                 <a href="sobre.html">Sobre Prisma</a>
                 <a href="espana.html">🌍 España en el mundo</a>
                 <a href="mailto:ovalero@gmail.com">Contacto</a>
@@ -685,6 +687,16 @@ def generar_index_html(noticias, grupos, fecha_legible, fecha_iso, cachebuster, 
             total_medios=resumen['num_medios'])
         fichas[nombre_vista_previa(i + 1)] = html_vista_previa(
             titular, i + 1, url_historia)
+        # Datos descargables (CSV) de la historia, en fichas/ para no
+        # necesitar carpeta nueva en el workflow: medio, titular,
+        # fecha/hora ISO, URL y enfoque solo si hay señal.
+        fichas[nombre_csv(i + 1)] = csv_historia([{
+            "medio": item["noticia"]["medio"],
+            "titulo": item["noticia"]["titulo"],
+            "fecha": item["noticia"].get("fecha") or 0,
+            "link": item["noticia"]["link"],
+            "enfoque": enfoque_por_medio.get(item["noticia"]["medio"]),
+        } for item in tarjeta])
         # Compartir/copiar apuntan a la vista previa pública: es la
         # URL cuyo og:image (la ficha PNG) leen WhatsApp y X. La
         # historia completa queda enlazada desde la vista previa.
@@ -694,7 +706,8 @@ def generar_index_html(noticias, grupos, fecha_legible, fecha_iso, cachebuster, 
                 <a href="https://wa.me/?text={texto_compartir}%20{url_compartir}" target="_blank" rel="noopener">WhatsApp</a> ·
                 <a href="https://twitter.com/intent/tweet?text={texto_compartir}&url={url_compartir}" target="_blank" rel="noopener">X</a> ·
                 <a href="{url_compartir}" onclick="return copiarEnlacePrisma(this, '{url_compartir}')">copiar enlace</a> ·
-                <a href="{DIR_FICHAS}/{nombre_vista_previa(i + 1)}">ficha</a>
+                <a href="{DIR_FICHAS}/{nombre_vista_previa(i + 1)}">ficha</a> ·
+                <a href="{DIR_FICHAS}/{nombre_csv(i + 1)}" download>datos</a>
             </p>
         </div>
 '''
@@ -973,6 +986,7 @@ def generar_sobre_html(fecha_legible, fecha_iso, cachebuster, medios_unicos):
             </div>
             <nav class="nav">
                 <a href="index.html">Inicio</a>
+                <a href="explora.html">🔎 Explora</a>
                 <a href="sobre.html" class="active">Sobre Prisma</a>
                 <a href="espana.html">🌍 España en el mundo</a>
                 <a href="mailto:ovalero@gmail.com">Contacto</a>
@@ -1152,6 +1166,7 @@ def generar_espana_html(noticias_espana, fecha_legible, fecha_iso, cachebuster, 
             </div>
             <nav class="nav">
                 <a href="index.html">Inicio</a>
+                <a href="explora.html">🔎 Explora</a>
                 <a href="sobre.html">Sobre Prisma</a>
                 <a href="espana.html" class="active">🌍 España en el mundo</a>
                 <a href="mailto:ovalero@gmail.com">Contacto</a>
@@ -1474,6 +1489,7 @@ def generar_vigilante_html(consulta, noticias_filtradas, grupos, fecha_legible, 
             </div>
             <nav class="nav">
                 <a href="index.html">Inicio</a>
+                <a href="explora.html">🔎 Explora</a>
                 <a href="sobre.html">Sobre Prisma</a>
                 <a href="espana.html">🌍 España en el mundo</a>
                 <a href="mailto:ovalero@gmail.com">Contacto</a>
@@ -1693,6 +1709,7 @@ def generar_sitemap():
     return f'''<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url><loc>https://prismanews.github.io/prisma/</loc><lastmod>{fecha_iso}</lastmod></url>
+    <url><loc>https://prismanews.github.io/prisma/explora.html</loc><lastmod>{fecha_iso}</lastmod></url>
     <url><loc>https://prismanews.github.io/prisma/sobre.html</loc><lastmod>{fecha_iso}</lastmod></url>
     <url><loc>https://prismanews.github.io/prisma/espana.html</loc><lastmod>{fecha_iso}</lastmod></url>
     <url><loc>https://prismanews.github.io/prisma/vigilante.html</loc><lastmod>{fecha_iso}</lastmod></url>
@@ -1735,12 +1752,15 @@ if __name__ == "__main__":
     logging.info(f"✅ {len(grupos)} grupos formados")
     
     logging.info("🕰️ Actualizando histórico de historias...")
+    historico = {"version": 1, "historias": {}}
+    historias_actuales = []
     try:
         historico = cargar_historico(HISTORICO_FILE)
         historias_actuales = []
-        for grupo in grupos[:15]:
+        for posicion, grupo in enumerate(grupos[:15]):
             tarjeta = preparar_tarjeta(grupo, noticias)
             historias_actuales.append({
+                "ancla": f"historia-{posicion + 1}",
                 "clave": clave_historia([noticias[j]["titulo"] for j in grupo]),
                 "titulo": titular_prisma(grupo, noticias),
                 "titulares": [{
@@ -1766,6 +1786,23 @@ if __name__ == "__main__":
     html_index = generar_index_html(noticias, grupos, fecha_legible, fecha_iso, cachebuster, medios_unicos)
     with open("index.html", "w", encoding="utf-8") as f:
         f.write(html_index)
+
+    # Prisma Explora: archivo buscable desde el histórico + actuales.
+    # OJO workflow: hay que añadir explora.html al git add (una línea,
+    # junto a index.html) para publicarla; los CSV van en fichas/,
+    # que ya se commitea.
+    logging.info("🔎 Generando explora.html...")
+    try:
+        historias_explora = preparar_historias(
+            historico, historias_actuales, time.time())
+    except Exception as e:
+        logging.warning(f"Explora sin archivo: {e}")
+        historias_explora = []
+    html_explora_pagina = html_explora(
+        historias_explora, fecha_legible, fecha_iso, cachebuster,
+        medios_unicos, time.time())
+    with open("explora.html", "w", encoding="utf-8") as f:
+        f.write(html_explora_pagina)
     
     logging.info("👁️ Preparando modo vigilante...")
     with open("noticias_cache.json", "w", encoding="utf-8") as f:

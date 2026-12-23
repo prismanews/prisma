@@ -160,12 +160,12 @@ def nombre_ficha(numero):
 def escribir_fichas(fichas, directorio=DIR_FICHAS):
     """Escribe {nombre: bytes|str} limpiando antes las fichas antiguas.
 
-    Solo borra *.png, *.svg y *.html dentro del directorio de fichas, para no
+    Solo borra *.png, *.svg, *.html y *.csv (datos) dentro de fichas, para no
     acumular historias de generaciones anteriores. Devuelve las
     rutas escritas, ordenadas.
     """
     os.makedirs(directorio, exist_ok=True)
-    for patron in ("*.png", "*.svg", "*.html"):
+    for patron in ("*.png", "*.svg", "*.html", "*.csv"):
         for antigua in glob.glob(os.path.join(directorio, patron)):
             os.remove(antigua)
     rutas = []
