@@ -18,11 +18,11 @@ def leer(nombre):
 
 
 def bloque_movil(css, ancho):
-    """Último bloque @media (max-width: ancho) del CSS."""
+    """Todos los bloques @media (max-width: ancho) del CSS, unidos."""
     bloques = re.findall(
         r"@media \(max-width: " + str(ancho) + r"px\) \{(.*?)\n\}",
         css, flags=re.S)
-    return bloques[-1] if bloques else ""
+    return "\n".join(bloques)
 
 
 class TestMovilCss(unittest.TestCase):
@@ -57,6 +57,42 @@ class TestMovilCss(unittest.TestCase):
         sobre_movil = self.rss.split("@media (max-width: 480px)", 1)[1]
         self.assertIn(".hero-about h1", sobre_movil)
         self.assertIn("1.45rem", sobre_movil)
+
+    def test_tarjetas_compactas_en_movil(self):
+        # Segunda pasada: menos aire vertical sin perder legibilidad.
+        self.assertIn(".container .card { padding: 14px; margin-bottom: 12px; }",
+                      self.movil768)
+        self.assertIn(".container .card .resumen", self.movil768)
+        self.assertIn("margin: 8px 0", self.movil768)
+        self.assertIn(".container .card .sesgo-barra { height: 16px;",
+                      self.movil768)
+        self.assertIn(".container .card p.compartir-historia { margin-top: 6px; }",
+                      self.movil768)
+        self.assertIn(".container .card { padding: 12px;", self.movil480)
+
+    def test_linea_de_tiempo_discreta_en_movil(self):
+        # Sin bloque azul enorme: fondo transparente y sin lupa.
+        self.assertIn(".container .card .ver-mas {", self.movil768)
+        ver_mas = self.movil768.split(".container .card .ver-mas {", 1)[1]
+        self.assertIn("background: transparent", ver_mas)
+        self.assertIn("border: none", ver_mas)
+        self.assertIn(".container .card .ver-mas summary::before { content: none; }",
+                      self.movil768)
+        # Blanco táctil razonable pese a ser discreto.
+        self.assertIn("min-height: 40px", ver_mas)
+
+    def test_sobre_prisma_ancho_util_en_movil(self):
+        # Sin doble padding estrecho: contenedor y tarjeta a todo ancho.
+        self.assertIn(".container { padding: 0 10px 32px; }", self.movil768)
+        self.assertIn(".container.about-container { max-width: 100%; }",
+                      self.movil768)
+        self.assertIn(".container.about-container .about-card { padding: 20px 14px; }",
+                      self.movil768)
+        self.assertIn(".container.about-container .about-card { padding: 18px 12px; }",
+                      self.movil480)
+        # Y en el CSS en línea de Sobre, que va después y lo pisaba.
+        self.assertIn(".about-container {{ max-width: 100%; }}", self.rss)
+        self.assertIn(".about-card {{ padding: 18px 12px; }}", self.rss)
 
 
 if __name__ == "__main__":

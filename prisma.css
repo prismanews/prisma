@@ -1511,3 +1511,82 @@ a:hover {
   .about-section h2 { font-size: 1.2rem; }
   .about-section p { font-size: 0.92rem; line-height: 1.6; }
 }
+
+/* ================ MÓVIL 2: TARJETAS COMPACTAS ================
+   Segunda pasada (capturas de Óscar): tarjetas muy largas con mucho
+   aire entre elementos, botón de línea de tiempo como bloque azul
+   enorme y texto de Sobre Prisma en líneas estrechas. Selectores con
+   más especificidad (.container .card ...) porque el CSS en línea de
+   cada página va después de prisma.css y lo pisaba. */
+@media (max-width: 768px) {
+  .container { padding: 0 10px 32px; }
+  .container .card { padding: 14px; margin-bottom: 12px; }
+  .container .card h2 { font-size: 17px; margin: 0 0 8px; line-height: 1.25; }
+  .container .card p { margin: 6px 0; gap: 1px; line-height: 1.45; }
+  .container .card p strong { margin-bottom: 0; padding: 1px 7px; }
+  .container .card .resumen { padding: 9px 11px; margin: 8px 0; line-height: 1.45; }
+  .container .card .sesgo-simple,
+  .container .card .sesgo-card { padding: 9px 11px; margin: 8px 0; }
+  .container .card .sesgo-header { margin-bottom: 6px; }
+  .container .card .sesgo-barra { height: 16px; margin: 6px 0 4px; }
+  .container .card .sesgo-etiquetas { margin-bottom: 2px; }
+  .container .card .mapa-enfoques { margin-top: 6px; }
+  .container .card .mapa-fila { min-height: 20px; }
+  .container .card .no-cuentan,
+  .container .card .no-cuentan-plegable { margin-top: 6px; line-height: 1.45; }
+  .container .card p.compartir-historia { margin-top: 6px; }
+  .container .card p.compartir-historia a { padding: 6px 2px; }
+  .container .card .noticia-fecha { font-size: 11px; }
+
+  /* Línea de tiempo discreta: enlace en línea, sin bloque azul. */
+  .container .card .ver-mas {
+    margin-top: 6px;
+    border: none;
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+  }
+  .container .card .ver-mas:hover { border: none; box-shadow: none; }
+  .container .card .ver-mas summary {
+    display: flex;
+    align-items: center;
+    min-height: 40px;
+    padding: 6px 2px;
+    background: transparent;
+    border-radius: 0;
+    color: var(--primary);
+    font-size: 13px;
+    font-weight: 600;
+  }
+  .container .card .ver-mas summary:hover { background: transparent; color: var(--primary); }
+  .container .card .ver-mas summary::before { content: none; }
+  .container .card .ver-mas summary::after {
+    position: static;
+    margin-left: 6px;
+    font-size: 9px;
+    color: var(--primary);
+  }
+  .container .card .ver-mas[open] summary { background: transparent; color: var(--primary); }
+  .container .card .ver-mas[open] summary::after { color: var(--primary); }
+  .container .card .ver-mas .noticias-extra {
+    padding: 2px 0 0;
+    border-top: 1px dashed var(--border-light);
+    background: transparent;
+    border-radius: 0;
+  }
+
+  /* Sobre Prisma a todo el ancho útil: sin doble padding estrecho. */
+  .container.about-container { max-width: 100%; }
+  .container.about-container .about-card { padding: 20px 14px; }
+  .container.about-container .hero-about p { max-width: none; }
+  .container.about-container .about-section p { margin-bottom: 10px; }
+  .container.about-container .about-highlight { padding: 12px 14px; margin: 14px 0; }
+}
+
+@media (max-width: 480px) {
+  .container { padding: 0 8px 28px; }
+  .container .card { padding: 12px; margin-bottom: 10px; }
+  .container .card h2 { font-size: 16px; }
+  .container .card .resumen { padding: 8px 10px; }
+  .container.about-container .about-card { padding: 18px 12px; }
+}
