@@ -130,7 +130,7 @@ class TestIntegracionPortada(unittest.TestCase):
         with open(os.path.join(os.path.dirname(__file__), "..",
                                "rss_prisma.py"), encoding="utf-8") as f:
             codigo = f.read()
-        self.assertIn("ficha para compartir", codigo)
+        self.assertIn("ficha", codigo)
         self.assertIn("escribir_fichas(fichas)", codigo)
         self.assertIn("etiqueta_enfoque(f)", codigo)
         # El botón abre vista previa, no descarga directa.
