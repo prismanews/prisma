@@ -77,3 +77,46 @@ class TestCuatroEstados(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestRegresionRefugiados(unittest.TestCase):
+    """Batería de refugiados (2026-12-23, modelo multilingüe).
+
+    Objetivo de Óscar: «refugiados» no equivale automáticamente a una
+    orientación. Similitudes medidas por grupo de 3 titulares estilo
+    prensa; antes del ajuste de referencias, el grupo neutral salía
+    69% progresista y el de vocabulario conservador 68% progresista.
+    """
+
+    def test_grupo_progresista_orientacion(self):
+        r = clasificar_encuadre(0.430, 0.309, 3)
+        self.assertEqual(r["estado"], "orientacion")
+        self.assertEqual(r["pct_prog"], 68)
+
+    def test_grupo_conservador_no_progresista(self):
+        # Coincide con ambos lados: mixto, nunca orientación progresista.
+        r = clasificar_encuadre(0.389, 0.397, 3)
+        self.assertEqual(r["estado"], "mixto")
+        self.assertIsNone(r["pct_prog"])
+
+    def test_grupo_neutral_sin_senal(self):
+        # Descriptivo: llegadas, cifras ACNUR, apertura de centro.
+        r = clasificar_encuadre(0.288, 0.190, 3)
+        self.assertEqual(r["estado"], "sin_senal")
+        self.assertIsNone(r["pct_prog"])
+
+    def test_vocabulario_similar_encuadre_progresista(self):
+        r = clasificar_encuadre(0.451, 0.307, 3)
+        self.assertEqual(r["estado"], "orientacion")
+        self.assertEqual(r["pct_prog"], 72)
+
+    def test_vocabulario_similar_encuadre_conservador_no_progresista(self):
+        r = clasificar_encuadre(0.445, 0.346, 3)
+        self.assertEqual(r["estado"], "mixto")
+        self.assertIsNone(r["pct_prog"])
+
+    def test_fallo_conocido_no_se_fuerza(self):
+        # «España acogerá a más refugiados de Ucrania…»: señal
+        # contradictoria, se muestra mixto en vez de inventar orientación.
+        r = clasificar_encuadre(0.286, 0.368, 2)
+        self.assertEqual(r["estado"], "mixto")
