@@ -7,9 +7,11 @@ import xml.etree.ElementTree as ET
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
 
-from fichas import (ALTO, ANCHO, escribir_fichas, etiqueta_enfoque,
-                    html_vista_previa, nombre_ficha, nombre_vista_previa,
-                    partir_lineas, png_ficha, svg_ficha)
+from fichas import (ALTO, ANCHO, DESCRIPCION_SOCIAL, URL_IMAGEN_GENERAL,
+                    escribir_fichas, etiqueta_enfoque, html_vista_previa,
+                    nombre_ficha, nombre_vista_previa, partir_lineas,
+                    png_ficha, svg_ficha, url_imagen_ficha,
+                    url_vista_previa)
 
 ITEMS = [
     {"medio": "El País", "titulo": "La vivienda sube otro mes",
@@ -134,6 +136,11 @@ class TestIntegracionPortada(unittest.TestCase):
         # El botón abre vista previa, no descarga directa.
         self.assertIn("nombre_vista_previa(i + 1)", codigo)
         self.assertNotIn('nombre_ficha(i + 1)}" download', codigo)
+        # WhatsApp/X/copiar apuntan a la vista previa pública.
+        self.assertIn("url_compartir = url_vista_previa(i + 1)", codigo)
+        self.assertIn("wa.me/?text={texto_compartir}%20{url_compartir}", codigo)
+        self.assertIn("intent/tweet?text={texto_compartir}&url={url_compartir}", codigo)
+        self.assertIn("copiarEnlacePrisma(this, '{url_compartir}')", codigo)
 
 
 
@@ -174,6 +181,31 @@ class TestVistaPrevia(unittest.TestCase):
         self.assertIn("historia completa en Prisma", html)
         self.assertNotIn("<b>precio</b>", html)
         self.assertIn("&lt;b&gt;", html)
+
+    def test_metadatos_sociales_absolutos(self):
+        html = html_vista_previa('Vivienda "precio"', 3,
+                                 "https://prismanews.github.io/prisma/#historia-3")
+        self.assertEqual(url_vista_previa(3),
+                         "https://prismanews.github.io/prisma/fichas/historia-3.html")
+        self.assertEqual(url_imagen_ficha(3),
+                         "https://prismanews.github.io/prisma/fichas/historia-3.png")
+        self.assertIn('<meta property="og:image" content="https://prismanews.github.io/prisma/fichas/historia-3.png">', html)
+        self.assertIn('<meta property="og:title" content="Prisma: Vivienda &quot;precio&quot;">', html)
+        self.assertIn(f'<meta property="og:description" content="{DESCRIPCION_SOCIAL}">', html)
+        self.assertIn("No determina qué medio tiene razón", DESCRIPCION_SOCIAL)
+        self.assertIn('<meta property="og:url" content="https://prismanews.github.io/prisma/fichas/historia-3.html">', html)
+        self.assertIn('<meta name="twitter:card" content="summary_large_image">', html)
+        self.assertIn('<meta name="twitter:image" content="https://prismanews.github.io/prisma/fichas/historia-3.png">', html)
+        # Compartir desde la vista previa apunta a ella misma (og:image).
+        self.assertIn("fichas%2Fhistoria-3.html", html)
+
+    def test_fallback_logo_sin_ficha(self):
+        html = html_vista_previa("Vivienda", 3,
+                                 "https://prismanews.github.io/prisma/#historia-3",
+                                 hay_ficha=False)
+        self.assertIn(f'<meta property="og:image" content="{URL_IMAGEN_GENERAL}">', html)
+        self.assertEqual(URL_IMAGEN_GENERAL,
+                         "https://prismanews.github.io/prisma/Logo.PNG")
 
 
 if __name__ == "__main__":
