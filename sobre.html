@@ -2,6 +2,36 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
+    <script>
+    (function () {
+        var tema = 'auto';
+        try {
+            var guardado = localStorage.getItem('prisma-tema');
+            if (guardado === 'claro' || guardado === 'oscuro' || guardado === 'auto') {
+                tema = guardado;
+            }
+        } catch (e) { /* sin localStorage: automático */ }
+        document.documentElement.setAttribute('data-tema', tema);
+        document.addEventListener('DOMContentLoaded', function () {
+            var botones = document.querySelectorAll('[data-tema-opcion]');
+            function marcar(actual) {
+                botones.forEach(function (b) {
+                    b.setAttribute('aria-pressed',
+                        b.getAttribute('data-tema-opcion') === actual ? 'true' : 'false');
+                });
+            }
+            marcar(tema);
+            botones.forEach(function (b) {
+                b.addEventListener('click', function () {
+                    tema = b.getAttribute('data-tema-opcion');
+                    document.documentElement.setAttribute('data-tema', tema);
+                    try { localStorage.setItem('prisma-tema', tema); } catch (e) {}
+                    marcar(tema);
+                });
+            });
+        });
+    })();
+    </script>
     <title>Sobre Prisma | Comparador IA de noticias</title>
     <meta name="description" content="Prisma es un comparador inteligente de noticias que analiza titulares de distintos medios para ofrecer contexto, detectar tendencias y reducir ruido informativo.">
     <meta name="robots" content="index, follow">
@@ -23,7 +53,7 @@
         gtag('config', 'G-9WZC3GQSN8');
     </script>
     
-    <link rel="stylesheet" href="prisma.css?v=1798059545">
+    <link rel="stylesheet" href="prisma.css?v=1798060250">
     <style>
         .about-container { max-width: 900px; margin: 0 auto; }
         .about-card {
@@ -171,7 +201,7 @@
             <div class="header-text">
                 <p class="claim">EL COMPARADOR DE MEDIOS CON IA</p>
                 <p class="explicacion">Analizamos automáticamente <strong>22 medios</strong> para detectar <strong>enfoques editoriales, sesgos y tendencias</strong>, actualizado cada dos horas.<br><span class="highlight">Entiende cómo te cuentan la actualidad.</span></p>
-                <div class="stats">📰 22 medios · <time datetime="2026-12-23T20:59:05.288162">Actualizado: 23/12/2026 20:59</time></div>
+                <div class="stats">📰 22 medios · <time datetime="2026-12-23T21:10:50.271357">Actualizado: 23/12/2026 21:10</time></div>
             </div>
             <nav class="nav">
                 <a href="index.html">Inicio</a>
@@ -179,6 +209,11 @@
                 <a href="espana.html">🌍 España en el mundo</a>
                 <a href="mailto:ovalero@gmail.com">Contacto</a>
             </nav>
+            <div class="tema-selector" role="group" aria-label="Tema de la página">
+                <button type="button" data-tema-opcion="claro" aria-pressed="false" title="Modo claro" aria-label="Modo claro">☀️</button>
+                <button type="button" data-tema-opcion="oscuro" aria-pressed="false" title="Modo oscuro" aria-label="Modo oscuro">🌙</button>
+                <button type="button" data-tema-opcion="auto" aria-pressed="false" title="Automático: sigue tu dispositivo" aria-label="Automático: sigue tu dispositivo">⚙️</button>
+            </div>
         </div>
     </header>
 

@@ -2,6 +2,36 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
+    <script>
+    (function () {
+        var tema = 'auto';
+        try {
+            var guardado = localStorage.getItem('prisma-tema');
+            if (guardado === 'claro' || guardado === 'oscuro' || guardado === 'auto') {
+                tema = guardado;
+            }
+        } catch (e) { /* sin localStorage: automático */ }
+        document.documentElement.setAttribute('data-tema', tema);
+        document.addEventListener('DOMContentLoaded', function () {
+            var botones = document.querySelectorAll('[data-tema-opcion]');
+            function marcar(actual) {
+                botones.forEach(function (b) {
+                    b.setAttribute('aria-pressed',
+                        b.getAttribute('data-tema-opcion') === actual ? 'true' : 'false');
+                });
+            }
+            marcar(tema);
+            botones.forEach(function (b) {
+                b.addEventListener('click', function () {
+                    tema = b.getAttribute('data-tema-opcion');
+                    document.documentElement.setAttribute('data-tema', tema);
+                    try { localStorage.setItem('prisma-tema', tema); } catch (e) {}
+                    marcar(tema);
+                });
+            });
+        });
+    })();
+    </script>
     <title>España en el mundo | Visión internacional · Prisma</title>
     <meta name="description" content="Lo que la prensa internacional publica sobre España, agrupado por historias: qué publica cada medio, cuándo y en qué idioma. Actualizado cada dos horas.">
     <meta name="robots" content="index, follow">
@@ -31,7 +61,7 @@
         gtag('config', 'G-9WZC3GQSN8');
     </script>
 
-    <link rel="stylesheet" href="prisma.css?v=1798059545">
+    <link rel="stylesheet" href="prisma.css?v=1798060250">
     <style>
         .noticia-fecha { color: var(--text-secondary, #888); font-size: 12px; white-space: nowrap; }
         .noticia-idioma { color: var(--text-secondary, #888); font-size: 12px; white-space: nowrap; }
@@ -78,7 +108,7 @@
             <div class="header-text">
                 <p class="claim">EL COMPARADOR DE MEDIOS CON IA</p>
                 <p class="explicacion">Analizamos automáticamente <strong>22 medios</strong> para detectar <strong>enfoques editoriales, sesgos y tendencias</strong>, actualizado cada dos horas.<br><span class="highlight">Entiende cómo te cuentan la actualidad.</span></p>
-                <div class="stats">📰 22 medios · <time datetime="2026-12-23T20:59:05.288162">Actualizado: 23/12/2026 20:59</time></div>
+                <div class="stats">📰 22 medios · <time datetime="2026-12-23T21:10:50.271357">Actualizado: 23/12/2026 21:10</time></div>
             </div>
             <nav class="nav">
                 <a href="index.html">Inicio</a>
@@ -86,6 +116,11 @@
                 <a href="espana.html" class="active">🌍 España en el mundo</a>
                 <a href="mailto:ovalero@gmail.com">Contacto</a>
             </nav>
+            <div class="tema-selector" role="group" aria-label="Tema de la página">
+                <button type="button" data-tema-opcion="claro" aria-pressed="false" title="Modo claro" aria-label="Modo claro">☀️</button>
+                <button type="button" data-tema-opcion="oscuro" aria-pressed="false" title="Modo oscuro" aria-label="Modo oscuro">🌙</button>
+                <button type="button" data-tema-opcion="auto" aria-pressed="false" title="Automático: sigue tu dispositivo" aria-label="Automático: sigue tu dispositivo">⚙️</button>
+            </div>
         </div>
     </header>
 
@@ -165,8 +200,8 @@
         <div class="card" id="historia-5" data-medios="France24 FR">
             <h2>Espagne : première session du Parlement nouvellement élu</h2>
             <div class="resumen">🌍 <strong>1 medio</strong> cuenta esta historia</div>
-<p><strong>France24 FR:</strong> <a href="https://www.france24.com/fr/vid%C3%A9o/20261223-espagne-premi%C3%A8re-session-du-parlement-nouvellement-%C3%A9lu" target="_blank" rel="noopener">Espagne : première session du Parlement nouvellement élu</a> <time class="noticia-fecha" datetime="2026-12-23T14:07:19+00:00">15:07 · hace 6 horas</time> <span class="noticia-idioma">Francia · en francés</span></p>
-<p><strong>France24 FR:</strong> <span class="segunda-aportacion">(segunda aportación)</span> <a href="https://www.france24.com/fr/europe/20261223-espagne-la-conservatrice-alvarez-de-toledo-%C3%A9lue-pr%C3%A9sidente-du-congr%C3%A8s-des-d%C3%A9put%C3%A9s-avec-le-soutien-de-l-extr%C3%AAme-droite" target="_blank" rel="noopener">Espagne : la conservatrice Alvarez de Toledo élue présidente du Congrès</a> <time class="noticia-fecha" datetime="2026-12-23T16:59:54+00:00">17:59 · hace 3 horas</time> <span class="noticia-idioma">Francia · en francés</span></p>
+<p><strong>France24 FR:</strong> <a href="https://www.france24.com/fr/vid%C3%A9o/20261223-espagne-premi%C3%A8re-session-du-parlement-nouvellement-%C3%A9lu" target="_blank" rel="noopener">Espagne : première session du Parlement nouvellement élu</a> <time class="noticia-fecha" datetime="2026-12-23T14:07:19+00:00">15:07 · hace 7 horas</time> <span class="noticia-idioma">Francia · en francés</span></p>
+<p><strong>France24 FR:</strong> <span class="segunda-aportacion">(segunda aportación)</span> <a href="https://www.france24.com/fr/europe/20261223-espagne-la-conservatrice-alvarez-de-toledo-%C3%A9lue-pr%C3%A9sidente-du-congr%C3%A8s-des-d%C3%A9put%C3%A9s-avec-le-soutien-de-l-extr%C3%AAme-droite" target="_blank" rel="noopener">Espagne : la conservatrice Alvarez de Toledo élue présidente du Congrès</a> <time class="noticia-fecha" datetime="2026-12-23T16:59:54+00:00">17:59 · hace 4 horas</time> <span class="noticia-idioma">Francia · en francés</span></p>
 
             <p class="compartir-historia">Compartir:
                 <a href="https://wa.me/?text=En%20Prisma%3A%20Espagne%20%3A%20premi%C3%A8re%20session%20du%20Parlement%20nouvellement%20%C3%A9lu%20%E2%80%94%20c%C3%B3mo%20lo%20cuentan%201%20medio%20de%20fuera%20https://prismanews.github.io/prisma/espana.html#historia-5" target="_blank" rel="noopener">WhatsApp</a> ·
