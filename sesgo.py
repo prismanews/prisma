@@ -33,7 +33,7 @@ REFERENCIAS_PROGRESISTAS = [
     "igualdad de género y cierre de la brecha salarial",
     "feminismo y lucha contra la violencia machista",
     "derechos LGTBI y respeto a la diversidad sexual",
-    "acogida de refugiados y derechos de las personas migrantes",
+    "defender la acogida humanitaria y los derechos de quien busca asilo",
     "lucha contra el cambio climático y transición ecológica justa",
     "educación pública gratuita y becas para estudiantes",
     "más gasto social en dependencia y servicios sociales",
@@ -51,7 +51,7 @@ REFERENCIAS_PROGRESISTAS = [
 REFERENCIAS_CONSERVADORAS = [
     "bajada de impuestos y recorte del gasto público",
     "mano dura contra la delincuencia y penas más duras",
-    "control de fronteras y expulsión de inmigrantes ilegales",
+    "expulsar a quien entra ilegalmente y cerrar el paso a la inmigración",
     "oposición a la independencia de Cataluña y el País Vasco",
     "familia tradicional y valores cristianos en la sociedad",
     "monarquía parlamentaria frente a la república",
