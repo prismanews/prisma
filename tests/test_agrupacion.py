@@ -8,6 +8,7 @@ semánticamente cerca, no comparten tarjeta si no comparten historia.
 import os
 import sys
 import unittest
+import numpy as np
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
 
@@ -72,6 +73,24 @@ class TestClusterizarConGuardia(unittest.TestCase):
         embeddings = [[1.0, 0.0], [0.85, 0.3], [0.45, 0.89]]
         grupos = clusterizar_con_guardia(embeddings, titulos)
         self.assertEqual(grupos, [[0, 1]])
+
+
+    def test_mismo_personaje_historias_distintas_no_se_mezclan(self):
+        # Mismo personaje, historias distintas: comparten entidad, pero
+        # la cercanía semántica con la semilla es baja y no deben mezclarse.
+        noticias = [
+            "Cayetana Álvarez de Toledo presidirá el Congreso",
+            "Álvarez de Toledo presidirá el Congreso de los Diputados",
+            "Cayetana Álvarez de Toledo presenta su nuevo libro de memorias",
+        ]
+        embeddings = np.array([
+            [1.0, 0.0, 0.0],
+            [0.95, 0.31, 0.0],
+            [0.30, 0.0, 0.95],
+        ])
+        grupos = clusterizar_con_guardia(embeddings, noticias, umbral_cluster=0.55, umbral_semilla=0.50)
+        self.assertIn([0, 1], grupos)
+        self.assertNotIn(2, [i for g in grupos if 0 in g for i in g])
 
 
 if __name__ == "__main__":

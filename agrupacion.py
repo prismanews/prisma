@@ -125,3 +125,10 @@ def clusterizar_con_guardia(embeddings, titulos, umbral_cluster=0.63,
     grupos = [g for g in grupos if len(g) >= 2]
     grupos.sort(key=len, reverse=True)
     return grupos
+
+
+def etiqueta_medios(num_medios, sufijo_singular="", sufijo_plural=""):
+    """«1 medio» en singular; «N medios» en plural, con sufijo opcional."""
+    if num_medios == 1:
+        return f"1 medio{sufijo_singular}"
+    return f"{num_medios} medios{sufijo_plural}"

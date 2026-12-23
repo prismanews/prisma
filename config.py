@@ -1,8 +1,12 @@
 # ========== CONFIGURACIÓN PRISMA ==========
-UMBRAL_CLUSTER = 0.63
+# Modelo de embeddings multilingüe (español incluido). Comparativa
+# 23/12/2026: separa mucho mejor las historias en español que
+# all-MiniLM-L6-v2 (intrusos ~0,0 frente a ~0,38 de "ambiente").
+MODELO_EMBEDDINGS = "paraphrase-multilingual-MiniLM-L12-v2"
+UMBRAL_CLUSTER = 0.55
 # Similitud mínima con el titular semilla de la tarjeta: evita que el
 # grupo derive eslabón a eslabón lejos de la historia original.
-UMBRAL_CLUSTER_SEMILLA = 0.55
+UMBRAL_CLUSTER_SEMILLA = 0.50
 UMBRAL_DUPLICADO = 0.87
 UMBRAL_AGRUPACION_MIN = 0.5
 MAX_NOTICIAS_FEED_ES = 8

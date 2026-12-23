@@ -18,7 +18,6 @@ import time
 import logging
 import urllib.request
 import socket
-import pickle
 import urllib.parse
 from difflib import SequenceMatcher
 from typing import List, Dict, Any, Tuple
@@ -31,7 +30,8 @@ from sklearn.metrics.pairwise import cosine_similarity
 # ========== IMPORTAR CONFIGURACIÓN Y FEEDS ==========
 from config import *
 from feeds import feeds_espanoles, feeds_internacionales
-from agrupacion import clusterizar_con_guardia
+from agrupacion import clusterizar_con_guardia, etiqueta_medios
+from cache_embeddings import cargar_cache, guardar_cache
 
 # ========== CONFIGURAR LOGGING ==========
 logging.basicConfig(
@@ -44,7 +44,7 @@ logging.basicConfig(
 )
 
 # ========== MODELO IA ==========
-modelo = SentenceTransformer("all-MiniLM-L6-v2")
+modelo = SentenceTransformer(MODELO_EMBEDDINGS)
 
 # ========== REFERENCIAS DE SESGO (SOLO PROGRESISTA/CONSERVADOR) ==========
 referencias_politicas = {
@@ -116,20 +116,12 @@ def get_embedding_cache_key(texto):
     return hashlib.md5(texto.encode('utf-8')).hexdigest()
 
 def cargar_cache_embeddings():
-    if os.path.exists(CACHE_FILE):
-        try:
-            with open(CACHE_FILE, 'rb') as f:
-                return pickle.load(f)
-        except Exception as e:
-            logging.warning(f"Error cargando caché: {e}")
-    return {}
+    # La caché se invalida sola si cambió el modelo de embeddings:
+    # mezclar vectores de dos modelos daría similitudes sin sentido.
+    return cargar_cache(CACHE_FILE, MODELO_EMBEDDINGS)
 
 def guardar_cache_embeddings(cache):
-    try:
-        with open(CACHE_FILE, 'wb') as f:
-            pickle.dump(cache, f)
-    except Exception as e:
-        logging.warning(f"Error guardando caché: {e}")
+    guardar_cache(CACHE_FILE, MODELO_EMBEDDINGS, cache)
 
 def son_duplicados_texto(texto1, texto2, umbral_texto=0.8):
     if not texto1 or not texto2:
@@ -460,7 +452,7 @@ def generar_index_html(noticias, grupos, fecha_legible, fecha_iso, cachebuster, 
 <head>
     <meta charset="UTF-8">
     <title>Prisma | Comparador IA de noticias</title>
-    <meta name="description" content="Analizamos automáticamente {medios_unicos} medios para detectar enfoques editoriales, sesgos y tendencias en tiempo real.">
+    <meta name="description" content="Analizamos automáticamente {medios_unicos} medios para detectar enfoques editoriales, sesgos y tendencias, actualizado cada dos horas.">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://prismanews.github.io/prisma/">
     <meta property="og:title" content="Prisma noticias IA">
@@ -564,7 +556,7 @@ def generar_index_html(noticias, grupos, fecha_legible, fecha_iso, cachebuster, 
             </div>
             <div class="header-text">
                 <p class="claim">EL COMPARADOR DE MEDIOS CON IA</p>
-                <p class="explicacion">Analizamos automáticamente <strong>{medios_unicos} medios</strong> para detectar <strong>enfoques editoriales, sesgos y tendencias</strong> en tiempo real.<br><span class="highlight">Entiende cómo te cuentan la actualidad.</span></p>
+                <p class="explicacion">Analizamos automáticamente <strong>{medios_unicos} medios</strong> para detectar <strong>enfoques editoriales, sesgos y tendencias</strong>, actualizado cada dos horas.<br><span class="highlight">Entiende cómo te cuentan la actualidad.</span></p>
                 <div class="stats">📰 {medios_unicos} medios · <time datetime="{fecha_iso}">Actualizado: {fecha_legible}</time></div>
             </div>
             <nav class="nav">
@@ -583,7 +575,7 @@ def generar_index_html(noticias, grupos, fecha_legible, fecha_iso, cachebuster, 
                 <button type="submit">🔍 Vigilar</button>
             </form>
             <p style="font-size: 12px; color: var(--text-tertiary); margin-top: 8px;">
-                Análisis semántico en tiempo real de cómo los medios abordan el tema
+                Análisis semántico, actualizado cada dos horas, de cómo los medios abordan el tema
             </p>
         </div>
 
@@ -614,7 +606,7 @@ def generar_index_html(noticias, grupos, fecha_legible, fecha_iso, cachebuster, 
             <h2>{titular}</h2>
             <div class="resumen">
                 {resumen['emoji']} <strong>Resumen IA:</strong>
-                {resumen['num_medios']} medios · {resumen['sentimiento']} · 
+                {etiqueta_medios(resumen['num_medios'])} · {resumen['sentimiento']} · 
                 {', '.join(resumen['angulos']) if resumen['angulos'] else 'enfoque directo'}
             </div>
             <div class="sesgo-simple">
@@ -890,7 +882,7 @@ def generar_sobre_html(fecha_legible, fecha_iso, cachebuster, medios_unicos):
             </div>
             <div class="header-text">
                 <p class="claim">EL COMPARADOR DE MEDIOS CON IA</p>
-                <p class="explicacion">Analizamos automáticamente <strong>{medios_unicos} medios</strong> para detectar <strong>enfoques editoriales, sesgos y tendencias</strong> en tiempo real.<br><span class="highlight">Entiende cómo te cuentan la actualidad.</span></p>
+                <p class="explicacion">Analizamos automáticamente <strong>{medios_unicos} medios</strong> para detectar <strong>enfoques editoriales, sesgos y tendencias</strong>, actualizado cada dos horas.<br><span class="highlight">Entiende cómo te cuentan la actualidad.</span></p>
                 <div class="stats">📰 {medios_unicos} medios · <time datetime="{fecha_iso}">Actualizado: {fecha_legible}</time></div>
             </div>
             <nav class="nav">
@@ -996,7 +988,7 @@ def generar_espana_html(noticias_espana, fecha_legible, fecha_iso, cachebuster, 
 <head>
     <meta charset="UTF-8">
     <title>España en el mundo | Visión internacional · Prisma</title>
-    <meta name="description" content="Lo que la prensa internacional publica sobre España. Análisis en tiempo real de medios de todo el mundo.">
+    <meta name="description" content="Lo que la prensa internacional publica sobre España. Análisis actualizado cada dos horas de medios de todo el mundo.">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://prismanews.github.io/prisma/espana.html">
     <meta property="og:title" content="🌍 España en el mundo | Prisma">
@@ -1027,7 +1019,7 @@ def generar_espana_html(noticias_espana, fecha_legible, fecha_iso, cachebuster, 
             </div>
             <div class="header-text">
                 <p class="claim">EL COMPARADOR DE MEDIOS CON IA</p>
-                <p class="explicacion">Analizamos automáticamente <strong>{medios_unicos} medios</strong> para detectar <strong>enfoques editoriales, sesgos y tendencias</strong> en tiempo real.<br><span class="highlight">Entiende cómo te cuentan la actualidad.</span></p>
+                <p class="explicacion">Analizamos automáticamente <strong>{medios_unicos} medios</strong> para detectar <strong>enfoques editoriales, sesgos y tendencias</strong>, actualizado cada dos horas.<br><span class="highlight">Entiende cómo te cuentan la actualidad.</span></p>
                 <div class="stats">📰 {medios_unicos} medios · <time datetime="{fecha_iso}">Actualizado: {fecha_legible}</time></div>
             </div>
             <nav class="nav">
@@ -1333,7 +1325,7 @@ def generar_vigilante_html(consulta, noticias_filtradas, grupos, fecha_legible, 
             </div>
             <div class="header-text">
                 <p class="claim">EL COMPARADOR DE MEDIOS CON IA</p>
-                <p class="explicacion">Analizamos automáticamente <strong>{medios_unicos} medios</strong> para detectar enfoques editoriales, sesgos y tendencias en tiempo real.<br><span class="highlight">Entiende cómo te cuentan la actualidad.</span></p>
+                <p class="explicacion">Analizamos automáticamente <strong>{medios_unicos} medios</strong> para detectar enfoques editoriales, sesgos y tendencias, actualizado cada dos horas.<br><span class="highlight">Entiende cómo te cuentan la actualidad.</span></p>
                 <div class="stats">📰 {medios_unicos} medios · <time datetime="{fecha_iso}">Actualizado: {fecha_legible}</time></div>
             </div>
             <nav class="nav">
