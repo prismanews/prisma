@@ -542,9 +542,6 @@ def generar_index_html(noticias, grupos, fecha_legible, fecha_iso, cachebuster, 
     html += '''            </select>
         </div>
 '''
-    html += ('        <details class="explicacion-indicador">'
-             '<summary>¿Cómo interpretamos el indicador ideológico?</summary>'
-             f'<p>{EXPLICACION_INDICADOR}</p></details>\n')
     
     for i, grupo in enumerate(grupos[:15]):
         sesgo = analizar_sesgo(grupo, noticias)
@@ -902,6 +899,11 @@ def generar_sobre_html(fecha_legible, fecha_iso, cachebuster, medios_unicos):
                 <h2>Por qué nace</h2>
                 <p>Como lector habitual de prensa y profesional técnico, me interesaba explorar cómo la IA puede reducir el ruido informativo, evitar burbujas mediáticas y ofrecer una perspectiva más completa de la actualidad.</p>
                 <p>Es un experimento abierto: sin ánimo comercial ni ideológico. Solo curiosidad, aprendizaje y ganas de crear algo útil.</p>
+            </div>
+            
+            <div class="about-section">
+                <h2>Cómo interpretamos el indicador ideológico</h2>
+                <p>{EXPLICACION_INDICADOR}</p>
             </div>
             
             <div class="about-section">
