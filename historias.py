@@ -38,6 +38,13 @@ MAX_TITULARES_HISTORIA = 60
 
 # ========== TIEMPO ==========
 
+def etiqueta_noticias_mas(resto):
+    """«+ 1 noticia más» en singular; «+ N noticias más» en plural."""
+    if resto == 1:
+        return "+ 1 noticia más"
+    return f"+ {resto} noticias más"
+
+
 def tiempo_relativo(fecha_ts, ahora_ts):
     """«hace 35 minutos», «hace 2 horas», «ayer», «hace 3 días»."""
     if not fecha_ts:
