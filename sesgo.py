@@ -150,10 +150,10 @@ def _clasificar(sim_prog, sim_cons):
                 "texto": "⚪ Sin señal ideológica clara"}
     pct_prog = max(PCT_MIN, min(PCT_MAX, round(50 + diferencia * ESCALA_PCT)))
     if diferencia > 0:
-        texto = ("🔵 Enfoque marcadamente progresista" if pct_prog >= 65
+        texto = ("🔵 Enfoque marcadamente progresista" if pct_prog >= 70
                  else "🔵 Enfoque ligeramente progresista")
     else:
-        texto = ("🟠 Enfoque marcadamente conservador" if pct_prog <= 35
+        texto = ("🟠 Enfoque marcadamente conservador" if pct_prog <= 30
                  else "🟠 Enfoque ligeramente conservador")
     return {**base, "estado": "orientacion", "texto": texto,
             "pct_prog": pct_prog, "pct_cons": 100 - pct_prog}
