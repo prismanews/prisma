@@ -77,7 +77,7 @@ jobs:
           git config user.name "Prisma Bot"
           git config user.email "bot@prisma.com"
           
-          git add index.html espana.html sobre.html vigilante.html sitemap.xml robots.txt noticias_cache.json
+          git add index.html espana.html sobre.html vigilante.html sitemap.xml robots.txt noticias_cache.json historico_historias.json
           git diff --cached --quiet || git commit -m "🤖 Actualización automática $(date +'%d/%m/%Y %H:%M')"
           
           git pull --no-rebase origin main --strategy-option=theirs
