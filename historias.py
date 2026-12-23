@@ -81,6 +81,12 @@ def etiqueta_tiempo(noticia, ahora_ts):
     hora = hora_publicacion(noticia.get("fecha"))
     relativo = tiempo_relativo(noticia.get("fecha"), ahora_ts)
     if hora and relativo:
+        # El día va delante: «ayer 14:00» no parece fuera de orden
+        # junto a un «10:30 · hace 10 horas» de hoy, como pasaba
+        # con «14:00 · ayer» en la tarjeta de la Estación Espacial.
+        if relativo == "ayer" or (relativo.startswith("hace ")
+                                   and "día" in relativo):
+            return f"{relativo} · {hora}"
         return f"{hora} · {relativo}"
     return hora or relativo
 
@@ -103,11 +109,18 @@ def preparar_tarjeta(indices, noticias):
       el posterior se marca segunda_aportacion=True.
     - Sin fecha conocida van al final, en su orden original.
     """
-    ordenados = sorted(
-        indices,
-        key=lambda i: (0, noticias[i].get("fecha") or 0)
-        if noticias[i].get("fecha_conocida", True) else (1, 0),
-    )
+    def clave_orden(posicion_indice):
+        posicion, i = posicion_indice
+        fecha = noticias[i].get("fecha")
+        # Sin fecha conocida, o fecha ausente/cero aunque conste como
+        # conocida, al final: un 0 ordenaría como 1970 y abriría la
+        # línea de tiempo con un titular sin hora. El empate conserva
+        # el orden original (posición) para que sea estable.
+        if noticias[i].get("fecha_conocida", True) and fecha:
+            return (0, fecha, posicion)
+        return (1, 0, posicion)
+
+    ordenados = [i for _, i in sorted(enumerate(indices), key=clave_orden)]
     tarjeta = []
     vistos_por_medio = {}
     enlaces_vistos = set()
