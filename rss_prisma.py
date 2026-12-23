@@ -621,7 +621,7 @@ def generar_index_html(noticias, grupos, fecha_legible, fecha_iso, cachebuster, 
             <p class="compartir-historia">Compartir:
                 <a href="https://wa.me/?text={texto_compartir}%20{url_historia}" target="_blank" rel="noopener">WhatsApp</a> ·
                 <a href="https://twitter.com/intent/tweet?text={texto_compartir}&url={url_historia}" target="_blank" rel="noopener">X</a> ·
-                <a href="{url_historia}">enlace</a>
+                <a href="{url_historia}" onclick="return copiarEnlacePrisma(this, '{url_historia}')">copiar enlace</a>
             </p>
         </div>
 '''
@@ -662,6 +662,18 @@ def generar_index_html(noticias, grupos, fecha_legible, fecha_iso, cachebuster, 
             }});
         }}
 
+
+        function copiarEnlacePrisma(enlace, url) {{
+            if (navigator.clipboard && navigator.clipboard.writeText) {{
+                navigator.clipboard.writeText(url).then(function() {{
+                    var original = enlace.textContent;
+                    enlace.textContent = '¡copiado!';
+                    setTimeout(function() {{ enlace.textContent = original; }}, 2000);
+                }});
+                return false;
+            }}
+            return true;
+        }}
         function compartirPrisma() {{
             if (navigator.share) {{
                 navigator.share({{
