@@ -39,7 +39,7 @@ jobs:
       - name: Instalar dependencias
         run: |
           pip install --upgrade pip
-          pip install feedparser sentence-transformers numpy scikit-learn jinja2
+          pip install feedparser sentence-transformers numpy scikit-learn jinja2 pillow
 
       - name: Debug estructura
         run: ls -la
