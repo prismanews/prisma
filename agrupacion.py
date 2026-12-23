@@ -42,6 +42,35 @@ PALABRAS_GENERICAS = {
 }
 
 
+# Palabras que aparecen en muchas historias distintas: meses, días,
+# referencias temporales y sustantivos de suceso muy comunes. Una sola
+# coincidencia débil no basta para compartir tarjeta (casos reales
+# 23/12/2026: «diciembre/miércoles» unió Bonoloto con La Promesa, y
+# «dron» unió Finlandia con Irán). Hacen falta una entidad específica
+# o al menos dos coincidencias débiles.
+PALABRAS_DEBILES = {
+    # Meses y días (español e inglés, titulares internacionales)
+    "enero", "febrero", "marzo", "abril", "mayo", "junio", "julio",
+    "agosto", "septiembre", "setiembre", "octubre", "noviembre",
+    "diciembre", "lunes", "martes", "miercoles", "jueves", "viernes",
+    "sabado", "domingo", "january", "february", "march", "april",
+    "june", "july", "august", "september", "october", "november",
+    "december", "monday", "tuesday", "wednesday", "thursday",
+    "friday", "saturday", "sunday",
+    # Referencias temporales y de formato
+    "noticias", "noticia", "news", "directo", "ultima", "hora",
+    "horas", "minutos", "tarde", "noche", "madrugada", "festivo",
+    "puente", "navidad", "ano", "nuevo", "today", "yesterday",
+    "tomorrow", "live", "latest",
+    # Sustantivos de suceso comunes a historias muy distintas
+    "dron", "drones", "drone", "ataque", "ataques", "guerra",
+    "conflicto", "crisis", "acuerdo", "reunion", "visita", "viaje",
+    "muerte", "muere", "fallece", "incendio", "accidente",
+    "detenido", "detenida", "detienen", "juicio", "elecciones",
+    "resultado", "resultados", "comprobar", "premios", "premiados",
+}
+
+
 def _normalizar(palabra):
     palabra = unicodedata.normalize("NFKD", palabra.lower())
     return "".join(c for c in palabra if not unicodedata.combining(c))
@@ -71,9 +100,24 @@ def palabras_clave(titulo):
     return claves
 
 
+def _es_debil(palabra):
+    # Los años (2026) son referencia temporal, no entidad.
+    if palabra.isdigit() and len(palabra) == 4 and palabra[:2] in ("19", "20"):
+        return True
+    return palabra in PALABRAS_DEBILES
+
+
 def comparten_historia(titulo_a, titulo_b):
-    """True si dos titulares comparten entidad o palabra clave."""
-    return bool(palabras_clave(titulo_a) & palabras_clave(titulo_b))
+    """True si comparten entidad específica o dos coincidencias débiles.
+
+    Una sola palabra genérica o temporal («diciembre», «dron»,
+    «noticias») no identifica una historia y no basta.
+    """
+    compartidas = palabras_clave(titulo_a) & palabras_clave(titulo_b)
+    fuertes = [p for p in compartidas if not _es_debil(p)]
+    if fuertes:
+        return True
+    return len(compartidas) >= 2
 
 
 def _coseno(a, b):
