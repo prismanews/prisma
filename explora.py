@@ -18,7 +18,7 @@ Módulo puro (sin red ni modelo): lo usa rss_prisma.py al generar.
   medio, titular, fecha/hora ISO, URL y enfoque estimado solo si
   hay señal (sin señal, la celda va vacía, nunca inventada).
 - ``cita_historia`` genera la cita automática para copiar, desde
-  los mismos items que el CSV: máximo 3 medios, hora del feed o
+  los mismos items que el CSV: máximo 8 medios, hora del feed o
   «sin hora en el feed» (nunca inventada), enlace permanente a la
   vista previa y fecha de consulta.
 """
@@ -185,7 +185,7 @@ def csv_historia(items):
 
 # ========== CITA AUTOMÁTICA ==========
 
-MAX_MEDIOS_CITA = 3
+MAX_MEDIOS_CITA = 8
 
 _MESES = ("enero", "febrero", "marzo", "abril", "mayo", "junio",
           "julio", "agosto", "septiembre", "octubre", "noviembre",

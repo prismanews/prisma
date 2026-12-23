@@ -175,21 +175,21 @@ class TestCitaHistoria(unittest.TestCase):
             f"Fuente: Prisma · {self.URL} · Consultado el "
             "23 de diciembre de 2026."))
 
-    def test_maximo_tres_medios_y_resto(self):
+    def test_maximo_ocho_medios_y_resto(self):
         items = [self.item(f"Medio {n}", f"Titular {n}", AHORA - n * 600)
-                 for n in range(5)]
+                 for n in range(10)]
         # Segunda aportación del mismo medio: no se cita dos veces
         items.append(self.item("Medio 0", "Otro titular", AHORA))
         cita = cita_historia("vivienda", items, self.URL, AHORA)
-        self.assertEqual(cita.count("publicó"), 3)
+        self.assertEqual(cita.count("publicó"), 8)
         self.assertIn("y 2 medios más del 23 de diciembre de 2026.",
                       cita)
-        self.assertNotIn("Titular 3", cita)
+        self.assertNotIn("Titular 8", cita)
         self.assertNotIn("Otro titular", cita)
 
     def test_un_medio_mas_en_singular(self):
         items = [self.item(f"Medio {n}", f"Titular {n}", AHORA)
-                 for n in range(4)]
+                 for n in range(9)]
         cita = cita_historia("vivienda", items, self.URL, AHORA)
         self.assertIn("y 1 medio más", cita)
 
