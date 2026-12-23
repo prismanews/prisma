@@ -77,7 +77,7 @@ referencias_politicas = {
 
 # ========== FUNCIONES DE UTILIDAD ==========
 def limpiar_html(texto):
-    texto = html.unescape(texto)
+    texto = html_mod.unescape(texto)
     texto = re.sub(r'<.*?>', '', texto)
     return re.sub(r'\s+', ' ', texto).strip()
 
