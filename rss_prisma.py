@@ -694,7 +694,7 @@ def generar_index_html(noticias, grupos, fecha_legible, fecha_iso, cachebuster, 
                 <a href="https://wa.me/?text={texto_compartir}%20{url_compartir}" target="_blank" rel="noopener">WhatsApp</a> ·
                 <a href="https://twitter.com/intent/tweet?text={texto_compartir}&url={url_compartir}" target="_blank" rel="noopener">X</a> ·
                 <a href="{url_compartir}" onclick="return copiarEnlacePrisma(this, '{url_compartir}')">copiar enlace</a> ·
-                <a href="{DIR_FICHAS}/{nombre_vista_previa(i + 1)}">ficha para compartir</a>
+                <a href="{DIR_FICHAS}/{nombre_vista_previa(i + 1)}">ficha</a>
             </p>
         </div>
 '''
