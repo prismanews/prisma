@@ -33,19 +33,19 @@
     })();
     </script>
     <title>Prisma | Comparador IA de noticias</title>
-    <meta name="description" content="Analizamos automáticamente 21 medios para detectar enfoques editoriales, sesgos y tendencias, actualizado cada dos horas.">
+    <meta name="description" content="Analizamos automáticamente 18 medios para detectar enfoques editoriales, sesgos y tendencias, actualizado cada dos horas.">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://prismanews.github.io/prisma/">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Prisma">
     <meta property="og:locale" content="es_ES">
     <meta property="og:title" content="Prisma | Comparador IA de noticias">
-    <meta property="og:description" content="Cómo cuentan la misma historia 21 medios: enfoques, encuadres y evolución de los titulares, actualizado cada dos horas.">
+    <meta property="og:description" content="Cómo cuentan la misma historia 18 medios: enfoques, encuadres y evolución de los titulares, actualizado cada dos horas.">
     <meta property="og:image" content="https://prismanews.github.io/prisma/Logo.PNG">
     <meta property="og:url" content="https://prismanews.github.io/prisma/">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Prisma | Comparador IA de noticias">
-    <meta name="twitter:description" content="Cómo cuentan la misma historia 21 medios, actualizado cada dos horas.">
+    <meta name="twitter:description" content="Cómo cuentan la misma historia 18 medios, actualizado cada dos horas.">
     <meta name="twitter:image" content="https://prismanews.github.io/prisma/Logo.PNG">
     <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=yes">
     <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
@@ -61,7 +61,7 @@
         gtag('config', 'G-9WZC3GQSN8');
     </script>
     
-    <link rel="stylesheet" href="prisma.css?v=1798062815">
+    <link rel="stylesheet" href="prisma.css?v=1798072219">
     <style>
         .buscador-rapido {
             background: var(--bg-primary);
@@ -150,8 +150,8 @@
             </div>
             <div class="header-text">
                 <p class="claim">EL COMPARADOR DE MEDIOS CON IA</p>
-                <p class="explicacion">Analizamos automáticamente <strong>21 medios</strong> para detectar <strong>enfoques editoriales, sesgos y tendencias</strong>, actualizado cada dos horas.<br><span class="highlight">Entiende cómo te cuentan la actualidad.</span></p>
-                <div class="stats">📰 21 medios · <time datetime="2026-12-23T21:53:35.517084">Actualizado: 23/12/2026 21:53</time></div>
+                <p class="explicacion">Analizamos automáticamente <strong>18 medios</strong> para detectar <strong>enfoques editoriales, sesgos y tendencias</strong>, actualizado cada dos horas.<br><span class="highlight">Entiende cómo te cuentan la actualidad.</span></p>
+                <div class="stats">📰 18 medios · <time datetime="2026-12-24T00:30:19.908823">Actualizado: 24/12/2026 00:30</time></div>
             </div>
             <nav class="nav">
                 <a href="index.html" class="active">Inicio</a>
@@ -169,28 +169,16 @@
     </header>
 
     <div class="container">
-        <div class="buscador-rapido">
-            <form action="vigilante.html" method="get">
-                <input type="text" name="q" placeholder="👁️ Modo Vigilante: busca un tema (ej. vivienda, inmigración, sanidad...)" autocomplete="off">
-                <button type="submit">🔍 Vigilar</button>
-            </form>
-            <p style="font-size: 12px; color: var(--text-tertiary); margin-top: 8px;">
-                Análisis semántico, actualizado cada dos horas, de cómo los medios abordan el tema
-            </p>
-        </div>
-
         <div class="filtro-container">
             <label for="filtro-medio">📋 Filtrar por medio:</label>
             <select id="filtro-medio">
                 <option value="todos">Todos los medios</option>
-                <option value="ABC">ABC</option>
                 <option value="Applesfera">Applesfera</option>
                 <option value="El Español">El Español</option>
                 <option value="El Independiente">El Independiente</option>
                 <option value="El Mundo">El Mundo</option>
                 <option value="El País">El País</option>
                 <option value="Europa Press">Europa Press</option>
-                <option value="Expansión">Expansión</option>
                 <option value="Genbeta">Genbeta</option>
                 <option value="HuffPost">HuffPost</option>
                 <option value="Infolibre">Infolibre</option>
@@ -200,83 +188,67 @@
                 <option value="OK Diario">OK Diario</option>
                 <option value="The Objective">The Objective</option>
                 <option value="Trendencias">Trendencias</option>
-                <option value="Verne">Verne</option>
                 <option value="Xataka">Xataka</option>
                 <option value="Yorokobu">Yorokobu</option>
                 <option value="eldiario.es">eldiario.es</option>
             </select>
         </div>
 
-        <div class="card" id="historia-1" data-medios="The Objective,HuffPost,eldiario.es,El Mundo,Europa Press,Moncloa.com,La Vanguardia">
-            <h2>Claves: Consultas, ronda y diciembre</h2>
+        <div class="card" id="historia-1" data-medios="[&quot;Europa Press&quot;, &quot;HuffPost&quot;, &quot;Moncloa.com&quot;, &quot;eldiario.es&quot;]">
+            <h2>Portada: Felipe, ronda y consultas</h2>
             <div class="resumen">
                 📊 <strong>Resumen IA:</strong>
-                7 medios · tono equilibrado · 
-                múltiples perspectivas, amplia cobertura mediática
+                4 medios · 5 titulares · tono equilibrado ·
+                múltiples perspectivas
             </div>
             <div class="sesgo-simple">
                 <div class="sesgo-header">
-                    <span class="sesgo-texto">🟠 Enfoque ligeramente conservador</span>
+                    <span class="sesgo-texto">⚪ Sin señal ideológica clara</span>
                     <span class="sesgo-info" title="¿Cómo interpretamos este indicador? PRISMA analiza la similitud del lenguaje de los titulares con referencias de distintos enfoques ideológicos. El resultado es una estimación del encuadre discursivo, no una clasificación definitiva de la noticia. Cuando las señales son débiles, contradictorias o insuficientes, PRISMA evita asignar porcentajes y muestra «Sin señal ideológica clara». Este análisis es experimental y puede contener errores. La orientación de un titular no determina la ideología de un medio ni la veracidad de una información.">ⓘ</span>
-                </div>
-
-                <div class="sesgo-barra">
-                    <div class="barra-progresista" style="width: 33%;"></div>
-                    <div class="barra-conservadora" style="width: 67%;"></div>
-                </div>
-                <div class="sesgo-etiquetas">
-                    <span>Progresista 33%</span>
-                    <span>Conservador 67%</span>
                 </div>
 <div class="mapa-enfoques" role="img" aria-label="Mapa de enfoques por medio en esta historia">
 <div class="mapa-eje"><span>← Progresista</span><span>Conservador →</span></div>
-<div class="mapa-fila"><span class="mapa-medio">La Vanguardia</span><span class="mapa-pista"><span class="mapa-punto cons" style="left: 66%" title="La Vanguardia: orientación estimada de sus titulares"></span></span></div>
-<div class="mapa-fila"><span class="mapa-medio">El Mundo</span><span class="mapa-pista"><span class="mapa-punto cons" style="left: 69%" title="El Mundo: orientación estimada de sus titulares"></span></span></div>
 <div class="mapa-fila"><span class="mapa-medio">Moncloa.com</span><span class="mapa-pista"><span class="mapa-punto cons" style="left: 69%" title="Moncloa.com: orientación estimada de sus titulares"></span></span></div>
 <div class="mapa-fila"><span class="mapa-medio">Europa Press</span><span class="mapa-pista"><span class="mapa-sin-senal">sin señal clara</span></span></div>
 <div class="mapa-fila"><span class="mapa-medio">HuffPost</span><span class="mapa-pista"><span class="mapa-sin-senal">sin señal clara</span></span></div>
-<div class="mapa-fila"><span class="mapa-medio">The Objective</span><span class="mapa-pista"><span class="mapa-sin-senal">sin señal clara</span></span></div>
 <div class="mapa-fila"><span class="mapa-medio">eldiario.es</span><span class="mapa-pista"><span class="mapa-sin-senal">sin señal clara</span></span></div>
 </div>
             </div>
-<p><strong>eldiario.es:</strong> <a href="https://www.eldiario.es/politica/felipe-vi-convoca-ronda-consultas-investidura-28-29-diciembre-acuerdo-ahora-pp-vox_1_13757336.html" target="_blank" rel="noopener">Felipe VI convoca la ronda de consultas para la investidura el 28 y 29 de diciembre sin un acuerdo por ahora entre PP y Vox</a> <time class="noticia-fecha" datetime="2026-12-23T19:20:00+00:00">20:20 · hace 2 horas</time></p>
-<p><strong>Europa Press:</strong> <a href="https://www.europapress.es/nacional/noticia-felipe-vi-cita-partidos-28-29-diciembre-sondear-apoyos-feijoo-investidura-20261223202133.html" target="_blank" rel="noopener">Felipe VI cita a los partidos el 28 y 29 de diciembre para sondear los apoyos a Feijóo para su investidura</a> <time class="noticia-fecha" datetime="2026-12-23T19:21:33+00:00">20:21 · hace 2 horas</time></p>
-<p><strong>La Vanguardia:</strong> <a href="https://www.lavanguardia.com/politica/20261223/11716055/rey-recibira-partidos-lunes-martes-proponer-candidato-investidura-presidente-gobierno-servimedia20261223.html" target="_blank" rel="noopener">El Rey convoca la ronda de consultas con los partidos para proponer un candidato a presidente del Gobierno</a> <time class="noticia-fecha" datetime="2026-12-23T19:21:38+00:00">20:21 · hace 2 horas</time></p>
+<p><strong>eldiario.es:</strong> <a href="https://www.eldiario.es/politica/felipe-vi-convoca-ronda-consultas-investidura-28-29-diciembre-acuerdo-ahora-pp-vox_1_13757336.html" target="_blank" rel="noopener">Felipe VI convoca la ronda de consultas para la investidura el 28 y 29 de diciembre sin un acuerdo por ahora entre PP y Vox</a> <time class="noticia-fecha" datetime="2026-12-23T19:20:00+00:00">20:20 · hace 5 horas</time></p>
+<p><strong>Europa Press:</strong> <a href="https://www.europapress.es/nacional/noticia-felipe-vi-cita-partidos-28-29-diciembre-sondear-apoyos-feijoo-investidura-20261223202133.html" target="_blank" rel="noopener">Felipe VI cita a los partidos el 28 y 29 de diciembre para sondear los apoyos a Feijóo para su investidura</a> <time class="noticia-fecha" datetime="2026-12-23T19:21:33+00:00">20:21 · hace 5 horas</time></p>
+<p><strong>HuffPost:</strong> <a href="https://www.huffingtonpost.es/politica/felipe-vi-celebrara-dias-28-29-diciembre-ronda-consultas-encargar-feijoo-formacion-gobierno-f202612.html" target="_blank" rel="noopener">Felipe VI celebrará los días 28 y 29 de diciembre la ronda de consultas para encargar a Feijóo la formación de Gobierno</a> <time class="noticia-fecha" datetime="2026-12-23T20:20:06+00:00">21:20 · hace 4 horas</time></p>
 
             <details class="ver-mas">
-                <summary>+ 5 noticias más · línea de tiempo completa</summary>
+                <summary>+ 2 noticias más · línea de tiempo completa</summary>
                 <div class="noticias-extra">
-<p><strong>The Objective:</strong> <a href="https://theobjective.com/espana/politica/2026-12-23/rey-recibira-partidos-28-29-diciembre-consultas-investidura/" target="_blank" rel="noopener">El Rey recibirá a los partidos el 28 y 29 de diciembre para las consultas de investidura</a> <time class="noticia-fecha" datetime="2026-12-23T19:30:46+00:00">20:30 · hace 2 horas</time></p>
-<p><strong>HuffPost:</strong> <a href="https://www.huffingtonpost.es/politica/felipe-vi-celebrara-dias-28-29-diciembre-ronda-consultas-encargar-feijoo-formacion-gobierno-f202612.html" target="_blank" rel="noopener">Felipe VI celebrará los días 28 y 29 de diciembre la ronda de consultas para encargar a Feijóo la formación de Gobierno</a> <time class="noticia-fecha" datetime="2026-12-23T20:20:06+00:00">21:20 · hace 1 hora</time></p>
-<p><strong>El Mundo:</strong> <a href="https://www.elmundo.es/espana/2026/12/23/6b2ba266fdddff171d8b45a1.html" target="_blank" rel="noopener">Felipe VI convoca su undécima ronda de consultas el 28 y 29 de diciembre para la investidura de Feijóo: iguala en 12 años la marca de Juan Carlos I en 38</a> <time class="noticia-fecha" datetime="2026-12-23T20:32:11+00:00">21:32 · hace 1 hora</time></p>
-<p><strong>Moncloa.com:</strong> <a href="https://www.moncloa.com/2026/12/23/ronda-consultas-rey-investidura-feijoo-3492794/" target="_blank" rel="noopener">La Zarzuela fija la ronda de consultas del Rey para el 28 y 29 de diciembre: las claves de la investidura de Feijóo</a> <time class="noticia-fecha" datetime="2026-12-23T21:24:39+00:00">22:24 · hace 28 minutos</time></p>
-<p><strong>Moncloa.com:</strong> <span class="segunda-aportacion">(segunda aportación)</span> <a href="https://www.moncloa.com/2026/12/23/ronda-consultas-rey-zarzuela-investidura-3492804/" target="_blank" rel="noopener">Felipe VI activa la ronda de consultas del Rey tras recibir a los presidentes de Congreso y Senado</a> <time class="noticia-fecha" datetime="2026-12-23T21:24:48+00:00">22:24 · hace 28 minutos</time></p>
+<p><strong>Moncloa.com:</strong> <a href="https://www.moncloa.com/2026/12/23/ronda-consultas-rey-investidura-feijoo-3492794/" target="_blank" rel="noopener">La Zarzuela fija la ronda de consultas del Rey para el 28 y 29 de diciembre: las claves de la investidura de Feijóo</a> <time class="noticia-fecha" datetime="2026-12-23T21:24:39+00:00">22:24 · hace 3 horas</time></p>
+<p><strong>Moncloa.com:</strong> <span class="segunda-aportacion">(segunda aportación)</span> <a href="https://www.moncloa.com/2026/12/23/ronda-consultas-rey-zarzuela-investidura-3492804/" target="_blank" rel="noopener">Felipe VI activa la ronda de consultas del Rey tras recibir a los presidentes de Congreso y Senado</a> <time class="noticia-fecha" datetime="2026-12-23T21:24:48+00:00">22:24 · hace 3 horas</time></p>
 
                 </div>
             </details>
-<details class="no-cuentan-plegable"><summary>Lo que no cuentan: 14 de 21 medios analizados no han publicado sobre esta historia en los feeds y el periodo analizados</summary><p class="no-cuentan-lista">ABC, Applesfera, El Español, El Independiente, El País, Expansión, Genbeta, Infolibre, Jacobin ES, OK Diario, Trendencias, Verne, Xataka, Yorokobu</p></details>
+<details class="no-cuentan-plegable"><summary>Lo que no cuentan: 14 de 18 medios analizados no han publicado sobre esta historia en los feeds y el periodo analizados</summary><p class="no-cuentan-lista">Applesfera, El Español, El Independiente, El Mundo, El País, Genbeta, Infolibre, Jacobin ES, La Vanguardia, OK Diario, The Objective, Trendencias, Xataka, Yorokobu</p></details>
 
             <p class="compartir-historia">Compartir:
-                <a href="https://wa.me/?text=En%20Prisma%3A%20Claves%3A%20Consultas%2C%20ronda%20y%20diciembre%20%E2%80%94%20c%C3%B3mo%20lo%20cuentan%207%20medios%20https://prismanews.github.io/prisma/fichas/historia-1.html" target="_blank" rel="noopener">WhatsApp</a> ·
-                <a href="https://twitter.com/intent/tweet?text=En%20Prisma%3A%20Claves%3A%20Consultas%2C%20ronda%20y%20diciembre%20%E2%80%94%20c%C3%B3mo%20lo%20cuentan%207%20medios&url=https://prismanews.github.io/prisma/fichas/historia-1.html" target="_blank" rel="noopener">X</a> ·
-                <a href="https://prismanews.github.io/prisma/fichas/historia-1.html" onclick="return copiarEnlacePrisma(this, 'https://prismanews.github.io/prisma/fichas/historia-1.html')">copiar enlace</a> ·
+                <a href="https://wa.me/?text=En%20Prisma%3A%20Portada%3A%20Felipe%2C%20ronda%20y%20consultas%20%E2%80%94%20c%C3%B3mo%20lo%20cuentan%204%20medios%20https://prismanews.github.io/prisma/fichas/historia-1.html" target="_blank" rel="noopener">WhatsApp</a> ·
+                <a href="https://twitter.com/intent/tweet?text=En%20Prisma%3A%20Portada%3A%20Felipe%2C%20ronda%20y%20consultas%20%E2%80%94%20c%C3%B3mo%20lo%20cuentan%204%20medios&url=https://prismanews.github.io/prisma/fichas/historia-1.html" target="_blank" rel="noopener">X</a> ·
+                <a href="https://prismanews.github.io/prisma/#historia-1" onclick="return copiarEnlacePrisma(this, 'https://prismanews.github.io/prisma/#historia-1')">copiar enlace</a> ·
                 <a href="fichas/historia-1.html">ficha</a>
             </p>
             <p class="compartir-historia citar-historia">Para citar:
-                <a href="#" data-cita="En la historia comparada por Prisma sobre Claves: Consultas, ronda y diciembre, eldiario.es publicó «Felipe VI convoca la ronda de consultas para la investidura el 28 y 29 de diciembre sin un acuerdo por ahora entre PP y Vox» a las 20:20, Europa Press publicó «Felipe VI cita a los partidos el 28 y 29 de diciembre para sondear los apoyos a Feijóo para su investidura» a las 20:21, La Vanguardia publicó «El Rey convoca la ronda de consultas con los partidos para proponer un candidato a presidente del Gobierno» a las 20:21 y 4 medios más del 23 de diciembre de 2026. La comparación recoge los titulares y horarios disponibles en los feeds analizados. Fuente: Prisma · https://prismanews.github.io/prisma/fichas/historia-1.html · Consultado el 23 de diciembre de 2026." onclick="return copiarCitaPrisma(this)">cita</a> ·
+                <a href="#" data-cita="En la historia comparada por Prisma sobre Portada: Felipe, ronda y consultas, eldiario.es publicó «Felipe VI convoca la ronda de consultas para la investidura el 28 y 29 de diciembre sin un acuerdo por ahora entre PP y Vox» a las 20:20, Europa Press publicó «Felipe VI cita a los partidos el 28 y 29 de diciembre para sondear los apoyos a Feijóo para su investidura» a las 20:21, HuffPost publicó «Felipe VI celebrará los días 28 y 29 de diciembre la ronda de consultas para encargar a Feijóo la formación de Gobierno» a las 21:20 y Moncloa.com publicó «La Zarzuela fija la ronda de consultas del Rey para el 28 y 29 de diciembre: las claves de la investidura de Feijóo» a las 22:24 del 23 de diciembre de 2026. La comparación recoge los titulares y horarios disponibles en los feeds analizados. Fuente: Prisma · https://prismanews.github.io/prisma/fichas/historia-1.html · Consultado el 24 de diciembre de 2026." onclick="return copiarCitaPrisma(this)">cita</a> ·
                 <a href="fichas/datos-historia-1.csv" download>datos</a>
             </p>
             <details class="cita-manual">
                 <summary>cita en texto, para copiar a mano</summary>
-                <p>En la historia comparada por Prisma sobre Claves: Consultas, ronda y diciembre, eldiario.es publicó «Felipe VI convoca la ronda de consultas para la investidura el 28 y 29 de diciembre sin un acuerdo por ahora entre PP y Vox» a las 20:20, Europa Press publicó «Felipe VI cita a los partidos el 28 y 29 de diciembre para sondear los apoyos a Feijóo para su investidura» a las 20:21, La Vanguardia publicó «El Rey convoca la ronda de consultas con los partidos para proponer un candidato a presidente del Gobierno» a las 20:21 y 4 medios más del 23 de diciembre de 2026. La comparación recoge los titulares y horarios disponibles en los feeds analizados. Fuente: Prisma · https://prismanews.github.io/prisma/fichas/historia-1.html · Consultado el 23 de diciembre de 2026.</p>
+                <p>En la historia comparada por Prisma sobre Portada: Felipe, ronda y consultas, eldiario.es publicó «Felipe VI convoca la ronda de consultas para la investidura el 28 y 29 de diciembre sin un acuerdo por ahora entre PP y Vox» a las 20:20, Europa Press publicó «Felipe VI cita a los partidos el 28 y 29 de diciembre para sondear los apoyos a Feijóo para su investidura» a las 20:21, HuffPost publicó «Felipe VI celebrará los días 28 y 29 de diciembre la ronda de consultas para encargar a Feijóo la formación de Gobierno» a las 21:20 y Moncloa.com publicó «La Zarzuela fija la ronda de consultas del Rey para el 28 y 29 de diciembre: las claves de la investidura de Feijóo» a las 22:24 del 23 de diciembre de 2026. La comparación recoge los titulares y horarios disponibles en los feeds analizados. Fuente: Prisma · https://prismanews.github.io/prisma/fichas/historia-1.html · Consultado el 24 de diciembre de 2026.</p>
             </details>
         </div>
 
-        <div class="card" id="historia-2" data-medios="eldiario.es,El Mundo,La Vanguardia,Infolibre">
-            <h2>Tema: Clint, eastwood y último</h2>
+        <div class="card" id="historia-2" data-medios="[&quot;HuffPost&quot;, &quot;Infolibre&quot;, &quot;La Vanguardia&quot;, &quot;eldiario.es&quot;]">
+            <h2>Relevante: Eastwood, clint y muere</h2>
             <div class="resumen">
                 📊 <strong>Resumen IA:</strong>
-                4 medios · tono equilibrado · 
+                4 medios · 4 titulares · tono equilibrado ·
                 múltiples perspectivas
             </div>
             <div class="sesgo-simple">
@@ -285,41 +257,41 @@
                     <span class="sesgo-info" title="¿Cómo interpretamos este indicador? PRISMA analiza la similitud del lenguaje de los titulares con referencias de distintos enfoques ideológicos. El resultado es una estimación del encuadre discursivo, no una clasificación definitiva de la noticia. Cuando las señales son débiles, contradictorias o insuficientes, PRISMA evita asignar porcentajes y muestra «Sin señal ideológica clara». Este análisis es experimental y puede contener errores. La orientación de un titular no determina la ideología de un medio ni la veracidad de una información.">ⓘ</span>
                 </div>
             </div>
-<p><strong>Infolibre:</strong> <a href="https://www.infolibre.es/cultura/cine/muere-clint-eastwood-ultimo-gran-vaquero-cine-96-anos_1_2243176.html" target="_blank" rel="noopener">Muere Clint Eastwood, el último gran vaquero del cine, a los 96 años</a> <time class="noticia-fecha" datetime="2026-12-23T07:59:51+00:00">08:59 · hace 13 horas</time></p>
-<p><strong>El Mundo:</strong> <a href="https://www.elmundo.es/cultura/2026/12/23/6b2beecbe85ece930c8b45ac.html" target="_blank" rel="noopener">Clint Eastwood, el director que nos enseñó las heridas humanas</a> <time class="noticia-fecha" datetime="2026-12-23T16:13:43+00:00">17:13 · hace 5 horas</time></p>
-<p><strong>La Vanguardia:</strong> <a href="https://www.lavanguardia.com/cultura/20261223/11716020/clint-eastwood-herencias-clasicismo.html" target="_blank" rel="noopener">Clint Eastwood: herencias del clasicismo</a> <time class="noticia-fecha" datetime="2026-12-23T18:20:04+00:00">19:20 · hace 3 horas</time></p>
+<p><strong>Infolibre:</strong> <a href="https://www.infolibre.es/cultura/cine/muere-clint-eastwood-ultimo-gran-vaquero-cine-96-anos_1_2243176.html" target="_blank" rel="noopener">Muere Clint Eastwood, el último gran vaquero del cine, a los 96 años</a> <time class="noticia-fecha" datetime="2026-12-23T07:59:51+00:00">08:59 · hace 16 horas</time></p>
+<p><strong>HuffPost:</strong> <a href="https://www.huffingtonpost.es/virales/la-emocionante-despedida-arnold-schwarzenegger-clint-eastwood-apenas-decia-palabra-podia-mirar-nadie-mas-f202612.html" target="_blank" rel="noopener">La emocionante despedida de Arnold Schwarzenegger a Clint Eastwood: "Apenas decía una palabra y no podías mirar a nadie más"</a> <time class="noticia-fecha" datetime="2026-12-23T19:08:52+00:00">20:08 · hace 5 horas</time></p>
+<p><strong>eldiario.es:</strong> <a href="https://www.eldiario.es/cultura/cine/clint-eastwood-ultimo-hombre-oeste_129_13757341.html" target="_blank" rel="noopener">Clint Eastwood, el último hombre del Oeste</a> <time class="noticia-fecha" datetime="2026-12-23T19:31:47+00:00">20:31 · hace 4 horas</time></p>
 
             <details class="ver-mas">
                 <summary>+ 1 noticia más · línea de tiempo completa</summary>
                 <div class="noticias-extra">
-<p><strong>eldiario.es:</strong> <a href="https://www.eldiario.es/cultura/cine/clint-eastwood-ultimo-hombre-oeste_129_13757341.html" target="_blank" rel="noopener">Clint Eastwood, el último hombre del Oeste</a> <time class="noticia-fecha" datetime="2026-12-23T19:31:47+00:00">20:31 · hace 2 horas</time></p>
+<p><strong>La Vanguardia:</strong> <a href="https://www.lavanguardia.com/opinion/20261224/11716101/eastwood.html" target="_blank" rel="noopener">El Eastwood de cada uno</a> <time class="noticia-fecha" datetime="2026-12-23T23:30:00+00:00">00:30 · hace 1 hora</time></p>
 
                 </div>
             </details>
-<details class="no-cuentan-plegable"><summary>Lo que no cuentan: 17 de 21 medios analizados no han publicado sobre esta historia en los feeds y el periodo analizados</summary><p class="no-cuentan-lista">ABC, Applesfera, El Español, El Independiente, El País, Europa Press, Expansión, Genbeta, HuffPost, Jacobin ES, Moncloa.com, OK Diario, The Objective, Trendencias, Verne, Xataka, Yorokobu</p></details>
+<details class="no-cuentan-plegable"><summary>Lo que no cuentan: 14 de 18 medios analizados no han publicado sobre esta historia en los feeds y el periodo analizados</summary><p class="no-cuentan-lista">Applesfera, El Español, El Independiente, El Mundo, El País, Europa Press, Genbeta, Jacobin ES, Moncloa.com, OK Diario, The Objective, Trendencias, Xataka, Yorokobu</p></details>
 
             <p class="compartir-historia">Compartir:
-                <a href="https://wa.me/?text=En%20Prisma%3A%20Tema%3A%20Clint%2C%20eastwood%20y%20%C3%BAltimo%20%E2%80%94%20c%C3%B3mo%20lo%20cuentan%204%20medios%20https://prismanews.github.io/prisma/fichas/historia-2.html" target="_blank" rel="noopener">WhatsApp</a> ·
-                <a href="https://twitter.com/intent/tweet?text=En%20Prisma%3A%20Tema%3A%20Clint%2C%20eastwood%20y%20%C3%BAltimo%20%E2%80%94%20c%C3%B3mo%20lo%20cuentan%204%20medios&url=https://prismanews.github.io/prisma/fichas/historia-2.html" target="_blank" rel="noopener">X</a> ·
-                <a href="https://prismanews.github.io/prisma/fichas/historia-2.html" onclick="return copiarEnlacePrisma(this, 'https://prismanews.github.io/prisma/fichas/historia-2.html')">copiar enlace</a> ·
+                <a href="https://wa.me/?text=En%20Prisma%3A%20Relevante%3A%20Eastwood%2C%20clint%20y%20muere%20%E2%80%94%20c%C3%B3mo%20lo%20cuentan%204%20medios%20https://prismanews.github.io/prisma/fichas/historia-2.html" target="_blank" rel="noopener">WhatsApp</a> ·
+                <a href="https://twitter.com/intent/tweet?text=En%20Prisma%3A%20Relevante%3A%20Eastwood%2C%20clint%20y%20muere%20%E2%80%94%20c%C3%B3mo%20lo%20cuentan%204%20medios&url=https://prismanews.github.io/prisma/fichas/historia-2.html" target="_blank" rel="noopener">X</a> ·
+                <a href="https://prismanews.github.io/prisma/#historia-2" onclick="return copiarEnlacePrisma(this, 'https://prismanews.github.io/prisma/#historia-2')">copiar enlace</a> ·
                 <a href="fichas/historia-2.html">ficha</a>
             </p>
             <p class="compartir-historia citar-historia">Para citar:
-                <a href="#" data-cita="En la historia comparada por Prisma sobre Tema: Clint, eastwood y último, Infolibre publicó «Muere Clint Eastwood, el último gran vaquero del cine, a los 96 años» a las 08:59, El Mundo publicó «Clint Eastwood, el director que nos enseñó las heridas humanas» a las 17:13, La Vanguardia publicó «Clint Eastwood: herencias del clasicismo» a las 19:20 y 1 medio más del 23 de diciembre de 2026. La comparación recoge los titulares y horarios disponibles en los feeds analizados. Fuente: Prisma · https://prismanews.github.io/prisma/fichas/historia-2.html · Consultado el 23 de diciembre de 2026." onclick="return copiarCitaPrisma(this)">cita</a> ·
+                <a href="#" data-cita="En la historia comparada por Prisma sobre Relevante: Eastwood, clint y muere, Infolibre publicó «Muere Clint Eastwood, el último gran vaquero del cine, a los 96 años» a las 08:59 del 23 de diciembre de 2026, HuffPost publicó «La emocionante despedida de Arnold Schwarzenegger a Clint Eastwood: &quot;Apenas decía una palabra y no podías mirar a nadie más&quot;» a las 20:08 del 23 de diciembre de 2026, eldiario.es publicó «Clint Eastwood, el último hombre del Oeste» a las 20:31 del 23 de diciembre de 2026 y La Vanguardia publicó «El Eastwood de cada uno» a las 00:30 del 24 de diciembre de 2026. La comparación recoge los titulares y horarios disponibles en los feeds analizados. Fuente: Prisma · https://prismanews.github.io/prisma/fichas/historia-2.html · Consultado el 24 de diciembre de 2026." onclick="return copiarCitaPrisma(this)">cita</a> ·
                 <a href="fichas/datos-historia-2.csv" download>datos</a>
             </p>
             <details class="cita-manual">
                 <summary>cita en texto, para copiar a mano</summary>
-                <p>En la historia comparada por Prisma sobre Tema: Clint, eastwood y último, Infolibre publicó «Muere Clint Eastwood, el último gran vaquero del cine, a los 96 años» a las 08:59, El Mundo publicó «Clint Eastwood, el director que nos enseñó las heridas humanas» a las 17:13, La Vanguardia publicó «Clint Eastwood: herencias del clasicismo» a las 19:20 y 1 medio más del 23 de diciembre de 2026. La comparación recoge los titulares y horarios disponibles en los feeds analizados. Fuente: Prisma · https://prismanews.github.io/prisma/fichas/historia-2.html · Consultado el 23 de diciembre de 2026.</p>
+                <p>En la historia comparada por Prisma sobre Relevante: Eastwood, clint y muere, Infolibre publicó «Muere Clint Eastwood, el último gran vaquero del cine, a los 96 años» a las 08:59 del 23 de diciembre de 2026, HuffPost publicó «La emocionante despedida de Arnold Schwarzenegger a Clint Eastwood: &quot;Apenas decía una palabra y no podías mirar a nadie más&quot;» a las 20:08 del 23 de diciembre de 2026, eldiario.es publicó «Clint Eastwood, el último hombre del Oeste» a las 20:31 del 23 de diciembre de 2026 y La Vanguardia publicó «El Eastwood de cada uno» a las 00:30 del 24 de diciembre de 2026. La comparación recoge los titulares y horarios disponibles en los feeds analizados. Fuente: Prisma · https://prismanews.github.io/prisma/fichas/historia-2.html · Consultado el 24 de diciembre de 2026.</p>
             </details>
         </div>
 
-        <div class="card" id="historia-3" data-medios="eldiario.es,The Objective,Europa Press">
-            <h2>Relevante: Catherine, pollard y historia</h2>
+        <div class="card" id="historia-3" data-medios="[&quot;El Español&quot;, &quot;El Independiente&quot;, &quot;Europa Press&quot;, &quot;Infolibre&quot;]">
+            <h2>Hoy: Abascal, será y congreso</h2>
             <div class="resumen">
                 📊 <strong>Resumen IA:</strong>
-                3 medios · tono equilibrado · 
-                enfoque directo
+                4 medios · 4 titulares · tono equilibrado ·
+                múltiples perspectivas
             </div>
             <div class="sesgo-simple">
                 <div class="sesgo-header">
@@ -327,32 +299,40 @@
                     <span class="sesgo-info" title="¿Cómo interpretamos este indicador? PRISMA analiza la similitud del lenguaje de los titulares con referencias de distintos enfoques ideológicos. El resultado es una estimación del encuadre discursivo, no una clasificación definitiva de la noticia. Cuando las señales son débiles, contradictorias o insuficientes, PRISMA evita asignar porcentajes y muestra «Sin señal ideológica clara». Este análisis es experimental y puede contener errores. La orientación de un titular no determina la ideología de un medio ni la veracidad de una información.">ⓘ</span>
                 </div>
             </div>
-<p><strong>eldiario.es:</strong> <a href="https://www.eldiario.es/internacional/asamblea-onu-nombra-secretaria-general-interina-catherine-pollard_1_13757372.html" target="_blank" rel="noopener">La Asamblea de la ONU nombra secretaria general interina a Catherine Pollard</a> <time class="noticia-fecha" datetime="2026-12-23T20:17:36+00:00">21:17 · hace 1 hora</time></p>
-<p><strong>Europa Press:</strong> <a href="https://www.europapress.es/internacional/noticia-catherine-pollard-jura-cargo-primera-secretaria-general-funciones-historia-onu-20261223212547.html" target="_blank" rel="noopener">Catherine Pollard jura su cargo como primera secretaria general en funciones en la historia de la ONU</a> <time class="noticia-fecha" datetime="2026-12-23T20:25:47+00:00">21:25 · hace 1 hora</time></p>
-<p><strong>The Objective:</strong> <a href="https://theobjective.com/internacional/2026-12-23/catherine-pollard-historia-primera-mujer-frente-onu/" target="_blank" rel="noopener">Catherine Pollard hace historia al convertirse en la primera mujer al frente de la ONU</a> <time class="noticia-fecha" datetime="2026-12-23T21:04:17+00:00">22:04 · hace 49 minutos</time></p>
-<details class="no-cuentan-plegable"><summary>Lo que no cuentan: 18 de 21 medios analizados no han publicado sobre esta historia en los feeds y el periodo analizados</summary><p class="no-cuentan-lista">ABC, Applesfera, El Español, El Independiente, El Mundo, El País, Expansión, Genbeta, HuffPost, Infolibre, Jacobin ES, La Vanguardia, Moncloa.com, OK Diario, Trendencias, Verne, Xataka, Yorokobu</p></details>
+<p><strong>Europa Press:</strong> <a href="https://www.europapress.es/nacional/noticia-abascal-adelanta-si-vox-entra-gobierno-estara-ejecutivo-20261223103043.html" target="_blank" rel="noopener">Abascal adelanta que, si Vox entra en el Gobierno, estará él en el Ejecutivo</a> <time class="noticia-fecha" datetime="2026-12-23T09:30:43+00:00">10:30 · hace 14 horas</time></p>
+<p><strong>Infolibre:</strong> <a href="https://www.infolibre.es/politica/legislatura-arranca-secretismo-negociaciones-pp-vox-vista-puesta-investidura-11-enero_1_2243240.html" target="_blank" rel="noopener">La legislatura arranca bajo el secretismo de PP y Vox y con el 11 de enero en el horizonte de la investidura</a> <time class="noticia-fecha" datetime="2026-12-23T14:54:08+00:00">15:54 · hace 9 horas</time></p>
+<p><strong>El Español:</strong> <a href="https://www.elespanol.com/invertia/medios/20261223/pedro-creen-cayetana-complice-menoscabar-congreso-debe-saber-hueso-duro-roer/1003744506154_0.html" target="_blank" rel="noopener">Pedro J: "Si creen que Cayetana será cómplice para menoscabar al Congreso, debe saber que será un hueso duro de roer"</a> <time class="noticia-fecha" datetime="2026-12-23T20:40:01+00:00">21:40 · hace 3 horas</time></p>
+
+            <details class="ver-mas">
+                <summary>+ 1 noticia más · línea de tiempo completa</summary>
+                <div class="noticias-extra">
+<p><strong>El Independiente:</strong> <a href="https://www.elindependiente.com/espana/2026/12/24/abascal-quema-a-varios-ministrables-renovacion-congreso-dudas-vox-coalicion-pp/" target="_blank" rel="noopener">Abascal 'quema' a varios ministrables en la renovación del Congreso y alimenta con ello las dudas de si Vox entrará en el Gobierno</a> <time class="noticia-fecha" datetime="2026-12-23T23:06:14+00:00">00:06 · hace 1 hora</time></p>
+
+                </div>
+            </details>
+<details class="no-cuentan-plegable"><summary>Lo que no cuentan: 14 de 18 medios analizados no han publicado sobre esta historia en los feeds y el periodo analizados</summary><p class="no-cuentan-lista">Applesfera, El Mundo, El País, Genbeta, HuffPost, Jacobin ES, La Vanguardia, Moncloa.com, OK Diario, The Objective, Trendencias, Xataka, Yorokobu, eldiario.es</p></details>
 
             <p class="compartir-historia">Compartir:
-                <a href="https://wa.me/?text=En%20Prisma%3A%20Relevante%3A%20Catherine%2C%20pollard%20y%20historia%20%E2%80%94%20c%C3%B3mo%20lo%20cuentan%203%20medios%20https://prismanews.github.io/prisma/fichas/historia-3.html" target="_blank" rel="noopener">WhatsApp</a> ·
-                <a href="https://twitter.com/intent/tweet?text=En%20Prisma%3A%20Relevante%3A%20Catherine%2C%20pollard%20y%20historia%20%E2%80%94%20c%C3%B3mo%20lo%20cuentan%203%20medios&url=https://prismanews.github.io/prisma/fichas/historia-3.html" target="_blank" rel="noopener">X</a> ·
-                <a href="https://prismanews.github.io/prisma/fichas/historia-3.html" onclick="return copiarEnlacePrisma(this, 'https://prismanews.github.io/prisma/fichas/historia-3.html')">copiar enlace</a> ·
+                <a href="https://wa.me/?text=En%20Prisma%3A%20Hoy%3A%20Abascal%2C%20ser%C3%A1%20y%20congreso%20%E2%80%94%20c%C3%B3mo%20lo%20cuentan%204%20medios%20https://prismanews.github.io/prisma/fichas/historia-3.html" target="_blank" rel="noopener">WhatsApp</a> ·
+                <a href="https://twitter.com/intent/tweet?text=En%20Prisma%3A%20Hoy%3A%20Abascal%2C%20ser%C3%A1%20y%20congreso%20%E2%80%94%20c%C3%B3mo%20lo%20cuentan%204%20medios&url=https://prismanews.github.io/prisma/fichas/historia-3.html" target="_blank" rel="noopener">X</a> ·
+                <a href="https://prismanews.github.io/prisma/#historia-3" onclick="return copiarEnlacePrisma(this, 'https://prismanews.github.io/prisma/#historia-3')">copiar enlace</a> ·
                 <a href="fichas/historia-3.html">ficha</a>
             </p>
             <p class="compartir-historia citar-historia">Para citar:
-                <a href="#" data-cita="En la historia comparada por Prisma sobre Relevante: Catherine, pollard y historia, eldiario.es publicó «La Asamblea de la ONU nombra secretaria general interina a Catherine Pollard» a las 21:17, Europa Press publicó «Catherine Pollard jura su cargo como primera secretaria general en funciones en la historia de la ONU» a las 21:25 y The Objective publicó «Catherine Pollard hace historia al convertirse en la primera mujer al frente de la ONU» a las 22:04 del 23 de diciembre de 2026. La comparación recoge los titulares y horarios disponibles en los feeds analizados. Fuente: Prisma · https://prismanews.github.io/prisma/fichas/historia-3.html · Consultado el 23 de diciembre de 2026." onclick="return copiarCitaPrisma(this)">cita</a> ·
+                <a href="#" data-cita="En la historia comparada por Prisma sobre Hoy: Abascal, será y congreso, Europa Press publicó «Abascal adelanta que, si Vox entra en el Gobierno, estará él en el Ejecutivo» a las 10:30 del 23 de diciembre de 2026, Infolibre publicó «La legislatura arranca bajo el secretismo de PP y Vox y con el 11 de enero en el horizonte de la investidura» a las 15:54 del 23 de diciembre de 2026, El Español publicó «Pedro J: &quot;Si creen que Cayetana será cómplice para menoscabar al Congreso, debe saber que será un hueso duro de roer&quot;» a las 21:40 del 23 de diciembre de 2026 y El Independiente publicó «Abascal &#x27;quema&#x27; a varios ministrables en la renovación del Congreso y alimenta con ello las dudas de si Vox entrará en el Gobierno» a las 00:06 del 24 de diciembre de 2026. La comparación recoge los titulares y horarios disponibles en los feeds analizados. Fuente: Prisma · https://prismanews.github.io/prisma/fichas/historia-3.html · Consultado el 24 de diciembre de 2026." onclick="return copiarCitaPrisma(this)">cita</a> ·
                 <a href="fichas/datos-historia-3.csv" download>datos</a>
             </p>
             <details class="cita-manual">
                 <summary>cita en texto, para copiar a mano</summary>
-                <p>En la historia comparada por Prisma sobre Relevante: Catherine, pollard y historia, eldiario.es publicó «La Asamblea de la ONU nombra secretaria general interina a Catherine Pollard» a las 21:17, Europa Press publicó «Catherine Pollard jura su cargo como primera secretaria general en funciones en la historia de la ONU» a las 21:25 y The Objective publicó «Catherine Pollard hace historia al convertirse en la primera mujer al frente de la ONU» a las 22:04 del 23 de diciembre de 2026. La comparación recoge los titulares y horarios disponibles en los feeds analizados. Fuente: Prisma · https://prismanews.github.io/prisma/fichas/historia-3.html · Consultado el 23 de diciembre de 2026.</p>
+                <p>En la historia comparada por Prisma sobre Hoy: Abascal, será y congreso, Europa Press publicó «Abascal adelanta que, si Vox entra en el Gobierno, estará él en el Ejecutivo» a las 10:30 del 23 de diciembre de 2026, Infolibre publicó «La legislatura arranca bajo el secretismo de PP y Vox y con el 11 de enero en el horizonte de la investidura» a las 15:54 del 23 de diciembre de 2026, El Español publicó «Pedro J: &quot;Si creen que Cayetana será cómplice para menoscabar al Congreso, debe saber que será un hueso duro de roer&quot;» a las 21:40 del 23 de diciembre de 2026 y El Independiente publicó «Abascal &#x27;quema&#x27; a varios ministrables en la renovación del Congreso y alimenta con ello las dudas de si Vox entrará en el Gobierno» a las 00:06 del 24 de diciembre de 2026. La comparación recoge los titulares y horarios disponibles en los feeds analizados. Fuente: Prisma · https://prismanews.github.io/prisma/fichas/historia-3.html · Consultado el 24 de diciembre de 2026.</p>
             </details>
         </div>
 
-        <div class="card" id="historia-4" data-medios="Europa Press,Infolibre">
-            <h2>Hoy: Álvarez, toledo y congreso</h2>
+        <div class="card" id="historia-4" data-medios="[&quot;El Independiente&quot;, &quot;Europa Press&quot;, &quot;Infolibre&quot;]">
+            <h2>Portada: Álvarez, toledo y congreso</h2>
             <div class="resumen">
                 📊 <strong>Resumen IA:</strong>
-                2 medios · tono equilibrado · 
+                3 medios · 4 titulares · tono equilibrado ·
                 enfoque directo
             </div>
             <div class="sesgo-simple">
@@ -362,158 +342,55 @@
                 </div>
 
                 <div class="sesgo-barra">
-                    <div class="barra-progresista" style="width: 24%;"></div>
-                    <div class="barra-conservadora" style="width: 76%;"></div>
+                    <div class="barra-progresista" style="width: 26%;"></div>
+                    <div class="barra-conservadora" style="width: 74%;"></div>
                 </div>
                 <div class="sesgo-etiquetas">
-                    <span>Progresista 24%</span>
-                    <span>Conservador 76%</span>
+                    <span>Progresista 26%</span>
+                    <span>Conservador 74%</span>
                 </div>
+                <p class="sesgo-nota">Porcentaje del conjunto, un voto por medio; cada fila del mapa valora solo ese medio y puede salir «sin señal clara».</p>
 <div class="mapa-enfoques" role="img" aria-label="Mapa de enfoques por medio en esta historia">
 <div class="mapa-eje"><span>← Progresista</span><span>Conservador →</span></div>
+<div class="mapa-fila"><span class="mapa-medio">El Independiente</span><span class="mapa-pista"><span class="mapa-punto cons" style="left: 66%" title="El Independiente: orientación estimada de sus titulares"></span></span></div>
 <div class="mapa-fila"><span class="mapa-medio">Europa Press</span><span class="mapa-pista"><span class="mapa-punto cons" style="left: 73%" title="Europa Press: orientación estimada de sus titulares"></span></span></div>
 <div class="mapa-fila"><span class="mapa-medio">Infolibre</span><span class="mapa-pista"><span class="mapa-punto cons" style="left: 74%" title="Infolibre: orientación estimada de sus titulares"></span></span></div>
 </div>
             </div>
-<p><strong>Europa Press:</strong> <a href="https://www.europapress.es/nacional/noticia-alvarez-toledo-promete-regenerar-congreso-presidir-independencia-espanol-lengua-comun-20261223141331.html" target="_blank" rel="noopener">Álvarez de Toledo busca regenerar el Congreso ejerciendo con "independencia" y con el español como "lengua común"</a> <time class="noticia-fecha" datetime="2026-12-23T13:13:31+00:00">14:13 · hace 8 horas</time></p>
-<p><strong>Europa Press:</strong> <span class="segunda-aportacion">(segunda aportación)</span> <a href="https://www.europapress.es/nacional/noticia-colau-dice-alvarez-toledo-empieza-mal-frente-congreso-le-acusa-querer-confrontar-crispar-20261223150322.html" target="_blank" rel="noopener">Colau dice que Álvarez de Toledo empieza "mal" al frente del Congreso y le acusa de querer confrontar y crispar</a> <time class="noticia-fecha" datetime="2026-12-23T14:03:22+00:00">15:03 · hace 7 horas</time></p>
-<p><strong>Infolibre:</strong> <a href="https://www.infolibre.es/politica/alvarez-toledo-promete-reformar-reglamento-congreso-reivindica-espanol-camara_1_2243242.html" target="_blank" rel="noopener">Álvarez de Toledo promete reformar el Reglamento del Congreso y reivindica el uso del español en la Cámara</a> <time class="noticia-fecha" datetime="2026-12-23T15:15:01+00:00">16:15 · hace 6 horas</time></p>
-<details class="no-cuentan-plegable"><summary>Lo que no cuentan: 19 de 21 medios analizados no han publicado sobre esta historia en los feeds y el periodo analizados</summary><p class="no-cuentan-lista">ABC, Applesfera, El Español, El Independiente, El Mundo, El País, Expansión, Genbeta, HuffPost, Jacobin ES, La Vanguardia, Moncloa.com, OK Diario, The Objective, Trendencias, Verne, Xataka, Yorokobu, eldiario.es</p></details>
+<p><strong>Europa Press:</strong> <a href="https://www.europapress.es/nacional/noticia-alvarez-toledo-promete-regenerar-congreso-presidir-independencia-espanol-lengua-comun-20261223141331.html" target="_blank" rel="noopener">Álvarez de Toledo busca regenerar el Congreso ejerciendo con "independencia" y con el español como "lengua común"</a> <time class="noticia-fecha" datetime="2026-12-23T13:13:31+00:00">14:13 · hace 11 horas</time></p>
+<p><strong>Europa Press:</strong> <span class="segunda-aportacion">(segunda aportación)</span> <a href="https://www.europapress.es/nacional/noticia-colau-dice-alvarez-toledo-empieza-mal-frente-congreso-le-acusa-querer-confrontar-crispar-20261223150322.html" target="_blank" rel="noopener">Colau dice que Álvarez de Toledo empieza "mal" al frente del Congreso y le acusa de querer confrontar y crispar</a> <time class="noticia-fecha" datetime="2026-12-23T14:03:22+00:00">15:03 · hace 10 horas</time></p>
+<p><strong>Infolibre:</strong> <a href="https://www.infolibre.es/politica/alvarez-toledo-promete-reformar-reglamento-congreso-reivindica-espanol-camara_1_2243242.html" target="_blank" rel="noopener">Álvarez de Toledo promete reformar el Reglamento del Congreso y reivindica el uso del español en la Cámara</a> <time class="noticia-fecha" datetime="2026-12-23T15:15:01+00:00">16:15 · hace 9 horas</time></p>
+
+            <details class="ver-mas">
+                <summary>+ 1 noticia más · línea de tiempo completa</summary>
+                <div class="noticias-extra">
+<p><strong>El Independiente:</strong> <a href="https://www.elindependiente.com/espana/2026/12/24/alvarez-de-toledo-arrancara-su-regeneracion-del-congreso-velando-porque-los-ministros-no-se-escaqueen-de-las-sesiones-de-control/" target="_blank" rel="noopener">Álvarez de Toledo arrancará su "regeneración" del Congreso velando porque los ministros no se escaqueen de las sesiones de control</a> <time class="noticia-fecha" datetime="2026-12-23T23:06:00+00:00">00:06 · hace 1 hora</time></p>
+
+                </div>
+            </details>
+<details class="no-cuentan-plegable"><summary>Lo que no cuentan: 15 de 18 medios analizados no han publicado sobre esta historia en los feeds y el periodo analizados</summary><p class="no-cuentan-lista">Applesfera, El Español, El Mundo, El País, Genbeta, HuffPost, Jacobin ES, La Vanguardia, Moncloa.com, OK Diario, The Objective, Trendencias, Xataka, Yorokobu, eldiario.es</p></details>
 
             <p class="compartir-historia">Compartir:
-                <a href="https://wa.me/?text=En%20Prisma%3A%20Hoy%3A%20%C3%81lvarez%2C%20toledo%20y%20congreso%20%E2%80%94%20c%C3%B3mo%20lo%20cuentan%202%20medios%20https://prismanews.github.io/prisma/fichas/historia-4.html" target="_blank" rel="noopener">WhatsApp</a> ·
-                <a href="https://twitter.com/intent/tweet?text=En%20Prisma%3A%20Hoy%3A%20%C3%81lvarez%2C%20toledo%20y%20congreso%20%E2%80%94%20c%C3%B3mo%20lo%20cuentan%202%20medios&url=https://prismanews.github.io/prisma/fichas/historia-4.html" target="_blank" rel="noopener">X</a> ·
-                <a href="https://prismanews.github.io/prisma/fichas/historia-4.html" onclick="return copiarEnlacePrisma(this, 'https://prismanews.github.io/prisma/fichas/historia-4.html')">copiar enlace</a> ·
+                <a href="https://wa.me/?text=En%20Prisma%3A%20Portada%3A%20%C3%81lvarez%2C%20toledo%20y%20congreso%20%E2%80%94%20c%C3%B3mo%20lo%20cuentan%203%20medios%20https://prismanews.github.io/prisma/fichas/historia-4.html" target="_blank" rel="noopener">WhatsApp</a> ·
+                <a href="https://twitter.com/intent/tweet?text=En%20Prisma%3A%20Portada%3A%20%C3%81lvarez%2C%20toledo%20y%20congreso%20%E2%80%94%20c%C3%B3mo%20lo%20cuentan%203%20medios&url=https://prismanews.github.io/prisma/fichas/historia-4.html" target="_blank" rel="noopener">X</a> ·
+                <a href="https://prismanews.github.io/prisma/#historia-4" onclick="return copiarEnlacePrisma(this, 'https://prismanews.github.io/prisma/#historia-4')">copiar enlace</a> ·
                 <a href="fichas/historia-4.html">ficha</a>
             </p>
             <p class="compartir-historia citar-historia">Para citar:
-                <a href="#" data-cita="En la historia comparada por Prisma sobre Hoy: Álvarez, toledo y congreso, Europa Press publicó «Álvarez de Toledo busca regenerar el Congreso ejerciendo con &quot;independencia&quot; y con el español como &quot;lengua común&quot;» a las 14:13 y Infolibre publicó «Álvarez de Toledo promete reformar el Reglamento del Congreso y reivindica el uso del español en la Cámara» a las 16:15 del 23 de diciembre de 2026. La comparación recoge los titulares y horarios disponibles en los feeds analizados. Fuente: Prisma · https://prismanews.github.io/prisma/fichas/historia-4.html · Consultado el 23 de diciembre de 2026." onclick="return copiarCitaPrisma(this)">cita</a> ·
+                <a href="#" data-cita="En la historia comparada por Prisma sobre Portada: Álvarez, toledo y congreso, Europa Press publicó «Álvarez de Toledo busca regenerar el Congreso ejerciendo con &quot;independencia&quot; y con el español como &quot;lengua común&quot;» a las 14:13 del 23 de diciembre de 2026, Infolibre publicó «Álvarez de Toledo promete reformar el Reglamento del Congreso y reivindica el uso del español en la Cámara» a las 16:15 del 23 de diciembre de 2026 y El Independiente publicó «Álvarez de Toledo arrancará su &quot;regeneración&quot; del Congreso velando porque los ministros no se escaqueen de las sesiones de control» a las 00:06 del 24 de diciembre de 2026. La comparación recoge los titulares y horarios disponibles en los feeds analizados. Fuente: Prisma · https://prismanews.github.io/prisma/fichas/historia-4.html · Consultado el 24 de diciembre de 2026." onclick="return copiarCitaPrisma(this)">cita</a> ·
                 <a href="fichas/datos-historia-4.csv" download>datos</a>
             </p>
             <details class="cita-manual">
                 <summary>cita en texto, para copiar a mano</summary>
-                <p>En la historia comparada por Prisma sobre Hoy: Álvarez, toledo y congreso, Europa Press publicó «Álvarez de Toledo busca regenerar el Congreso ejerciendo con &quot;independencia&quot; y con el español como &quot;lengua común&quot;» a las 14:13 y Infolibre publicó «Álvarez de Toledo promete reformar el Reglamento del Congreso y reivindica el uso del español en la Cámara» a las 16:15 del 23 de diciembre de 2026. La comparación recoge los titulares y horarios disponibles en los feeds analizados. Fuente: Prisma · https://prismanews.github.io/prisma/fichas/historia-4.html · Consultado el 23 de diciembre de 2026.</p>
+                <p>En la historia comparada por Prisma sobre Portada: Álvarez, toledo y congreso, Europa Press publicó «Álvarez de Toledo busca regenerar el Congreso ejerciendo con &quot;independencia&quot; y con el español como &quot;lengua común&quot;» a las 14:13 del 23 de diciembre de 2026, Infolibre publicó «Álvarez de Toledo promete reformar el Reglamento del Congreso y reivindica el uso del español en la Cámara» a las 16:15 del 23 de diciembre de 2026 y El Independiente publicó «Álvarez de Toledo arrancará su &quot;regeneración&quot; del Congreso velando porque los ministros no se escaqueen de las sesiones de control» a las 00:06 del 24 de diciembre de 2026. La comparación recoge los titulares y horarios disponibles en los feeds analizados. Fuente: Prisma · https://prismanews.github.io/prisma/fichas/historia-4.html · Consultado el 24 de diciembre de 2026.</p>
             </details>
         </div>
 
-        <div class="card" id="historia-5" data-medios="El Mundo,Europa Press">
-            <h2>En foco: Tregua, ucrania y rusia</h2>
+        <div class="card" id="historia-5" data-medios="[&quot;Europa Press&quot;, &quot;The Objective&quot;, &quot;eldiario.es&quot;]">
+            <h2>En foco: Catherine, pollard y secretaria</h2>
             <div class="resumen">
                 📊 <strong>Resumen IA:</strong>
-                2 medios · tono equilibrado · 
-                enfoque directo
-            </div>
-            <div class="sesgo-simple">
-                <div class="sesgo-header">
-                    <span class="sesgo-texto">⚪ Sin señal ideológica clara</span>
-                    <span class="sesgo-info" title="¿Cómo interpretamos este indicador? PRISMA analiza la similitud del lenguaje de los titulares con referencias de distintos enfoques ideológicos. El resultado es una estimación del encuadre discursivo, no una clasificación definitiva de la noticia. Cuando las señales son débiles, contradictorias o insuficientes, PRISMA evita asignar porcentajes y muestra «Sin señal ideológica clara». Este análisis es experimental y puede contener errores. La orientación de un titular no determina la ideología de un medio ni la veracidad de una información.">ⓘ</span>
-                </div>
-            </div>
-<p><strong>El Mundo:</strong> <a href="https://www.elmundo.es/internacional/2026/12/23/6b2be3eefdddff9f458b45b2.html" target="_blank" rel="noopener">Ucrania llega a Nochebuena con una tregua que expira la noche de Navidad tras otra sangrienta jornada con al menos 15 muertos en ataques rusos contra Zaporiyia y Kiev</a> <time class="noticia-fecha" datetime="2026-12-23T21:07:33+00:00">22:07 · hace 46 minutos</time></p>
-<p><strong>Europa Press:</strong> <a href="https://www.europapress.es/internacional/noticia-rusia-anuncia-comienzo-primera-tregua-navidades-ucrania-20261223221858.html" target="_blank" rel="noopener">Rusia anuncia el comienzo de la primera tregua de estas Navidades en Ucrania</a> <time class="noticia-fecha" datetime="2026-12-23T21:18:58+00:00">22:18 · hace 34 minutos</time></p>
-<details class="no-cuentan-plegable"><summary>Lo que no cuentan: 19 de 21 medios analizados no han publicado sobre esta historia en los feeds y el periodo analizados</summary><p class="no-cuentan-lista">ABC, Applesfera, El Español, El Independiente, El País, Expansión, Genbeta, HuffPost, Infolibre, Jacobin ES, La Vanguardia, Moncloa.com, OK Diario, The Objective, Trendencias, Verne, Xataka, Yorokobu, eldiario.es</p></details>
-
-            <p class="compartir-historia">Compartir:
-                <a href="https://wa.me/?text=En%20Prisma%3A%20En%20foco%3A%20Tregua%2C%20ucrania%20y%20rusia%20%E2%80%94%20c%C3%B3mo%20lo%20cuentan%202%20medios%20https://prismanews.github.io/prisma/fichas/historia-5.html" target="_blank" rel="noopener">WhatsApp</a> ·
-                <a href="https://twitter.com/intent/tweet?text=En%20Prisma%3A%20En%20foco%3A%20Tregua%2C%20ucrania%20y%20rusia%20%E2%80%94%20c%C3%B3mo%20lo%20cuentan%202%20medios&url=https://prismanews.github.io/prisma/fichas/historia-5.html" target="_blank" rel="noopener">X</a> ·
-                <a href="https://prismanews.github.io/prisma/fichas/historia-5.html" onclick="return copiarEnlacePrisma(this, 'https://prismanews.github.io/prisma/fichas/historia-5.html')">copiar enlace</a> ·
-                <a href="fichas/historia-5.html">ficha</a>
-            </p>
-            <p class="compartir-historia citar-historia">Para citar:
-                <a href="#" data-cita="En la historia comparada por Prisma sobre En foco: Tregua, ucrania y rusia, El Mundo publicó «Ucrania llega a Nochebuena con una tregua que expira la noche de Navidad tras otra sangrienta jornada con al menos 15 muertos en ataques rusos contra Zaporiyia y Kiev» a las 22:07 y Europa Press publicó «Rusia anuncia el comienzo de la primera tregua de estas Navidades en Ucrania» a las 22:18 del 23 de diciembre de 2026. La comparación recoge los titulares y horarios disponibles en los feeds analizados. Fuente: Prisma · https://prismanews.github.io/prisma/fichas/historia-5.html · Consultado el 23 de diciembre de 2026." onclick="return copiarCitaPrisma(this)">cita</a> ·
-                <a href="fichas/datos-historia-5.csv" download>datos</a>
-            </p>
-            <details class="cita-manual">
-                <summary>cita en texto, para copiar a mano</summary>
-                <p>En la historia comparada por Prisma sobre En foco: Tregua, ucrania y rusia, El Mundo publicó «Ucrania llega a Nochebuena con una tregua que expira la noche de Navidad tras otra sangrienta jornada con al menos 15 muertos en ataques rusos contra Zaporiyia y Kiev» a las 22:07 y Europa Press publicó «Rusia anuncia el comienzo de la primera tregua de estas Navidades en Ucrania» a las 22:18 del 23 de diciembre de 2026. La comparación recoge los titulares y horarios disponibles en los feeds analizados. Fuente: Prisma · https://prismanews.github.io/prisma/fichas/historia-5.html · Consultado el 23 de diciembre de 2026.</p>
-            </details>
-        </div>
-
-        <div class="card" id="historia-6" data-medios="El País,El Español">
-            <h2>Claves: Banco, central y primer</h2>
-            <div class="resumen">
-                📊 <strong>Resumen IA:</strong>
-                2 medios · tono equilibrado · 
-                enfoque directo
-            </div>
-            <div class="sesgo-simple">
-                <div class="sesgo-header">
-                    <span class="sesgo-texto">🟠 Enfoque ligeramente conservador</span>
-                    <span class="sesgo-info" title="¿Cómo interpretamos este indicador? PRISMA analiza la similitud del lenguaje de los titulares con referencias de distintos enfoques ideológicos. El resultado es una estimación del encuadre discursivo, no una clasificación definitiva de la noticia. Cuando las señales son débiles, contradictorias o insuficientes, PRISMA evita asignar porcentajes y muestra «Sin señal ideológica clara». Este análisis es experimental y puede contener errores. La orientación de un titular no determina la ideología de un medio ni la veracidad de una información.">ⓘ</span>
-                </div>
-
-                <div class="sesgo-barra">
-                    <div class="barra-progresista" style="width: 34%;"></div>
-                    <div class="barra-conservadora" style="width: 66%;"></div>
-                </div>
-                <div class="sesgo-etiquetas">
-                    <span>Progresista 34%</span>
-                    <span>Conservador 66%</span>
-                </div>
-<div class="mapa-enfoques" role="img" aria-label="Mapa de enfoques por medio en esta historia">
-<div class="mapa-eje"><span>← Progresista</span><span>Conservador →</span></div>
-<div class="mapa-fila"><span class="mapa-medio">El País</span><span class="mapa-pista"><span class="mapa-punto cons" style="left: 66%" title="El País: orientación estimada de sus titulares"></span></span></div>
-<div class="mapa-fila"><span class="mapa-medio">El Español</span><span class="mapa-pista"><span class="mapa-sin-senal">enfoque mixto</span></span></div>
-</div>
-            </div>
-<p><strong>El País:</strong> <a href="https://elpais.com/internacional/2026-12-23/la-lista-estudiantil-de-serbia-elige-a-un-exgobernador-del-banco-central-como-candidato-a-primer-ministro.html" target="_blank" rel="noopener">La Lista Estudiantil de Serbia elige a un exgobernador del banco central como candidato a primer ministro</a> <time class="noticia-fecha" datetime="2026-12-23T18:38:02+00:00">19:38 · hace 3 horas</time></p>
-<p><strong>El Español:</strong> <a href="https://www.elespanol.com/mundo/europa/20261223/estudiantes-eligen-exjefe-banco-central-dejan-soskic-primer-ministro-cerrar-vucic-serbia/1003744506296_0.html" target="_blank" rel="noopener">Los estudiantes eligen al exjefe del Banco Central Dejan Soskic como primer ministro para cerrar la era de Vucic en Serbia</a> <time class="noticia-fecha" datetime="2026-12-23T21:16:49+00:00">22:16 · hace 36 minutos</time></p>
-<details class="no-cuentan-plegable"><summary>Lo que no cuentan: 19 de 21 medios analizados no han publicado sobre esta historia en los feeds y el periodo analizados</summary><p class="no-cuentan-lista">ABC, Applesfera, El Independiente, El Mundo, Europa Press, Expansión, Genbeta, HuffPost, Infolibre, Jacobin ES, La Vanguardia, Moncloa.com, OK Diario, The Objective, Trendencias, Verne, Xataka, Yorokobu, eldiario.es</p></details>
-
-            <p class="compartir-historia">Compartir:
-                <a href="https://wa.me/?text=En%20Prisma%3A%20Claves%3A%20Banco%2C%20central%20y%20primer%20%E2%80%94%20c%C3%B3mo%20lo%20cuentan%202%20medios%20https://prismanews.github.io/prisma/fichas/historia-6.html" target="_blank" rel="noopener">WhatsApp</a> ·
-                <a href="https://twitter.com/intent/tweet?text=En%20Prisma%3A%20Claves%3A%20Banco%2C%20central%20y%20primer%20%E2%80%94%20c%C3%B3mo%20lo%20cuentan%202%20medios&url=https://prismanews.github.io/prisma/fichas/historia-6.html" target="_blank" rel="noopener">X</a> ·
-                <a href="https://prismanews.github.io/prisma/fichas/historia-6.html" onclick="return copiarEnlacePrisma(this, 'https://prismanews.github.io/prisma/fichas/historia-6.html')">copiar enlace</a> ·
-                <a href="fichas/historia-6.html">ficha</a>
-            </p>
-            <p class="compartir-historia citar-historia">Para citar:
-                <a href="#" data-cita="En la historia comparada por Prisma sobre Claves: Banco, central y primer, El País publicó «La Lista Estudiantil de Serbia elige a un exgobernador del banco central como candidato a primer ministro» a las 19:38 y El Español publicó «Los estudiantes eligen al exjefe del Banco Central Dejan Soskic como primer ministro para cerrar la era de Vucic en Serbia» a las 22:16 del 23 de diciembre de 2026. La comparación recoge los titulares y horarios disponibles en los feeds analizados. Fuente: Prisma · https://prismanews.github.io/prisma/fichas/historia-6.html · Consultado el 23 de diciembre de 2026." onclick="return copiarCitaPrisma(this)">cita</a> ·
-                <a href="fichas/datos-historia-6.csv" download>datos</a>
-            </p>
-            <details class="cita-manual">
-                <summary>cita en texto, para copiar a mano</summary>
-                <p>En la historia comparada por Prisma sobre Claves: Banco, central y primer, El País publicó «La Lista Estudiantil de Serbia elige a un exgobernador del banco central como candidato a primer ministro» a las 19:38 y El Español publicó «Los estudiantes eligen al exjefe del Banco Central Dejan Soskic como primer ministro para cerrar la era de Vucic en Serbia» a las 22:16 del 23 de diciembre de 2026. La comparación recoge los titulares y horarios disponibles en los feeds analizados. Fuente: Prisma · https://prismanews.github.io/prisma/fichas/historia-6.html · Consultado el 23 de diciembre de 2026.</p>
-            </details>
-        </div>
-
-        <div class="card" id="historia-7" data-medios="OK Diario,Xataka">
-            <h2>Relevante: Nasa, últimas y imágenes</h2>
-            <div class="resumen">
-                📊 <strong>Resumen IA:</strong>
-                2 medios · tono equilibrado · 
-                enfoque directo
-            </div>
-            <div class="sesgo-simple">
-                <div class="sesgo-header">
-                    <span class="sesgo-texto">⚪ Sin señal ideológica clara</span>
-                    <span class="sesgo-info" title="¿Cómo interpretamos este indicador? PRISMA analiza la similitud del lenguaje de los titulares con referencias de distintos enfoques ideológicos. El resultado es una estimación del encuadre discursivo, no una clasificación definitiva de la noticia. Cuando las señales son débiles, contradictorias o insuficientes, PRISMA evita asignar porcentajes y muestra «Sin señal ideológica clara». Este análisis es experimental y puede contener errores. La orientación de un titular no determina la ideología de un medio ni la veracidad de una información.">ⓘ</span>
-                </div>
-            </div>
-<p><strong>Xataka:</strong> <a href="https://www.xataka.com/espacio/nasa-ha-mirado-tierra-como-harian-unos-extraterrestres-reflejo-mar-nos-delata" target="_blank" rel="noopener">La NASA ha mirado la Tierra como lo harían unos extraterrestres, y el reflejo del mar nos delata</a> <time class="noticia-fecha" datetime="2026-12-23T19:00:29+00:00">20:00 · hace 2 horas</time></p>
-<p><strong>OK Diario:</strong> <a href="https://okdiario.com/techy/nasa-mars-odyssey-ultimas-imagenes-marte-fin-mision-21460716" target="_blank" rel="noopener">Las últimas imágenes de Mars Odyssey: la NASA despide a la nave que pasó 25 años cartografiando Marte</a> <time class="noticia-fecha" datetime="2026-12-23T20:52:48+00:00">21:52 · hace 1 hora</time></p>
-<details class="no-cuentan-plegable"><summary>Lo que no cuentan: 19 de 21 medios analizados no han publicado sobre esta historia en los feeds y el periodo analizados</summary><p class="no-cuentan-lista">ABC, Applesfera, El Español, El Independiente, El Mundo, El País, Europa Press, Expansión, Genbeta, HuffPost, Infolibre, Jacobin ES, La Vanguardia, Moncloa.com, The Objective, Trendencias, Verne, Yorokobu, eldiario.es</p></details>
-
-            <p class="compartir-historia">Compartir:
-                <a href="https://wa.me/?text=En%20Prisma%3A%20Relevante%3A%20Nasa%2C%20%C3%BAltimas%20y%20im%C3%A1genes%20%E2%80%94%20c%C3%B3mo%20lo%20cuentan%202%20medios%20https://prismanews.github.io/prisma/fichas/historia-7.html" target="_blank" rel="noopener">WhatsApp</a> ·
-                <a href="https://twitter.com/intent/tweet?text=En%20Prisma%3A%20Relevante%3A%20Nasa%2C%20%C3%BAltimas%20y%20im%C3%A1genes%20%E2%80%94%20c%C3%B3mo%20lo%20cuentan%202%20medios&url=https://prismanews.github.io/prisma/fichas/historia-7.html" target="_blank" rel="noopener">X</a> ·
-                <a href="https://prismanews.github.io/prisma/fichas/historia-7.html" onclick="return copiarEnlacePrisma(this, 'https://prismanews.github.io/prisma/fichas/historia-7.html')">copiar enlace</a> ·
-                <a href="fichas/historia-7.html">ficha</a>
-            </p>
-            <p class="compartir-historia citar-historia">Para citar:
-                <a href="#" data-cita="En la historia comparada por Prisma sobre Relevante: Nasa, últimas y imágenes, Xataka publicó «La NASA ha mirado la Tierra como lo harían unos extraterrestres, y el reflejo del mar nos delata» a las 20:00 y OK Diario publicó «Las últimas imágenes de Mars Odyssey: la NASA despide a la nave que pasó 25 años cartografiando Marte» a las 21:52 del 23 de diciembre de 2026. La comparación recoge los titulares y horarios disponibles en los feeds analizados. Fuente: Prisma · https://prismanews.github.io/prisma/fichas/historia-7.html · Consultado el 23 de diciembre de 2026." onclick="return copiarCitaPrisma(this)">cita</a> ·
-                <a href="fichas/datos-historia-7.csv" download>datos</a>
-            </p>
-            <details class="cita-manual">
-                <summary>cita en texto, para copiar a mano</summary>
-                <p>En la historia comparada por Prisma sobre Relevante: Nasa, últimas y imágenes, Xataka publicó «La NASA ha mirado la Tierra como lo harían unos extraterrestres, y el reflejo del mar nos delata» a las 20:00 y OK Diario publicó «Las últimas imágenes de Mars Odyssey: la NASA despide a la nave que pasó 25 años cartografiando Marte» a las 21:52 del 23 de diciembre de 2026. La comparación recoge los titulares y horarios disponibles en los feeds analizados. Fuente: Prisma · https://prismanews.github.io/prisma/fichas/historia-7.html · Consultado el 23 de diciembre de 2026.</p>
-            </details>
-        </div>
-
-        <div class="card" id="historia-8" data-medios="HuffPost,El País">
-            <h2>Portada: Comprobar, miércoles y diciembre</h2>
-            <div class="resumen">
-                📊 <strong>Resumen IA:</strong>
-                2 medios · tono equilibrado · 
+                3 medios · 3 titulares · tono equilibrado ·
                 enfoque directo
             </div>
             <div class="sesgo-simple">
@@ -522,31 +399,32 @@
                     <span class="sesgo-info" title="¿Cómo interpretamos este indicador? PRISMA analiza la similitud del lenguaje de los titulares con referencias de distintos enfoques ideológicos. El resultado es una estimación del encuadre discursivo, no una clasificación definitiva de la noticia. Cuando las señales son débiles, contradictorias o insuficientes, PRISMA evita asignar porcentajes y muestra «Sin señal ideológica clara». Este análisis es experimental y puede contener errores. La orientación de un titular no determina la ideología de un medio ni la veracidad de una información.">ⓘ</span>
                 </div>
             </div>
-<p><strong>HuffPost:</strong> <a href="https://www.huffingtonpost.es/loterias/comprobar-bonoloto-hoy-resultado-miercoles-23-diciembre-numeros-premiados-f202612.html" target="_blank" rel="noopener">Comprobar Bonoloto hoy: resultado del miércoles 23 de diciembre y números premiados</a> <time class="noticia-fecha" datetime="2026-12-23T19:37:23+00:00">20:37 · hace 2 horas</time></p>
-<p><strong>El País:</strong> <a href="https://elpais.com/sorteos/2026-12-23/cupon-diario-de-la-once-comprobar-sorteo-del-miercoles-23-de-diciembre.html" target="_blank" rel="noopener">Cupón diario de la ONCE: comprobar sorteo del miércoles 23 de diciembre</a> <time class="noticia-fecha" datetime="2026-12-23T20:27:10+00:00">21:27 · hace 1 hora</time></p>
-<details class="no-cuentan-plegable"><summary>Lo que no cuentan: 19 de 21 medios analizados no han publicado sobre esta historia en los feeds y el periodo analizados</summary><p class="no-cuentan-lista">ABC, Applesfera, El Español, El Independiente, El Mundo, Europa Press, Expansión, Genbeta, Infolibre, Jacobin ES, La Vanguardia, Moncloa.com, OK Diario, The Objective, Trendencias, Verne, Xataka, Yorokobu, eldiario.es</p></details>
+<p><strong>eldiario.es:</strong> <a href="https://www.eldiario.es/internacional/asamblea-onu-nombra-secretaria-general-interina-catherine-pollard_1_13757372.html" target="_blank" rel="noopener">La Asamblea de la ONU nombra secretaria general interina a Catherine Pollard</a> <time class="noticia-fecha" datetime="2026-12-23T20:17:36+00:00">21:17 · hace 4 horas</time></p>
+<p><strong>Europa Press:</strong> <a href="https://www.europapress.es/internacional/noticia-catherine-pollard-jura-cargo-primera-secretaria-general-funciones-historia-onu-20261223212547.html" target="_blank" rel="noopener">Catherine Pollard jura su cargo como primera secretaria general en funciones en la historia de la ONU</a> <time class="noticia-fecha" datetime="2026-12-23T20:25:47+00:00">21:25 · hace 4 horas</time></p>
+<p><strong>The Objective:</strong> <a href="https://theobjective.com/internacional/2026-12-23/catherine-pollard-historia-primera-mujer-frente-onu/" target="_blank" rel="noopener">Catherine Pollard hace historia al convertirse en la primera mujer al frente de la ONU</a> <time class="noticia-fecha" datetime="2026-12-23T21:04:17+00:00">22:04 · hace 3 horas</time></p>
+<details class="no-cuentan-plegable"><summary>Lo que no cuentan: 15 de 18 medios analizados no han publicado sobre esta historia en los feeds y el periodo analizados</summary><p class="no-cuentan-lista">Applesfera, El Español, El Independiente, El Mundo, El País, Genbeta, HuffPost, Infolibre, Jacobin ES, La Vanguardia, Moncloa.com, OK Diario, Trendencias, Xataka, Yorokobu</p></details>
 
             <p class="compartir-historia">Compartir:
-                <a href="https://wa.me/?text=En%20Prisma%3A%20Portada%3A%20Comprobar%2C%20mi%C3%A9rcoles%20y%20diciembre%20%E2%80%94%20c%C3%B3mo%20lo%20cuentan%202%20medios%20https://prismanews.github.io/prisma/fichas/historia-8.html" target="_blank" rel="noopener">WhatsApp</a> ·
-                <a href="https://twitter.com/intent/tweet?text=En%20Prisma%3A%20Portada%3A%20Comprobar%2C%20mi%C3%A9rcoles%20y%20diciembre%20%E2%80%94%20c%C3%B3mo%20lo%20cuentan%202%20medios&url=https://prismanews.github.io/prisma/fichas/historia-8.html" target="_blank" rel="noopener">X</a> ·
-                <a href="https://prismanews.github.io/prisma/fichas/historia-8.html" onclick="return copiarEnlacePrisma(this, 'https://prismanews.github.io/prisma/fichas/historia-8.html')">copiar enlace</a> ·
-                <a href="fichas/historia-8.html">ficha</a>
+                <a href="https://wa.me/?text=En%20Prisma%3A%20En%20foco%3A%20Catherine%2C%20pollard%20y%20secretaria%20%E2%80%94%20c%C3%B3mo%20lo%20cuentan%203%20medios%20https://prismanews.github.io/prisma/fichas/historia-5.html" target="_blank" rel="noopener">WhatsApp</a> ·
+                <a href="https://twitter.com/intent/tweet?text=En%20Prisma%3A%20En%20foco%3A%20Catherine%2C%20pollard%20y%20secretaria%20%E2%80%94%20c%C3%B3mo%20lo%20cuentan%203%20medios&url=https://prismanews.github.io/prisma/fichas/historia-5.html" target="_blank" rel="noopener">X</a> ·
+                <a href="https://prismanews.github.io/prisma/#historia-5" onclick="return copiarEnlacePrisma(this, 'https://prismanews.github.io/prisma/#historia-5')">copiar enlace</a> ·
+                <a href="fichas/historia-5.html">ficha</a>
             </p>
             <p class="compartir-historia citar-historia">Para citar:
-                <a href="#" data-cita="En la historia comparada por Prisma sobre Portada: Comprobar, miércoles y diciembre, HuffPost publicó «Comprobar Bonoloto hoy: resultado del miércoles 23 de diciembre y números premiados» a las 20:37 y El País publicó «Cupón diario de la ONCE: comprobar sorteo del miércoles 23 de diciembre» a las 21:27 del 23 de diciembre de 2026. La comparación recoge los titulares y horarios disponibles en los feeds analizados. Fuente: Prisma · https://prismanews.github.io/prisma/fichas/historia-8.html · Consultado el 23 de diciembre de 2026." onclick="return copiarCitaPrisma(this)">cita</a> ·
-                <a href="fichas/datos-historia-8.csv" download>datos</a>
+                <a href="#" data-cita="En la historia comparada por Prisma sobre En foco: Catherine, pollard y secretaria, eldiario.es publicó «La Asamblea de la ONU nombra secretaria general interina a Catherine Pollard» a las 21:17, Europa Press publicó «Catherine Pollard jura su cargo como primera secretaria general en funciones en la historia de la ONU» a las 21:25 y The Objective publicó «Catherine Pollard hace historia al convertirse en la primera mujer al frente de la ONU» a las 22:04 del 23 de diciembre de 2026. La comparación recoge los titulares y horarios disponibles en los feeds analizados. Fuente: Prisma · https://prismanews.github.io/prisma/fichas/historia-5.html · Consultado el 24 de diciembre de 2026." onclick="return copiarCitaPrisma(this)">cita</a> ·
+                <a href="fichas/datos-historia-5.csv" download>datos</a>
             </p>
             <details class="cita-manual">
                 <summary>cita en texto, para copiar a mano</summary>
-                <p>En la historia comparada por Prisma sobre Portada: Comprobar, miércoles y diciembre, HuffPost publicó «Comprobar Bonoloto hoy: resultado del miércoles 23 de diciembre y números premiados» a las 20:37 y El País publicó «Cupón diario de la ONCE: comprobar sorteo del miércoles 23 de diciembre» a las 21:27 del 23 de diciembre de 2026. La comparación recoge los titulares y horarios disponibles en los feeds analizados. Fuente: Prisma · https://prismanews.github.io/prisma/fichas/historia-8.html · Consultado el 23 de diciembre de 2026.</p>
+                <p>En la historia comparada por Prisma sobre En foco: Catherine, pollard y secretaria, eldiario.es publicó «La Asamblea de la ONU nombra secretaria general interina a Catherine Pollard» a las 21:17, Europa Press publicó «Catherine Pollard jura su cargo como primera secretaria general en funciones en la historia de la ONU» a las 21:25 y The Objective publicó «Catherine Pollard hace historia al convertirse en la primera mujer al frente de la ONU» a las 22:04 del 23 de diciembre de 2026. La comparación recoge los titulares y horarios disponibles en los feeds analizados. Fuente: Prisma · https://prismanews.github.io/prisma/fichas/historia-5.html · Consultado el 24 de diciembre de 2026.</p>
             </details>
         </div>
 
-        <div class="card" id="historia-9" data-medios="eldiario.es,El Español">
-            <h2>Portada: Dron, finlandia y fuerza</h2>
+        <div class="card" id="historia-6" data-medios="[&quot;El Español&quot;, &quot;HuffPost&quot;]">
+            <h2>En foco: Estados, unidos y china</h2>
             <div class="resumen">
                 📊 <strong>Resumen IA:</strong>
-                2 medios · tono equilibrado · 
+                2 medios · 2 titulares · tono equilibrado ·
                 enfoque directo
             </div>
             <div class="sesgo-simple">
@@ -555,31 +433,130 @@
                     <span class="sesgo-info" title="¿Cómo interpretamos este indicador? PRISMA analiza la similitud del lenguaje de los titulares con referencias de distintos enfoques ideológicos. El resultado es una estimación del encuadre discursivo, no una clasificación definitiva de la noticia. Cuando las señales son débiles, contradictorias o insuficientes, PRISMA evita asignar porcentajes y muestra «Sin señal ideológica clara». Este análisis es experimental y puede contener errores. La orientación de un titular no determina la ideología de un medio ni la veracidad de una información.">ⓘ</span>
                 </div>
             </div>
-<p><strong>El Español:</strong> <a href="https://www.elespanol.com/observatorio-defensa/20261223/cazas-f-18-finlandia-derriban-misil-aim-120-dron-ruso-penetrado-espacio-aereo/1003744506043_0.html" target="_blank" rel="noopener">Dos cazas F-18 de Finlandia derriban con un misil AIM-120 un dron ruso que había penetrado en su espacio aéreo</a> <time class="noticia-fecha" datetime="2026-12-23T17:11:52+00:00">18:11 · hace 4 horas</time></p>
-<p><strong>eldiario.es:</strong> <a href="https://www.eldiario.es/internacional/fuerza-aerea-finlandesa-confirma-dron-derribado-finlandia-procedia-rusia_1_13757342.html" target="_blank" rel="noopener">La Fuerza Aérea finlandesa confirma que el dron derribado en Finlandia procedía de Rusia</a> <time class="noticia-fecha" datetime="2026-12-23T19:20:51+00:00">20:20 · hace 2 horas</time></p>
-<details class="no-cuentan-plegable"><summary>Lo que no cuentan: 19 de 21 medios analizados no han publicado sobre esta historia en los feeds y el periodo analizados</summary><p class="no-cuentan-lista">ABC, Applesfera, El Independiente, El Mundo, El País, Europa Press, Expansión, Genbeta, HuffPost, Infolibre, Jacobin ES, La Vanguardia, Moncloa.com, OK Diario, The Objective, Trendencias, Verne, Xataka, Yorokobu</p></details>
+<p><strong>El Español:</strong> <a href="https://www.elespanol.com/invertia/economia/macroeconomia/20261223/unidos-china-acuerdan-extender-meses-tregua-comercial/1003744506338_0.html" target="_blank" rel="noopener">Estados Unidos y China acuerdan extender seis meses la tregua comercial</a> <time class="noticia-fecha" datetime="2026-12-23T21:35:04+00:00">22:35 · hace 2 horas</time></p>
+<p><strong>HuffPost:</strong> <a href="https://www.huffingtonpost.es/global/trump-xi-jinping-dan-otros-seis-meses-margen-tregua-comercial-estados-unidos-china-f202612.html" target="_blank" rel="noopener">Trump y Xi Jinping dan otros seis meses de margen a la tregua comercial entre Estados Unidos y China</a> <time class="noticia-fecha" datetime="2026-12-23T23:29:23+00:00">00:29 · hace 1 hora</time></p>
+<details class="no-cuentan-plegable"><summary>Lo que no cuentan: 16 de 18 medios analizados no han publicado sobre esta historia en los feeds y el periodo analizados</summary><p class="no-cuentan-lista">Applesfera, El Independiente, El Mundo, El País, Europa Press, Genbeta, Infolibre, Jacobin ES, La Vanguardia, Moncloa.com, OK Diario, The Objective, Trendencias, Xataka, Yorokobu, eldiario.es</p></details>
 
             <p class="compartir-historia">Compartir:
-                <a href="https://wa.me/?text=En%20Prisma%3A%20Portada%3A%20Dron%2C%20finlandia%20y%20fuerza%20%E2%80%94%20c%C3%B3mo%20lo%20cuentan%202%20medios%20https://prismanews.github.io/prisma/fichas/historia-9.html" target="_blank" rel="noopener">WhatsApp</a> ·
-                <a href="https://twitter.com/intent/tweet?text=En%20Prisma%3A%20Portada%3A%20Dron%2C%20finlandia%20y%20fuerza%20%E2%80%94%20c%C3%B3mo%20lo%20cuentan%202%20medios&url=https://prismanews.github.io/prisma/fichas/historia-9.html" target="_blank" rel="noopener">X</a> ·
-                <a href="https://prismanews.github.io/prisma/fichas/historia-9.html" onclick="return copiarEnlacePrisma(this, 'https://prismanews.github.io/prisma/fichas/historia-9.html')">copiar enlace</a> ·
+                <a href="https://wa.me/?text=En%20Prisma%3A%20En%20foco%3A%20Estados%2C%20unidos%20y%20china%20%E2%80%94%20c%C3%B3mo%20lo%20cuentan%202%20medios%20https://prismanews.github.io/prisma/fichas/historia-6.html" target="_blank" rel="noopener">WhatsApp</a> ·
+                <a href="https://twitter.com/intent/tweet?text=En%20Prisma%3A%20En%20foco%3A%20Estados%2C%20unidos%20y%20china%20%E2%80%94%20c%C3%B3mo%20lo%20cuentan%202%20medios&url=https://prismanews.github.io/prisma/fichas/historia-6.html" target="_blank" rel="noopener">X</a> ·
+                <a href="https://prismanews.github.io/prisma/#historia-6" onclick="return copiarEnlacePrisma(this, 'https://prismanews.github.io/prisma/#historia-6')">copiar enlace</a> ·
+                <a href="fichas/historia-6.html">ficha</a>
+            </p>
+            <p class="compartir-historia citar-historia">Para citar:
+                <a href="#" data-cita="En la historia comparada por Prisma sobre En foco: Estados, unidos y china, El Español publicó «Estados Unidos y China acuerdan extender seis meses la tregua comercial» a las 22:35 del 23 de diciembre de 2026 y HuffPost publicó «Trump y Xi Jinping dan otros seis meses de margen a la tregua comercial entre Estados Unidos y China» a las 00:29 del 24 de diciembre de 2026. La comparación recoge los titulares y horarios disponibles en los feeds analizados. Fuente: Prisma · https://prismanews.github.io/prisma/fichas/historia-6.html · Consultado el 24 de diciembre de 2026." onclick="return copiarCitaPrisma(this)">cita</a> ·
+                <a href="fichas/datos-historia-6.csv" download>datos</a>
+            </p>
+            <details class="cita-manual">
+                <summary>cita en texto, para copiar a mano</summary>
+                <p>En la historia comparada por Prisma sobre En foco: Estados, unidos y china, El Español publicó «Estados Unidos y China acuerdan extender seis meses la tregua comercial» a las 22:35 del 23 de diciembre de 2026 y HuffPost publicó «Trump y Xi Jinping dan otros seis meses de margen a la tregua comercial entre Estados Unidos y China» a las 00:29 del 24 de diciembre de 2026. La comparación recoge los titulares y horarios disponibles en los feeds analizados. Fuente: Prisma · https://prismanews.github.io/prisma/fichas/historia-6.html · Consultado el 24 de diciembre de 2026.</p>
+            </details>
+        </div>
+
+        <div class="card" id="historia-7" data-medios="[&quot;OK Diario&quot;, &quot;Xataka&quot;]">
+            <h2>En foco: Nasa, mirado y tierra</h2>
+            <div class="resumen">
+                📊 <strong>Resumen IA:</strong>
+                2 medios · 2 titulares · tono equilibrado ·
+                enfoque directo
+            </div>
+            <div class="sesgo-simple">
+                <div class="sesgo-header">
+                    <span class="sesgo-texto">⚪ Sin señal ideológica clara</span>
+                    <span class="sesgo-info" title="¿Cómo interpretamos este indicador? PRISMA analiza la similitud del lenguaje de los titulares con referencias de distintos enfoques ideológicos. El resultado es una estimación del encuadre discursivo, no una clasificación definitiva de la noticia. Cuando las señales son débiles, contradictorias o insuficientes, PRISMA evita asignar porcentajes y muestra «Sin señal ideológica clara». Este análisis es experimental y puede contener errores. La orientación de un titular no determina la ideología de un medio ni la veracidad de una información.">ⓘ</span>
+                </div>
+            </div>
+<p><strong>Xataka:</strong> <a href="https://www.xataka.com/espacio/nasa-ha-mirado-tierra-como-harian-unos-extraterrestres-reflejo-mar-nos-delata" target="_blank" rel="noopener">La NASA ha mirado la Tierra como lo harían unos extraterrestres, y el reflejo del mar nos delata</a> <time class="noticia-fecha" datetime="2026-12-23T19:00:29+00:00">20:00 · hace 5 horas</time></p>
+<p><strong>OK Diario:</strong> <a href="https://okdiario.com/techy/nasa-mars-odyssey-ultimas-imagenes-marte-fin-mision-21460716" target="_blank" rel="noopener">Las últimas imágenes de Mars Odyssey: la NASA despide a la nave que pasó 25 años cartografiando Marte</a> <time class="noticia-fecha" datetime="2026-12-23T20:52:48+00:00">21:52 · hace 3 horas</time></p>
+<details class="no-cuentan-plegable"><summary>Lo que no cuentan: 16 de 18 medios analizados no han publicado sobre esta historia en los feeds y el periodo analizados</summary><p class="no-cuentan-lista">Applesfera, El Español, El Independiente, El Mundo, El País, Europa Press, Genbeta, HuffPost, Infolibre, Jacobin ES, La Vanguardia, Moncloa.com, The Objective, Trendencias, Yorokobu, eldiario.es</p></details>
+
+            <p class="compartir-historia">Compartir:
+                <a href="https://wa.me/?text=En%20Prisma%3A%20En%20foco%3A%20Nasa%2C%20mirado%20y%20tierra%20%E2%80%94%20c%C3%B3mo%20lo%20cuentan%202%20medios%20https://prismanews.github.io/prisma/fichas/historia-7.html" target="_blank" rel="noopener">WhatsApp</a> ·
+                <a href="https://twitter.com/intent/tweet?text=En%20Prisma%3A%20En%20foco%3A%20Nasa%2C%20mirado%20y%20tierra%20%E2%80%94%20c%C3%B3mo%20lo%20cuentan%202%20medios&url=https://prismanews.github.io/prisma/fichas/historia-7.html" target="_blank" rel="noopener">X</a> ·
+                <a href="https://prismanews.github.io/prisma/#historia-7" onclick="return copiarEnlacePrisma(this, 'https://prismanews.github.io/prisma/#historia-7')">copiar enlace</a> ·
+                <a href="fichas/historia-7.html">ficha</a>
+            </p>
+            <p class="compartir-historia citar-historia">Para citar:
+                <a href="#" data-cita="En la historia comparada por Prisma sobre En foco: Nasa, mirado y tierra, Xataka publicó «La NASA ha mirado la Tierra como lo harían unos extraterrestres, y el reflejo del mar nos delata» a las 20:00 y OK Diario publicó «Las últimas imágenes de Mars Odyssey: la NASA despide a la nave que pasó 25 años cartografiando Marte» a las 21:52 del 23 de diciembre de 2026. La comparación recoge los titulares y horarios disponibles en los feeds analizados. Fuente: Prisma · https://prismanews.github.io/prisma/fichas/historia-7.html · Consultado el 24 de diciembre de 2026." onclick="return copiarCitaPrisma(this)">cita</a> ·
+                <a href="fichas/datos-historia-7.csv" download>datos</a>
+            </p>
+            <details class="cita-manual">
+                <summary>cita en texto, para copiar a mano</summary>
+                <p>En la historia comparada por Prisma sobre En foco: Nasa, mirado y tierra, Xataka publicó «La NASA ha mirado la Tierra como lo harían unos extraterrestres, y el reflejo del mar nos delata» a las 20:00 y OK Diario publicó «Las últimas imágenes de Mars Odyssey: la NASA despide a la nave que pasó 25 años cartografiando Marte» a las 21:52 del 23 de diciembre de 2026. La comparación recoge los titulares y horarios disponibles en los feeds analizados. Fuente: Prisma · https://prismanews.github.io/prisma/fichas/historia-7.html · Consultado el 24 de diciembre de 2026.</p>
+            </details>
+        </div>
+
+        <div class="card" id="historia-8" data-medios="[&quot;El País&quot;, &quot;HuffPost&quot;]">
+            <h2>Claves: Comprobar, miércoles y diciembre</h2>
+            <div class="resumen">
+                📊 <strong>Resumen IA:</strong>
+                2 medios · 2 titulares · tono equilibrado ·
+                enfoque directo
+            </div>
+            <div class="sesgo-simple">
+                <div class="sesgo-header">
+                    <span class="sesgo-texto">⚪ Enfoque mixto</span>
+                    <span class="sesgo-info" title="¿Cómo interpretamos este indicador? PRISMA analiza la similitud del lenguaje de los titulares con referencias de distintos enfoques ideológicos. El resultado es una estimación del encuadre discursivo, no una clasificación definitiva de la noticia. Cuando las señales son débiles, contradictorias o insuficientes, PRISMA evita asignar porcentajes y muestra «Sin señal ideológica clara». Este análisis es experimental y puede contener errores. La orientación de un titular no determina la ideología de un medio ni la veracidad de una información.">ⓘ</span>
+                </div>
+            </div>
+<p><strong>HuffPost:</strong> <a href="https://www.huffingtonpost.es/loterias/comprobar-bonoloto-hoy-resultado-miercoles-23-diciembre-numeros-premiados-f202612.html" target="_blank" rel="noopener">Comprobar Bonoloto hoy: resultado del miércoles 23 de diciembre y números premiados</a> <time class="noticia-fecha" datetime="2026-12-23T19:37:23+00:00">20:37 · hace 4 horas</time></p>
+<p><strong>El País:</strong> <a href="https://elpais.com/sorteos/2026-12-23/cupon-diario-de-la-once-comprobar-sorteo-del-miercoles-23-de-diciembre.html" target="_blank" rel="noopener">Cupón diario de la ONCE: comprobar sorteo del miércoles 23 de diciembre</a> <time class="noticia-fecha" datetime="2026-12-23T20:27:10+00:00">21:27 · hace 4 horas</time></p>
+<details class="no-cuentan-plegable"><summary>Lo que no cuentan: 16 de 18 medios analizados no han publicado sobre esta historia en los feeds y el periodo analizados</summary><p class="no-cuentan-lista">Applesfera, El Español, El Independiente, El Mundo, Europa Press, Genbeta, Infolibre, Jacobin ES, La Vanguardia, Moncloa.com, OK Diario, The Objective, Trendencias, Xataka, Yorokobu, eldiario.es</p></details>
+
+            <p class="compartir-historia">Compartir:
+                <a href="https://wa.me/?text=En%20Prisma%3A%20Claves%3A%20Comprobar%2C%20mi%C3%A9rcoles%20y%20diciembre%20%E2%80%94%20c%C3%B3mo%20lo%20cuentan%202%20medios%20https://prismanews.github.io/prisma/fichas/historia-8.html" target="_blank" rel="noopener">WhatsApp</a> ·
+                <a href="https://twitter.com/intent/tweet?text=En%20Prisma%3A%20Claves%3A%20Comprobar%2C%20mi%C3%A9rcoles%20y%20diciembre%20%E2%80%94%20c%C3%B3mo%20lo%20cuentan%202%20medios&url=https://prismanews.github.io/prisma/fichas/historia-8.html" target="_blank" rel="noopener">X</a> ·
+                <a href="https://prismanews.github.io/prisma/#historia-8" onclick="return copiarEnlacePrisma(this, 'https://prismanews.github.io/prisma/#historia-8')">copiar enlace</a> ·
+                <a href="fichas/historia-8.html">ficha</a>
+            </p>
+            <p class="compartir-historia citar-historia">Para citar:
+                <a href="#" data-cita="En la historia comparada por Prisma sobre Claves: Comprobar, miércoles y diciembre, HuffPost publicó «Comprobar Bonoloto hoy: resultado del miércoles 23 de diciembre y números premiados» a las 20:37 y El País publicó «Cupón diario de la ONCE: comprobar sorteo del miércoles 23 de diciembre» a las 21:27 del 23 de diciembre de 2026. La comparación recoge los titulares y horarios disponibles en los feeds analizados. Fuente: Prisma · https://prismanews.github.io/prisma/fichas/historia-8.html · Consultado el 24 de diciembre de 2026." onclick="return copiarCitaPrisma(this)">cita</a> ·
+                <a href="fichas/datos-historia-8.csv" download>datos</a>
+            </p>
+            <details class="cita-manual">
+                <summary>cita en texto, para copiar a mano</summary>
+                <p>En la historia comparada por Prisma sobre Claves: Comprobar, miércoles y diciembre, HuffPost publicó «Comprobar Bonoloto hoy: resultado del miércoles 23 de diciembre y números premiados» a las 20:37 y El País publicó «Cupón diario de la ONCE: comprobar sorteo del miércoles 23 de diciembre» a las 21:27 del 23 de diciembre de 2026. La comparación recoge los titulares y horarios disponibles en los feeds analizados. Fuente: Prisma · https://prismanews.github.io/prisma/fichas/historia-8.html · Consultado el 24 de diciembre de 2026.</p>
+            </details>
+        </div>
+
+        <div class="card" id="historia-9" data-medios="[&quot;El Español&quot;, &quot;eldiario.es&quot;]">
+            <h2>En foco: Finlandia, dron y cazas</h2>
+            <div class="resumen">
+                📊 <strong>Resumen IA:</strong>
+                2 medios · 2 titulares · tono equilibrado ·
+                enfoque directo
+            </div>
+            <div class="sesgo-simple">
+                <div class="sesgo-header">
+                    <span class="sesgo-texto">⚪ Sin señal ideológica clara</span>
+                    <span class="sesgo-info" title="¿Cómo interpretamos este indicador? PRISMA analiza la similitud del lenguaje de los titulares con referencias de distintos enfoques ideológicos. El resultado es una estimación del encuadre discursivo, no una clasificación definitiva de la noticia. Cuando las señales son débiles, contradictorias o insuficientes, PRISMA evita asignar porcentajes y muestra «Sin señal ideológica clara». Este análisis es experimental y puede contener errores. La orientación de un titular no determina la ideología de un medio ni la veracidad de una información.">ⓘ</span>
+                </div>
+            </div>
+<p><strong>El Español:</strong> <a href="https://www.elespanol.com/observatorio-defensa/20261223/cazas-f-18-finlandia-derriban-misil-aim-120-dron-ruso-penetrado-espacio-aereo/1003744506043_0.html" target="_blank" rel="noopener">Dos cazas F-18 de Finlandia derriban con un misil AIM-120 un dron ruso que había penetrado en su espacio aéreo</a> <time class="noticia-fecha" datetime="2026-12-23T17:11:52+00:00">18:11 · hace 7 horas</time></p>
+<p><strong>eldiario.es:</strong> <a href="https://www.eldiario.es/internacional/fuerza-aerea-finlandesa-confirma-dron-derribado-finlandia-procedia-rusia_1_13757342.html" target="_blank" rel="noopener">La Fuerza Aérea finlandesa confirma que el dron derribado en Finlandia procedía de Rusia</a> <time class="noticia-fecha" datetime="2026-12-23T19:20:51+00:00">20:20 · hace 5 horas</time></p>
+<details class="no-cuentan-plegable"><summary>Lo que no cuentan: 16 de 18 medios analizados no han publicado sobre esta historia en los feeds y el periodo analizados</summary><p class="no-cuentan-lista">Applesfera, El Independiente, El Mundo, El País, Europa Press, Genbeta, HuffPost, Infolibre, Jacobin ES, La Vanguardia, Moncloa.com, OK Diario, The Objective, Trendencias, Xataka, Yorokobu</p></details>
+
+            <p class="compartir-historia">Compartir:
+                <a href="https://wa.me/?text=En%20Prisma%3A%20En%20foco%3A%20Finlandia%2C%20dron%20y%20cazas%20%E2%80%94%20c%C3%B3mo%20lo%20cuentan%202%20medios%20https://prismanews.github.io/prisma/fichas/historia-9.html" target="_blank" rel="noopener">WhatsApp</a> ·
+                <a href="https://twitter.com/intent/tweet?text=En%20Prisma%3A%20En%20foco%3A%20Finlandia%2C%20dron%20y%20cazas%20%E2%80%94%20c%C3%B3mo%20lo%20cuentan%202%20medios&url=https://prismanews.github.io/prisma/fichas/historia-9.html" target="_blank" rel="noopener">X</a> ·
+                <a href="https://prismanews.github.io/prisma/#historia-9" onclick="return copiarEnlacePrisma(this, 'https://prismanews.github.io/prisma/#historia-9')">copiar enlace</a> ·
                 <a href="fichas/historia-9.html">ficha</a>
             </p>
             <p class="compartir-historia citar-historia">Para citar:
-                <a href="#" data-cita="En la historia comparada por Prisma sobre Portada: Dron, finlandia y fuerza, El Español publicó «Dos cazas F-18 de Finlandia derriban con un misil AIM-120 un dron ruso que había penetrado en su espacio aéreo» a las 18:11 y eldiario.es publicó «La Fuerza Aérea finlandesa confirma que el dron derribado en Finlandia procedía de Rusia» a las 20:20 del 23 de diciembre de 2026. La comparación recoge los titulares y horarios disponibles en los feeds analizados. Fuente: Prisma · https://prismanews.github.io/prisma/fichas/historia-9.html · Consultado el 23 de diciembre de 2026." onclick="return copiarCitaPrisma(this)">cita</a> ·
+                <a href="#" data-cita="En la historia comparada por Prisma sobre En foco: Finlandia, dron y cazas, El Español publicó «Dos cazas F-18 de Finlandia derriban con un misil AIM-120 un dron ruso que había penetrado en su espacio aéreo» a las 18:11 y eldiario.es publicó «La Fuerza Aérea finlandesa confirma que el dron derribado en Finlandia procedía de Rusia» a las 20:20 del 23 de diciembre de 2026. La comparación recoge los titulares y horarios disponibles en los feeds analizados. Fuente: Prisma · https://prismanews.github.io/prisma/fichas/historia-9.html · Consultado el 24 de diciembre de 2026." onclick="return copiarCitaPrisma(this)">cita</a> ·
                 <a href="fichas/datos-historia-9.csv" download>datos</a>
             </p>
             <details class="cita-manual">
                 <summary>cita en texto, para copiar a mano</summary>
-                <p>En la historia comparada por Prisma sobre Portada: Dron, finlandia y fuerza, El Español publicó «Dos cazas F-18 de Finlandia derriban con un misil AIM-120 un dron ruso que había penetrado en su espacio aéreo» a las 18:11 y eldiario.es publicó «La Fuerza Aérea finlandesa confirma que el dron derribado en Finlandia procedía de Rusia» a las 20:20 del 23 de diciembre de 2026. La comparación recoge los titulares y horarios disponibles en los feeds analizados. Fuente: Prisma · https://prismanews.github.io/prisma/fichas/historia-9.html · Consultado el 23 de diciembre de 2026.</p>
+                <p>En la historia comparada por Prisma sobre En foco: Finlandia, dron y cazas, El Español publicó «Dos cazas F-18 de Finlandia derriban con un misil AIM-120 un dron ruso que había penetrado en su espacio aéreo» a las 18:11 y eldiario.es publicó «La Fuerza Aérea finlandesa confirma que el dron derribado en Finlandia procedía de Rusia» a las 20:20 del 23 de diciembre de 2026. La comparación recoge los titulares y horarios disponibles en los feeds analizados. Fuente: Prisma · https://prismanews.github.io/prisma/fichas/historia-9.html · Consultado el 24 de diciembre de 2026.</p>
             </details>
         </div>
 
-        <div class="card" id="historia-10" data-medios="Moncloa.com,Europa Press">
-            <h2>Tema: Congreso, nombra y portavoz</h2>
+        <div class="card" id="historia-10" data-medios="[&quot;Europa Press&quot;, &quot;Moncloa.com&quot;]">
+            <h2>Portada: Congreso, pepa y millán</h2>
             <div class="resumen">
                 📊 <strong>Resumen IA:</strong>
-                2 medios · tono equilibrado · 
+                2 medios · 2 titulares · tono equilibrado ·
                 enfoque directo
             </div>
             <div class="sesgo-simple">
@@ -596,128 +573,63 @@
                     <span>Progresista 32%</span>
                     <span>Conservador 68%</span>
                 </div>
+                <p class="sesgo-nota">Porcentaje del conjunto, un voto por medio; cada fila del mapa valora solo ese medio y puede salir «sin señal clara».</p>
 <div class="mapa-enfoques" role="img" aria-label="Mapa de enfoques por medio en esta historia">
 <div class="mapa-eje"><span>← Progresista</span><span>Conservador →</span></div>
 <div class="mapa-fila"><span class="mapa-medio">Europa Press</span><span class="mapa-pista"><span class="mapa-punto cons" style="left: 66%" title="Europa Press: orientación estimada de sus titulares"></span></span></div>
 <div class="mapa-fila"><span class="mapa-medio">Moncloa.com</span><span class="mapa-pista"><span class="mapa-sin-senal">sin señal clara</span></span></div>
 </div>
             </div>
-<p><strong>Europa Press:</strong> <a href="https://www.europapress.es/nacional/noticia-pepa-millan-francina-armengol-rafael-simancas-jaime-olano-nuevos-vicepresidentes-congreso-20261223123350.html" target="_blank" rel="noopener">Pepa Millán, Francina Armengol, Rafael Simancas y Jaime de Olano, nuevos vicepresidentes del Congreso</a> <time class="noticia-fecha" datetime="2026-12-23T11:33:50+00:00">12:33 · hace 10 horas</time></p>
-<p><strong>Moncloa.com:</strong> <a href="https://www.moncloa.com/2026/12/23/vox-portavoz-congreso-hernandez-quero-3492745/" target="_blank" rel="noopener">Vox nombra portavoz del GPVOX en el Congreso a Carlos Hernández Quero y mantiene a Figaredo como secretario general</a> <time class="noticia-fecha" datetime="2026-12-23T19:01:45+00:00">20:01 · hace 2 horas</time></p>
-<details class="no-cuentan-plegable"><summary>Lo que no cuentan: 19 de 21 medios analizados no han publicado sobre esta historia en los feeds y el periodo analizados</summary><p class="no-cuentan-lista">ABC, Applesfera, El Español, El Independiente, El Mundo, El País, Expansión, Genbeta, HuffPost, Infolibre, Jacobin ES, La Vanguardia, OK Diario, The Objective, Trendencias, Verne, Xataka, Yorokobu, eldiario.es</p></details>
+<p><strong>Europa Press:</strong> <a href="https://www.europapress.es/nacional/noticia-pepa-millan-francina-armengol-rafael-simancas-jaime-olano-nuevos-vicepresidentes-congreso-20261223123350.html" target="_blank" rel="noopener">Pepa Millán, Francina Armengol, Rafael Simancas y Jaime de Olano, nuevos vicepresidentes del Congreso</a> <time class="noticia-fecha" datetime="2026-12-23T11:33:50+00:00">12:33 · hace 12 horas</time></p>
+<p><strong>Moncloa.com:</strong> <a href="https://www.moncloa.com/2026/12/23/vox-portavoz-congreso-hernandez-quero-3492745/" target="_blank" rel="noopener">Vox nombra portavoz del GPVOX en el Congreso a Carlos Hernández Quero y mantiene a Figaredo como secretario general</a> <time class="noticia-fecha" datetime="2026-12-23T19:01:45+00:00">20:01 · hace 5 horas</time></p>
+<details class="no-cuentan-plegable"><summary>Lo que no cuentan: 16 de 18 medios analizados no han publicado sobre esta historia en los feeds y el periodo analizados</summary><p class="no-cuentan-lista">Applesfera, El Español, El Independiente, El Mundo, El País, Genbeta, HuffPost, Infolibre, Jacobin ES, La Vanguardia, OK Diario, The Objective, Trendencias, Xataka, Yorokobu, eldiario.es</p></details>
 
             <p class="compartir-historia">Compartir:
-                <a href="https://wa.me/?text=En%20Prisma%3A%20Tema%3A%20Congreso%2C%20nombra%20y%20portavoz%20%E2%80%94%20c%C3%B3mo%20lo%20cuentan%202%20medios%20https://prismanews.github.io/prisma/fichas/historia-10.html" target="_blank" rel="noopener">WhatsApp</a> ·
-                <a href="https://twitter.com/intent/tweet?text=En%20Prisma%3A%20Tema%3A%20Congreso%2C%20nombra%20y%20portavoz%20%E2%80%94%20c%C3%B3mo%20lo%20cuentan%202%20medios&url=https://prismanews.github.io/prisma/fichas/historia-10.html" target="_blank" rel="noopener">X</a> ·
-                <a href="https://prismanews.github.io/prisma/fichas/historia-10.html" onclick="return copiarEnlacePrisma(this, 'https://prismanews.github.io/prisma/fichas/historia-10.html')">copiar enlace</a> ·
+                <a href="https://wa.me/?text=En%20Prisma%3A%20Portada%3A%20Congreso%2C%20pepa%20y%20mill%C3%A1n%20%E2%80%94%20c%C3%B3mo%20lo%20cuentan%202%20medios%20https://prismanews.github.io/prisma/fichas/historia-10.html" target="_blank" rel="noopener">WhatsApp</a> ·
+                <a href="https://twitter.com/intent/tweet?text=En%20Prisma%3A%20Portada%3A%20Congreso%2C%20pepa%20y%20mill%C3%A1n%20%E2%80%94%20c%C3%B3mo%20lo%20cuentan%202%20medios&url=https://prismanews.github.io/prisma/fichas/historia-10.html" target="_blank" rel="noopener">X</a> ·
+                <a href="https://prismanews.github.io/prisma/#historia-10" onclick="return copiarEnlacePrisma(this, 'https://prismanews.github.io/prisma/#historia-10')">copiar enlace</a> ·
                 <a href="fichas/historia-10.html">ficha</a>
             </p>
             <p class="compartir-historia citar-historia">Para citar:
-                <a href="#" data-cita="En la historia comparada por Prisma sobre Tema: Congreso, nombra y portavoz, Europa Press publicó «Pepa Millán, Francina Armengol, Rafael Simancas y Jaime de Olano, nuevos vicepresidentes del Congreso» a las 12:33 y Moncloa.com publicó «Vox nombra portavoz del GPVOX en el Congreso a Carlos Hernández Quero y mantiene a Figaredo como secretario general» a las 20:01 del 23 de diciembre de 2026. La comparación recoge los titulares y horarios disponibles en los feeds analizados. Fuente: Prisma · https://prismanews.github.io/prisma/fichas/historia-10.html · Consultado el 23 de diciembre de 2026." onclick="return copiarCitaPrisma(this)">cita</a> ·
+                <a href="#" data-cita="En la historia comparada por Prisma sobre Portada: Congreso, pepa y millán, Europa Press publicó «Pepa Millán, Francina Armengol, Rafael Simancas y Jaime de Olano, nuevos vicepresidentes del Congreso» a las 12:33 y Moncloa.com publicó «Vox nombra portavoz del GPVOX en el Congreso a Carlos Hernández Quero y mantiene a Figaredo como secretario general» a las 20:01 del 23 de diciembre de 2026. La comparación recoge los titulares y horarios disponibles en los feeds analizados. Fuente: Prisma · https://prismanews.github.io/prisma/fichas/historia-10.html · Consultado el 24 de diciembre de 2026." onclick="return copiarCitaPrisma(this)">cita</a> ·
                 <a href="fichas/datos-historia-10.csv" download>datos</a>
             </p>
             <details class="cita-manual">
                 <summary>cita en texto, para copiar a mano</summary>
-                <p>En la historia comparada por Prisma sobre Tema: Congreso, nombra y portavoz, Europa Press publicó «Pepa Millán, Francina Armengol, Rafael Simancas y Jaime de Olano, nuevos vicepresidentes del Congreso» a las 12:33 y Moncloa.com publicó «Vox nombra portavoz del GPVOX en el Congreso a Carlos Hernández Quero y mantiene a Figaredo como secretario general» a las 20:01 del 23 de diciembre de 2026. La comparación recoge los titulares y horarios disponibles en los feeds analizados. Fuente: Prisma · https://prismanews.github.io/prisma/fichas/historia-10.html · Consultado el 23 de diciembre de 2026.</p>
+                <p>En la historia comparada por Prisma sobre Portada: Congreso, pepa y millán, Europa Press publicó «Pepa Millán, Francina Armengol, Rafael Simancas y Jaime de Olano, nuevos vicepresidentes del Congreso» a las 12:33 y Moncloa.com publicó «Vox nombra portavoz del GPVOX en el Congreso a Carlos Hernández Quero y mantiene a Figaredo como secretario general» a las 20:01 del 23 de diciembre de 2026. La comparación recoge los titulares y horarios disponibles en los feeds analizados. Fuente: Prisma · https://prismanews.github.io/prisma/fichas/historia-10.html · Consultado el 24 de diciembre de 2026.</p>
             </details>
         </div>
 
-        <div class="card" id="historia-11" data-medios="Applesfera">
-            <h2>Portada: Apple, alerta y ataque</h2>
+        <div class="card" id="historia-11" data-medios="[&quot;Applesfera&quot;]">
+            <h2>En foco: Apple, chantaje y hackers</h2>
             <div class="resumen">
                 📊 <strong>Resumen IA:</strong>
-                1 medio · tono equilibrado · 
+                1 medio · 2 titulares · Cobertura única · tono equilibrado ·
                 enfoque directo
             </div>
             <div class="sesgo-simple">
                 <div class="sesgo-header">
-                    <span class="sesgo-texto">⚪ Sin señal ideológica clara</span>
+                    <span class="sesgo-texto">⚪ Datos insuficientes</span>
                     <span class="sesgo-info" title="¿Cómo interpretamos este indicador? PRISMA analiza la similitud del lenguaje de los titulares con referencias de distintos enfoques ideológicos. El resultado es una estimación del encuadre discursivo, no una clasificación definitiva de la noticia. Cuando las señales son débiles, contradictorias o insuficientes, PRISMA evita asignar porcentajes y muestra «Sin señal ideológica clara». Este análisis es experimental y puede contener errores. La orientación de un titular no determina la ideología de un medio ni la veracidad de una información.">ⓘ</span>
                 </div>
             </div>
-<p><strong>Applesfera:</strong> <a href="https://www.applesfera.com/seguridad/chantaje-a-apple-unos-hackers-amenazan-publicar-datos-productos-lanzar" target="_blank" rel="noopener">Chantaje a Apple: unos hackers amenazan con publicar datos de productos sin lanzar</a> <time class="noticia-fecha" datetime="2026-12-23T10:00:32+00:00">11:00 · hace 11 horas</time></p>
-<p><strong>Applesfera:</strong> <span class="segunda-aportacion">(segunda aportación)</span> <a href="https://www.applesfera.com/seguridad/apple-alerta-ataque-extremadamente-sofisticado-tiene-solucion-depende-nosotros" target="_blank" rel="noopener">Apple alerta de un "ataque extremadamente sofisticado". Tiene solución, pero depende de nosotros</a> <time class="noticia-fecha" datetime="2026-12-23T13:00:31+00:00">14:00 · hace 8 horas</time></p>
-<details class="no-cuentan-plegable"><summary>Lo que no cuentan: 20 de 21 medios analizados no han publicado sobre esta historia en los feeds y el periodo analizados</summary><p class="no-cuentan-lista">ABC, El Español, El Independiente, El Mundo, El País, Europa Press, Expansión, Genbeta, HuffPost, Infolibre, Jacobin ES, La Vanguardia, Moncloa.com, OK Diario, The Objective, Trendencias, Verne, Xataka, Yorokobu, eldiario.es</p></details>
+<p><strong>Applesfera:</strong> <a href="https://www.applesfera.com/seguridad/chantaje-a-apple-unos-hackers-amenazan-publicar-datos-productos-lanzar" target="_blank" rel="noopener">Chantaje a Apple: unos hackers amenazan con publicar datos de productos sin lanzar</a> <time class="noticia-fecha" datetime="2026-12-23T10:00:32+00:00">11:00 · hace 14 horas</time></p>
+<p><strong>Applesfera:</strong> <span class="segunda-aportacion">(segunda aportación)</span> <a href="https://www.applesfera.com/seguridad/apple-alerta-ataque-extremadamente-sofisticado-tiene-solucion-depende-nosotros" target="_blank" rel="noopener">Apple alerta de un "ataque extremadamente sofisticado". Tiene solución, pero depende de nosotros</a> <time class="noticia-fecha" datetime="2026-12-23T13:00:31+00:00">14:00 · hace 11 horas</time></p>
+<details class="no-cuentan-plegable"><summary>Lo que no cuentan: 17 de 18 medios analizados no han publicado sobre esta historia en los feeds y el periodo analizados</summary><p class="no-cuentan-lista">El Español, El Independiente, El Mundo, El País, Europa Press, Genbeta, HuffPost, Infolibre, Jacobin ES, La Vanguardia, Moncloa.com, OK Diario, The Objective, Trendencias, Xataka, Yorokobu, eldiario.es</p></details>
 
             <p class="compartir-historia">Compartir:
-                <a href="https://wa.me/?text=En%20Prisma%3A%20Portada%3A%20Apple%2C%20alerta%20y%20ataque%20%E2%80%94%20c%C3%B3mo%20lo%20cuentan%201%20medio%20https://prismanews.github.io/prisma/fichas/historia-11.html" target="_blank" rel="noopener">WhatsApp</a> ·
-                <a href="https://twitter.com/intent/tweet?text=En%20Prisma%3A%20Portada%3A%20Apple%2C%20alerta%20y%20ataque%20%E2%80%94%20c%C3%B3mo%20lo%20cuentan%201%20medio&url=https://prismanews.github.io/prisma/fichas/historia-11.html" target="_blank" rel="noopener">X</a> ·
-                <a href="https://prismanews.github.io/prisma/fichas/historia-11.html" onclick="return copiarEnlacePrisma(this, 'https://prismanews.github.io/prisma/fichas/historia-11.html')">copiar enlace</a> ·
+                <a href="https://wa.me/?text=En%20Prisma%3A%20En%20foco%3A%20Apple%2C%20chantaje%20y%20hackers%20%E2%80%94%20c%C3%B3mo%20lo%20cuentan%201%20medio%20https://prismanews.github.io/prisma/fichas/historia-11.html" target="_blank" rel="noopener">WhatsApp</a> ·
+                <a href="https://twitter.com/intent/tweet?text=En%20Prisma%3A%20En%20foco%3A%20Apple%2C%20chantaje%20y%20hackers%20%E2%80%94%20c%C3%B3mo%20lo%20cuentan%201%20medio&url=https://prismanews.github.io/prisma/fichas/historia-11.html" target="_blank" rel="noopener">X</a> ·
+                <a href="https://prismanews.github.io/prisma/#historia-11" onclick="return copiarEnlacePrisma(this, 'https://prismanews.github.io/prisma/#historia-11')">copiar enlace</a> ·
                 <a href="fichas/historia-11.html">ficha</a>
             </p>
             <p class="compartir-historia citar-historia">Para citar:
-                <a href="#" data-cita="En la historia comparada por Prisma sobre Portada: Apple, alerta y ataque, Applesfera publicó «Chantaje a Apple: unos hackers amenazan con publicar datos de productos sin lanzar» a las 11:00 del 23 de diciembre de 2026. La comparación recoge los titulares y horarios disponibles en los feeds analizados. Fuente: Prisma · https://prismanews.github.io/prisma/fichas/historia-11.html · Consultado el 23 de diciembre de 2026." onclick="return copiarCitaPrisma(this)">cita</a> ·
+                <a href="#" data-cita="En la historia comparada por Prisma sobre En foco: Apple, chantaje y hackers, Applesfera publicó «Chantaje a Apple: unos hackers amenazan con publicar datos de productos sin lanzar» a las 11:00 del 23 de diciembre de 2026. La comparación recoge los titulares y horarios disponibles en los feeds analizados. Fuente: Prisma · https://prismanews.github.io/prisma/fichas/historia-11.html · Consultado el 24 de diciembre de 2026." onclick="return copiarCitaPrisma(this)">cita</a> ·
                 <a href="fichas/datos-historia-11.csv" download>datos</a>
             </p>
             <details class="cita-manual">
                 <summary>cita en texto, para copiar a mano</summary>
-                <p>En la historia comparada por Prisma sobre Portada: Apple, alerta y ataque, Applesfera publicó «Chantaje a Apple: unos hackers amenazan con publicar datos de productos sin lanzar» a las 11:00 del 23 de diciembre de 2026. La comparación recoge los titulares y horarios disponibles en los feeds analizados. Fuente: Prisma · https://prismanews.github.io/prisma/fichas/historia-11.html · Consultado el 23 de diciembre de 2026.</p>
-            </details>
-        </div>
-
-        <div class="card" id="historia-12" data-medios="Yorokobu">
-            <h2>Relevante: Fill, f5a623st1 y fillrule</h2>
-            <div class="resumen">
-                📊 <strong>Resumen IA:</strong>
-                1 medio · tono equilibrado · 
-                enfoque directo
-            </div>
-            <div class="sesgo-simple">
-                <div class="sesgo-header">
-                    <span class="sesgo-texto">⚪ Sin señal ideológica clara</span>
-                    <span class="sesgo-info" title="¿Cómo interpretamos este indicador? PRISMA analiza la similitud del lenguaje de los titulares con referencias de distintos enfoques ideológicos. El resultado es una estimación del encuadre discursivo, no una clasificación definitiva de la noticia. Cuando las señales son débiles, contradictorias o insuficientes, PRISMA evita asignar porcentajes y muestra «Sin señal ideológica clara». Este análisis es experimental y puede contener errores. La orientación de un titular no determina la ideología de un medio ni la veracidad de una información.">ⓘ</span>
-                </div>
-            </div>
-<p><strong>Yorokobu:</strong> <a href="https://yorokobu.es/gaudi-un-genio-sin-papeles/" target="_blank" rel="noopener">.st0, .st1 {fill: #F5A623;}.st1 {fill-rule: evenodd;} Gaudí, un genio sin papeles</a> <time class="noticia-fecha" datetime="2026-12-17T08:55:24+00:00">hace 6 días · 09:55</time></p>
-<p><strong>Yorokobu:</strong> <span class="segunda-aportacion">(segunda aportación)</span> <a href="https://yorokobu.es/la-tasqueria/" target="_blank" rel="noopener">.st0, .st1 {fill: #F5A623;}.st1 {fill-rule: evenodd;} Desde las entrañas: el viaje de la casquería tradicional madrileña a la alta cocina</a> <time class="noticia-fecha" datetime="2026-12-22T07:26:44+00:00">ayer · 08:26</time></p>
-<details class="no-cuentan-plegable"><summary>Lo que no cuentan: 20 de 21 medios analizados no han publicado sobre esta historia en los feeds y el periodo analizados</summary><p class="no-cuentan-lista">ABC, Applesfera, El Español, El Independiente, El Mundo, El País, Europa Press, Expansión, Genbeta, HuffPost, Infolibre, Jacobin ES, La Vanguardia, Moncloa.com, OK Diario, The Objective, Trendencias, Verne, Xataka, eldiario.es</p></details>
-
-            <p class="compartir-historia">Compartir:
-                <a href="https://wa.me/?text=En%20Prisma%3A%20Relevante%3A%20Fill%2C%20f5a623st1%20y%20fillrule%20%E2%80%94%20c%C3%B3mo%20lo%20cuentan%201%20medio%20https://prismanews.github.io/prisma/fichas/historia-12.html" target="_blank" rel="noopener">WhatsApp</a> ·
-                <a href="https://twitter.com/intent/tweet?text=En%20Prisma%3A%20Relevante%3A%20Fill%2C%20f5a623st1%20y%20fillrule%20%E2%80%94%20c%C3%B3mo%20lo%20cuentan%201%20medio&url=https://prismanews.github.io/prisma/fichas/historia-12.html" target="_blank" rel="noopener">X</a> ·
-                <a href="https://prismanews.github.io/prisma/fichas/historia-12.html" onclick="return copiarEnlacePrisma(this, 'https://prismanews.github.io/prisma/fichas/historia-12.html')">copiar enlace</a> ·
-                <a href="fichas/historia-12.html">ficha</a>
-            </p>
-            <p class="compartir-historia citar-historia">Para citar:
-                <a href="#" data-cita="En la historia comparada por Prisma sobre Relevante: Fill, f5a623st1 y fillrule, Yorokobu publicó «.st0, .st1 {fill: #F5A623;}.st1 {fill-rule: evenodd;} Gaudí, un genio sin papeles» a las 09:55 del 17 de diciembre de 2026. La comparación recoge los titulares y horarios disponibles en los feeds analizados. Fuente: Prisma · https://prismanews.github.io/prisma/fichas/historia-12.html · Consultado el 23 de diciembre de 2026." onclick="return copiarCitaPrisma(this)">cita</a> ·
-                <a href="fichas/datos-historia-12.csv" download>datos</a>
-            </p>
-            <details class="cita-manual">
-                <summary>cita en texto, para copiar a mano</summary>
-                <p>En la historia comparada por Prisma sobre Relevante: Fill, f5a623st1 y fillrule, Yorokobu publicó «.st0, .st1 {fill: #F5A623;}.st1 {fill-rule: evenodd;} Gaudí, un genio sin papeles» a las 09:55 del 17 de diciembre de 2026. La comparación recoge los titulares y horarios disponibles en los feeds analizados. Fuente: Prisma · https://prismanews.github.io/prisma/fichas/historia-12.html · Consultado el 23 de diciembre de 2026.</p>
-            </details>
-        </div>
-
-        <div class="card" id="historia-13" data-medios="Verne">
-            <h2>Tema: Verne, nuestro y gran</h2>
-            <div class="resumen">
-                📊 <strong>Resumen IA:</strong>
-                1 medio · tono equilibrado · 
-                enfoque directo
-            </div>
-            <div class="sesgo-simple">
-                <div class="sesgo-header">
-                    <span class="sesgo-texto">⚪ Enfoque mixto</span>
-                    <span class="sesgo-info" title="¿Cómo interpretamos este indicador? PRISMA analiza la similitud del lenguaje de los titulares con referencias de distintos enfoques ideológicos. El resultado es una estimación del encuadre discursivo, no una clasificación definitiva de la noticia. Cuando las señales son débiles, contradictorias o insuficientes, PRISMA evita asignar porcentajes y muestra «Sin señal ideológica clara». Este análisis es experimental y puede contener errores. La orientación de un titular no determina la ideología de un medio ni la veracidad de una información.">ⓘ</span>
-                </div>
-            </div>
-<p><strong>Verne:</strong> <a href="https://verne.elpais.com/verne/2021/03/02/articulo/1614682425_888407.html" target="_blank" rel="noopener">Hasta pronto: Verne se despide de sus lectores</a> <time class="noticia-fecha" datetime="2021-03-05T11:55:21+00:00">hace 2119 días · 12:55</time></p>
-<p><strong>Verne:</strong> <span class="segunda-aportacion">(segunda aportación)</span> <a href="https://verne.elpais.com/verne/2021/03/02/articulo/1614687109_114497.html" target="_blank" rel="noopener">Verne, nuestro gran medio digital</a> <time class="noticia-fecha" datetime="2021-03-05T11:56:07+00:00">hace 2119 días · 12:56</time></p>
-<details class="no-cuentan-plegable"><summary>Lo que no cuentan: 20 de 21 medios analizados no han publicado sobre esta historia en los feeds y el periodo analizados</summary><p class="no-cuentan-lista">ABC, Applesfera, El Español, El Independiente, El Mundo, El País, Europa Press, Expansión, Genbeta, HuffPost, Infolibre, Jacobin ES, La Vanguardia, Moncloa.com, OK Diario, The Objective, Trendencias, Xataka, Yorokobu, eldiario.es</p></details>
-
-            <p class="compartir-historia">Compartir:
-                <a href="https://wa.me/?text=En%20Prisma%3A%20Tema%3A%20Verne%2C%20nuestro%20y%20gran%20%E2%80%94%20c%C3%B3mo%20lo%20cuentan%201%20medio%20https://prismanews.github.io/prisma/fichas/historia-13.html" target="_blank" rel="noopener">WhatsApp</a> ·
-                <a href="https://twitter.com/intent/tweet?text=En%20Prisma%3A%20Tema%3A%20Verne%2C%20nuestro%20y%20gran%20%E2%80%94%20c%C3%B3mo%20lo%20cuentan%201%20medio&url=https://prismanews.github.io/prisma/fichas/historia-13.html" target="_blank" rel="noopener">X</a> ·
-                <a href="https://prismanews.github.io/prisma/fichas/historia-13.html" onclick="return copiarEnlacePrisma(this, 'https://prismanews.github.io/prisma/fichas/historia-13.html')">copiar enlace</a> ·
-                <a href="fichas/historia-13.html">ficha</a>
-            </p>
-            <p class="compartir-historia citar-historia">Para citar:
-                <a href="#" data-cita="En la historia comparada por Prisma sobre Tema: Verne, nuestro y gran, Verne publicó «Hasta pronto: Verne se despide de sus lectores» a las 12:55 del 5 de marzo de 2021. La comparación recoge los titulares y horarios disponibles en los feeds analizados. Fuente: Prisma · https://prismanews.github.io/prisma/fichas/historia-13.html · Consultado el 23 de diciembre de 2026." onclick="return copiarCitaPrisma(this)">cita</a> ·
-                <a href="fichas/datos-historia-13.csv" download>datos</a>
-            </p>
-            <details class="cita-manual">
-                <summary>cita en texto, para copiar a mano</summary>
-                <p>En la historia comparada por Prisma sobre Tema: Verne, nuestro y gran, Verne publicó «Hasta pronto: Verne se despide de sus lectores» a las 12:55 del 5 de marzo de 2021. La comparación recoge los titulares y horarios disponibles en los feeds analizados. Fuente: Prisma · https://prismanews.github.io/prisma/fichas/historia-13.html · Consultado el 23 de diciembre de 2026.</p>
+                <p>En la historia comparada por Prisma sobre En foco: Apple, chantaje y hackers, Applesfera publicó «Chantaje a Apple: unos hackers amenazan con publicar datos de productos sin lanzar» a las 11:00 del 23 de diciembre de 2026. La comparación recoge los titulares y horarios disponibles en los feeds analizados. Fuente: Prisma · https://prismanews.github.io/prisma/fichas/historia-11.html · Consultado el 24 de diciembre de 2026.</p>
             </details>
         </div>
 
@@ -799,17 +711,12 @@
 
         document.getElementById('filtro-medio').addEventListener('change', function(e) {{
             const medio = e.target.value;
-            document.querySelectorAll('.card').forEach(card => {{
-                if (medio === 'todos') {{
-                    card.style.display = 'block';
-                }} else {{
-                    const mediosCard = card.dataset.medios.split(',');
-                    if (mediosCard.includes(medio)) {{
-                        card.style.display = 'block';
-                    }} else {{
-                        card.style.display = 'none';
-                    }}
-                }}
+            document.querySelectorAll('.card[data-medios]').forEach(card => {{
+                let mediosCard = [];
+                try {{ mediosCard = JSON.parse(card.dataset.medios || '[]'); }}
+                catch (err) {{ mediosCard = (card.dataset.medios || '').split(','); }}
+                card.style.display =
+                    (medio === 'todos' || mediosCard.includes(medio)) ? '' : 'none';
             }});
         }});
 
