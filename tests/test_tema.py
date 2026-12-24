@@ -67,9 +67,55 @@ class TestTemaCss(unittest.TestCase):
         self.assertIn(':root:not([data-tema="claro"])', self.css)
 
     def test_claro_por_defecto(self):
+        # Claro cálido tipo papel, sin blanco puro que dañe la vista.
         raiz = self.css.split("@media (prefers-color-scheme: dark)", 1)[0]
-        self.assertIn("--bg-primary: #ffffff", raiz)
+        self.assertIn("--bg-primary: #fffdf8", raiz)
+        self.assertIn("--bg-secondary: #f4f1ea", raiz)
+        self.assertIn("--text-primary: #292524", raiz)
+        self.assertNotIn("--bg-primary: #ffffff", raiz)
         self.assertIn("color-scheme: light", raiz)
+
+    def test_claro_contraste_aa(self):
+        # Texto y enlaces del claro sobre sus fondos: AA (>= 4.5).
+        raiz = self.css.split("@media (prefers-color-scheme: dark)", 1)[0]
+        variables = {}
+        for linea in raiz.splitlines():
+            linea = linea.strip()
+            if linea.startswith("--") and ": #" in linea:
+                nombre, valor = linea.rstrip(";").split(": ")
+                variables[nombre] = valor
+
+        def luminancia(hexadecimal):
+            canales = [int(hexadecimal[i:i + 2], 16) / 255
+                       for i in (1, 3, 5)]
+            canales = [c / 12.92 if c <= 0.03928
+                       else ((c + 0.055) / 1.055) ** 2.4 for c in canales]
+            return (0.2126 * canales[0] + 0.7152 * canales[1]
+                    + 0.0722 * canales[2])
+
+        def contraste(a, b):
+            la, lb = luminancia(a), luminancia(b)
+            mayor, menor = max(la, lb), min(la, lb)
+            return (mayor + 0.05) / (menor + 0.05)
+
+        for texto in ("--text-primary", "--text-secondary",
+                      "--text-tertiary", "--primary", "--accent"):
+            for fondo in ("--bg-primary", "--bg-secondary",
+                          "--bg-tertiary", "--accent-soft",
+                          "--primary-soft"):
+                self.assertGreaterEqual(
+                    contraste(variables[texto], variables[fondo]), 4.5,
+                    f"{texto} sobre {fondo}")
+
+    def test_oscuro_no_tocado_por_el_claro_calido(self):
+        # El oscuro hereda azul/naranja de :root: ambas vías los
+        # restauran a los valores originales.
+        for bloque in (':root:not([data-tema="claro"]) {',
+                       ':root[data-tema="oscuro"] {'):
+            trozo = self.css.split(bloque, 1)[1].split("}", 1)[0]
+            self.assertIn("--primary: #2563eb", trozo)
+            self.assertIn("--accent: #f59e0b", trozo)
+            self.assertIn("--bg-primary: #0f172a", trozo)
 
     def test_variables_oscuras_identicas_en_ambas_vias(self):
         # La vía automática y la manual deben dar el mismo oscuro.

@@ -1,29 +1,32 @@
 /* ================ VARIABLES Y CONFIGURACIÓN ================ */
 /* Tema: data-tema en <html> (claro/oscuro/auto, ver tema.py).
-   Automático = prefers-color-scheme del dispositivo. */
+   Automático = prefers-color-scheme del dispositivo.
+   Claro cálido tipo papel (23/12/2026): el blanco puro dañaba la
+   vista; fondo crema, tarjetas casi blancas cálidas y texto piedra
+   suave, con contraste AA en texto y enlaces. */
 :root {
   color-scheme: light;
-  --primary: #2563eb;
+  --primary: #1d4ed8;
   --primary-light: #3b82f6;
-  --primary-dark: #1d4ed8;
-  --primary-soft: #dbeafe;
-  --accent: #f59e0b;
-  --accent-light: #fcd34d;
+  --primary-dark: #1e40af;
+  --primary-soft: #e3e9f6;
+  --accent: #9a3412;
+  --accent-light: #f59e0b;
   --accent-soft: #fef3c7;
   --success: #10b981;
   --success-soft: #d1fae5;
-  --text-primary: #0f172a;
-  --text-secondary: #334155;
-  --text-tertiary: #64748b;
+  --text-primary: #292524;
+  --text-secondary: #44403c;
+  --text-tertiary: #5f574e;
   --text-inverse: #ffffff;
-  --bg-primary: #ffffff;
-  --bg-secondary: #f8fafc;
-  --bg-tertiary: #f1f5f9;
-  --border-light: #e2e8f0;
-  --border-medium: #cbd5e1;
-  --shadow-sm: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
-  --shadow-md: 0 10px 15px -3px rgba(0, 0, 0, 0.05), 0 4px 6px -2px rgba(0, 0, 0, 0.025);
-  --shadow-lg: 0 20px 25px -5px rgba(0, 0, 0, 0.05), 0 10px 10px -5px rgba(0, 0, 0, 0.01);
+  --bg-primary: #fffdf8;
+  --bg-secondary: #f4f1ea;
+  --bg-tertiary: #ede7db;
+  --border-light: #e3dccf;
+  --border-medium: #c9bda6;
+  --shadow-sm: 0 4px 6px -1px rgba(87, 70, 45, 0.08), 0 2px 4px -1px rgba(87, 70, 45, 0.05);
+  --shadow-md: 0 10px 15px -3px rgba(87, 70, 45, 0.08), 0 4px 6px -2px rgba(87, 70, 45, 0.04);
+  --shadow-lg: 0 20px 25px -5px rgba(87, 70, 45, 0.08), 0 10px 10px -5px rgba(87, 70, 45, 0.02);
   --shadow-xl: 0 25px 50px -12px rgba(0, 0, 0, 0.15);
   --shadow-primary: 0 10px 25px -5px rgba(37, 99, 235, 0.25);
   --radius-sm: 8px;
@@ -32,12 +35,14 @@
   --radius-xl: 28px;
   --transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
   --transition-slow: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-  --glass-bg: rgba(255, 255, 255, 0.8);
-  --glass-border: rgba(255, 255, 255, 0.3);
+  --glass-bg: rgba(255, 253, 248, 0.85);
+  --glass-border: rgba(201, 189, 166, 0.45);
 }
 
 /* Oscuro automático: sistema en oscuro y sin elección clara.
-   Sin atributo (sin JS) también cuenta como automático. */
+   Sin atributo (sin JS) también cuenta como automático. El azul y
+   el naranja originales se restauran aquí y en el oscuro manual:
+   el claro cálido no toca el oscuro. */
 @media (prefers-color-scheme: dark) {
   :root:not([data-tema="claro"]) {
     color-scheme: dark;
@@ -49,6 +54,10 @@
     --text-tertiary: #94a3b8;
     --border-light: #334155;
     --border-medium: #475569;
+    --primary: #2563eb;
+    --primary-dark: #1d4ed8;
+    --accent: #f59e0b;
+    --accent-light: #fcd34d;
     --primary-soft: #1e3a8a;
     --accent-soft: #92400e;
     --success-soft: #065f46;
@@ -71,6 +80,10 @@
     --text-tertiary: #94a3b8;
     --border-light: #334155;
     --border-medium: #475569;
+    --primary: #2563eb;
+    --primary-dark: #1d4ed8;
+    --accent: #f59e0b;
+    --accent-light: #fcd34d;
     --primary-soft: #1e3a8a;
     --accent-soft: #92400e;
     --success-soft: #065f46;
