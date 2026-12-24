@@ -136,11 +136,12 @@ class TestIntegracionPortada(unittest.TestCase):
         # El botón abre vista previa, no descarga directa.
         self.assertIn("nombre_vista_previa(i + 1)", codigo)
         self.assertNotIn('nombre_ficha(i + 1)}" download', codigo)
-        # WhatsApp/X/copiar apuntan a la vista previa pública.
+        # WhatsApp/X apuntan a la vista previa pública; copiar
+        # enlace copia la historia completa en portada.
         self.assertIn("url_compartir = url_vista_previa(i + 1)", codigo)
         self.assertIn("wa.me/?text={texto_compartir}%20{url_compartir}", codigo)
         self.assertIn("intent/tweet?text={texto_compartir}&url={url_compartir}", codigo)
-        self.assertIn("copiarEnlacePrisma(this, '{url_compartir}')", codigo)
+        self.assertIn("copiarEnlacePrisma(this, '{url_historia}')", codigo)
 
 
 

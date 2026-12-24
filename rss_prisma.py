@@ -51,6 +51,9 @@ from fichas import (DIR_FICHAS, MAX_MEDIOS_FICHA, escribir_fichas,
                     nombre_vista_previa, png_ficha, url_vista_previa)
 from explora import (cita_historia, csv_historia, html_explora, nombre_csv,
                      preparar_historias)
+from ingesta import (es_termino_tecnico, filtrar_por_antiguedad,
+                     limpiar_html as _limpiar_html_ingesta,
+                     ordenar_grupos_portada)
 
 HISTORICO_FILE = "historico_historias.json"
 URL_PRISMA = "https://prismanews.github.io/prisma/"
@@ -77,15 +80,16 @@ referencias_politicas = {
 
 # ========== FUNCIONES DE UTILIDAD ==========
 def limpiar_html(texto):
-    texto = html_mod.unescape(texto)
-    texto = re.sub(r'<.*?>', '', texto)
-    return re.sub(r'\s+', ' ', texto).strip()
+    # Bloques style/script/svg, etiquetas, entidades y CSS suelto
+    # fuera (ver ingesta.py: caso Yorokobu 23/12/2026).
+    return _limpiar_html_ingesta(texto)
 
 def limpiar(texto):
     texto = texto.lower()
     texto = re.sub(r'[^\w\s]', '', texto)
     palabras = texto.split()
-    return [p for p in palabras if p not in STOPWORDS and len(p) > 3]
+    return [p for p in palabras if p not in STOPWORDS and len(p) > 3
+            and not es_termino_tecnico(p)]
 
 def get_embedding_cache_key(texto):
     return hashlib.md5(texto.encode('utf-8')).hexdigest()
@@ -167,8 +171,8 @@ def recoger_noticias_paralelo(feeds_dict, max_por_feed, max_total, filtrar_espan
                 continue
             
             try:
-                entradas = sorted(feed.entries, key=lambda e: extraer_fecha_noticia(e)[0], reverse=True)[:max_por_feed]
-                for entry in entradas:
+                candidatas = []
+                for entry in feed.entries:
                     if "title" in entry and "link" in entry:
                         titulo = limpiar_html(entry.title)
                         resumen = limpiar_html(entry.summary) if hasattr(entry, "summary") else ""
@@ -181,7 +185,9 @@ def recoger_noticias_paralelo(feeds_dict, max_por_feed, max_total, filtrar_espan
                             continue
                         
                         fecha_noticia, fecha_conocida = extraer_fecha_noticia(entry)
-                        noticias.append({
+                        if not titulo:
+                            continue
+                        candidatas.append({
                             "medio": medio,
                             "titulo": titulo,
                             "resumen": resumen,
@@ -189,6 +195,12 @@ def recoger_noticias_paralelo(feeds_dict, max_por_feed, max_total, filtrar_espan
                             "fecha": fecha_noticia,
                             "fecha_conocida": fecha_conocida
                         })
+                # Antigüedad dura antes de recortar/agrupar: fecha
+                # conocida de más de 72 h fuera (feed zombi tipo
+                # Verne 2021); sin fecha, ver ingesta.py.
+                candidatas = filtrar_por_antiguedad(candidatas, time.time())
+                candidatas.sort(key=lambda x: x["fecha"], reverse=True)
+                noticias.extend(candidatas[:max_por_feed])
             except Exception as e:
                 logging.error(f"Error procesando entradas de {medio}: {e}")
     
@@ -285,6 +297,8 @@ def clusterizar(embeddings, noticias=None):
 
 # ========== ANÁLISIS DE ENCUADRE (ver sesgo.py) ==========
 def _sims_encuadre(emb):
+    # emb puede ser matriz de titulares o un centroide ya calculado.
+    emb = np.atleast_2d(emb)
     centroide = np.mean(emb, axis=0).reshape(1, -1)
     sim_prog = similitud_top_k(
         cosine_similarity(centroide, referencias_politicas["progresista"])[0])
@@ -295,18 +309,27 @@ def _sims_encuadre(emb):
 def analizar_sesgo(indices, noticias):
     """(clasificación de la tarjeta, filas del mapa por medio).
 
-    Una sola codificación: el centroide de todos los titulares para
-    la cabecera y el centroide de cada medio para su fila del mapa.
+    Una sola codificación: media de centroides por medio (un voto
+    por medio) para la cabecera y centroide de cada medio para su
+    fila del mapa.
     Sin orientación consistente, la fila va sin punto (posicion None).
     """
     textos = [noticias[i]["titulo"] for i in indices]
     if len(textos) < 2:
         return clasificar_encuadre(0.0, 0.0, len(textos)), []
     emb = modelo.encode(textos, batch_size=16, show_progress_bar=False)
-    sesgo = clasificar_encuadre(*_sims_encuadre(emb), len(textos))
     por_medio = {}
     for posicion, i in enumerate(indices):
         por_medio.setdefault(noticias[i]["medio"], []).append(posicion)
+    # Un voto por medio: el % de la tarjeta es la media de los
+    # centroides de cada medio, no de todos los titulares. Así una
+    # segunda aportación no pesa doble y el porcentaje cuadra con
+    # las filas del mapa (cada fila valora solo su medio; por eso
+    # puede salir «sin señal clara» aunque el conjunto oriente).
+    centroides_medio = [np.mean(emb[pos], axis=0)
+                        for pos in por_medio.values()]
+    sesgo = clasificar_encuadre(
+        *_sims_encuadre(np.array(centroides_medio)), len(por_medio))
     filas = []
     for medio, posiciones in por_medio.items():
         clasificacion = clasificar_medio(*_sims_encuadre(emb[posiciones]))
@@ -327,8 +350,15 @@ def titular_prisma(indices, noticias):
     for i in indices:
         palabras += limpiar(noticias[i]["titulo"])
     
-    comunes = [p for p, _ in Counter(palabras).most_common(7)]
-    blacklist = {"gobierno", "españa", "hoy", "última", "nuevo", "tras", "sobre", "según", "dice", "años", "dice", "afirma", "asegura"}
+    comunes = [p for p, _ in Counter(palabras).most_common(10)]
+    # Ni genéricas ni el nombre del medio: «Tema: Verne, nuestro y
+    # gran» no etiqueta una historia, etiqueta el ruido.
+    blacklist = {"gobierno", "españa", "hoy", "última", "nuevo", "tras",
+                 "sobre", "según", "dice", "años", "afirma", "asegura",
+                 "nuestro", "nuestra", "nuestros", "nuestras", "gran",
+                 "grande", "primer", "primera", "último", "nueva"}
+    blacklist |= {w.lower() for i in indices
+                  for w in re.split(r"[^\w]+", noticias[i]["medio"]) if w}
     comunes = [p for p in comunes if p not in blacklist][:4]
     
     if len(comunes) >= 3:
@@ -348,6 +378,9 @@ def titular_prisma(indices, noticias):
     return f"{random.choice(prefijos)} {tema}"
 
 def resumen_prisma(indices, noticias):
+    # indices ya son los de la tarjeta visible (sin duplicados):
+    # medios únicos y titulares/aportaciones se cuentan aparte,
+    # la segunda aportación no suma un medio.
     medios = [noticias[i]["medio"] for i in indices]
     titulos = [noticias[i]["titulo"] for i in indices]
     
@@ -376,6 +409,8 @@ def resumen_prisma(indices, noticias):
     
     return {
         "num_medios": len(set(medios)),
+        "num_titulares": len(titulos),
+        "cobertura_unica": len(set(medios)) == 1,
         "sentimiento": sentimiento,
         "angulos": angulos,
         "emoji": emoji
@@ -565,16 +600,6 @@ def generar_index_html(noticias, grupos, fecha_legible, fecha_iso, cachebuster, 
     </header>
 
     <div class="container">
-        <div class="buscador-rapido">
-            <form action="vigilante.html" method="get">
-                <input type="text" name="q" placeholder="👁️ Modo Vigilante: busca un tema (ej. vivienda, inmigración, sanidad...)" autocomplete="off">
-                <button type="submit">🔍 Vigilar</button>
-            </form>
-            <p style="font-size: 12px; color: var(--text-tertiary); margin-top: 8px;">
-                Análisis semántico, actualizado cada dos horas, de cómo los medios abordan el tema
-            </p>
-        </div>
-
         <div class="filtro-container">
             <label for="filtro-medio">📋 Filtrar por medio:</label>
             <select id="filtro-medio">
@@ -583,27 +608,35 @@ def generar_index_html(noticias, grupos, fecha_legible, fecha_iso, cachebuster, 
     
     medios_lista = sorted(set(n["medio"] for n in noticias))
     for medio in medios_lista:
-        html += f'                <option value="{medio}">{medio}</option>\n'
+        html += (f'                <option value="{html_mod.escape(medio, quote=True)}">'
+                 f'{html_mod.escape(medio)}</option>\n')
     
     html += '''            </select>
         </div>
 '''
     
     fichas = {}
+    # Comparadas (>=2 medios) antes que cobertura única.
+    grupos = ordenar_grupos_portada(grupos, noticias)
     for i, grupo in enumerate(grupos[:15]):
-        sesgo, filas_mapa = analizar_sesgo(grupo, noticias)
-        resumen = resumen_prisma(grupo, noticias)
-        titular = titular_prisma(grupo, noticias)
-        
-        medios_grupo = list(set(noticias[i]["medio"] for i in grupo))
-        medios_str = ",".join(medios_grupo)
+        # Todo se cuenta sobre la tarjeta visible: resumen, mapa,
+        # lista y «lo que no cuentan» cuadran entre sí.
+        tarjeta = preparar_tarjeta(grupo, noticias)
+        indices_tarjeta = [item["indice"] for item in tarjeta]
+        sesgo, filas_mapa = analizar_sesgo(indices_tarjeta, noticias)
+        resumen = resumen_prisma(indices_tarjeta, noticias)
+        titular = titular_prisma(indices_tarjeta, noticias)
+
+        medios_grupo = sorted({noticias[j]["medio"]
+                               for j in indices_tarjeta})
+        medios_str = html_mod.escape(json.dumps(medios_grupo, ensure_ascii=False), quote=True)
         
         html += f'''
         <div class="card" id="historia-{i + 1}" data-medios="{medios_str}">
             <h2>{titular}</h2>
             <div class="resumen">
                 {resumen['emoji']} <strong>Resumen IA:</strong>
-                {etiqueta_medios(resumen['num_medios'])} · {resumen['sentimiento']} · 
+                {etiqueta_medios(resumen['num_medios'])} · {resumen['num_titulares']} {'titular' if resumen['num_titulares'] == 1 else 'titulares'}{' · Cobertura única' if resumen['cobertura_unica'] else ''} · {resumen['sentimiento']} ·
                 {', '.join(resumen['angulos']) if resumen['angulos'] else 'enfoque directo'}
             </div>
             <div class="sesgo-simple">
@@ -623,6 +656,7 @@ def generar_index_html(noticias, grupos, fecha_legible, fecha_iso, cachebuster, 
                     <span>Progresista {sesgo['pct_prog']}%</span>
                     <span>Conservador {sesgo['pct_cons']}%</span>
                 </div>
+                <p class="sesgo-nota">Porcentaje del conjunto, un voto por medio; cada fila del mapa valora solo ese medio y puede salir «sin señal clara».</p>
 """
         # Mapa de enfoques: dónde cae cada medio en esta historia.
         html += html_mapa_enfoques(filas_mapa)
@@ -631,7 +665,6 @@ def generar_index_html(noticias, grupos, fecha_legible, fecha_iso, cachebuster, 
         # Línea de tiempo: titulares en orden cronológico, sin duplicar
         # medio con titulares casi idénticos, con hora y tiempo relativo.
         ahora_ts = time.time()
-        tarjeta = preparar_tarjeta(grupo, noticias)
 
         def fila_titular(item):
             n = item["noticia"]
@@ -705,9 +738,10 @@ def generar_index_html(noticias, grupos, fecha_legible, fecha_iso, cachebuster, 
             "enfoque": enfoque_por_medio.get(item["noticia"]["medio"]),
         } for item in tarjeta]
         fichas[nombre_csv(i + 1)] = csv_historia(items_datos)
-        # Compartir/copiar apuntan a la vista previa pública: es la
-        # URL cuyo og:image (la ficha PNG) leen WhatsApp y X. La
-        # historia completa queda enlazada desde la vista previa.
+        # WhatsApp/X apuntan a la vista previa pública: es la URL
+        # cuyo og:image (la ficha PNG) leen. «copiar enlace», en
+        # cambio, copia la historia completa en portada
+        # (index.html#historia-N), no la ficha.
         url_compartir = url_vista_previa(i + 1)
         cita = cita_historia(titular, items_datos, url_compartir,
                              ahora_ts)
@@ -718,7 +752,7 @@ def generar_index_html(noticias, grupos, fecha_legible, fecha_iso, cachebuster, 
             <p class="compartir-historia">Compartir:
                 <a href="https://wa.me/?text={texto_compartir}%20{url_compartir}" target="_blank" rel="noopener">WhatsApp</a> ·
                 <a href="https://twitter.com/intent/tweet?text={texto_compartir}&url={url_compartir}" target="_blank" rel="noopener">X</a> ·
-                <a href="{url_compartir}" onclick="return copiarEnlacePrisma(this, '{url_compartir}')">copiar enlace</a> ·
+                <a href="{url_historia}" onclick="return copiarEnlacePrisma(this, '{url_historia}')">copiar enlace</a> ·
                 <a href="{DIR_FICHAS}/{nombre_vista_previa(i + 1)}">ficha</a>
             </p>
             <p class="compartir-historia citar-historia">Para citar:
@@ -814,17 +848,12 @@ def generar_index_html(noticias, grupos, fecha_legible, fecha_iso, cachebuster, 
 
         document.getElementById('filtro-medio').addEventListener('change', function(e) {{
             const medio = e.target.value;
-            document.querySelectorAll('.card').forEach(card => {{
-                if (medio === 'todos') {{
-                    card.style.display = 'block';
-                }} else {{
-                    const mediosCard = card.dataset.medios.split(',');
-                    if (mediosCard.includes(medio)) {{
-                        card.style.display = 'block';
-                    }} else {{
-                        card.style.display = 'none';
-                    }}
-                }}
+            document.querySelectorAll('.card[data-medios]').forEach(card => {{
+                let mediosCard = [];
+                try {{ mediosCard = JSON.parse(card.dataset.medios || '[]'); }}
+                catch (err) {{ mediosCard = (card.dataset.medios || '').split(','); }}
+                card.style.display =
+                    (medio === 'todos' || mediosCard.includes(medio)) ? '' : 'none';
             }});
         }});
 
@@ -1270,8 +1299,10 @@ def generar_espana_html(noticias_espana, fecha_legible, fecha_iso, cachebuster, 
         const select = document.getElementById('filtro-medio');
         select.addEventListener('change', function(e) {{
             const medio = e.target.value;
-            document.querySelectorAll('#lista-historias .card').forEach(tarjeta => {{
-                const medios = (tarjeta.dataset.medios || '').split(',');
+            document.querySelectorAll('#lista-historias .card[data-medios]').forEach(tarjeta => {{
+                let medios = [];
+                try {{ medios = JSON.parse(tarjeta.dataset.medios || '[]'); }}
+                catch (err) {{ medios = (tarjeta.dataset.medios || '').split(','); }}
                 tarjeta.style.display =
                     (medio === 'todos' || medios.includes(medio)) ? '' : 'none';
             }});
@@ -1785,7 +1816,8 @@ if __name__ == "__main__":
     logging.info(f"✅ {len(noticias)} noticias tras deduplicar")
     
     logging.info("📊 Clusterizando...")
-    grupos = clusterizar(embeddings, noticias)
+    grupos = ordenar_grupos_portada(clusterizar(embeddings, noticias),
+                                     noticias)
     logging.info(f"✅ {len(grupos)} grupos formados")
     
     logging.info("🕰️ Actualizando histórico de historias...")
