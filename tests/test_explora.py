@@ -225,7 +225,11 @@ class TestIntegracionPortada(unittest.TestCase):
         # desplegable manual si no hay portapapeles
         self.assertIn(">cita</a>", codigo)
         self.assertIn("cita_historia(titular, items_datos", codigo)
-        self.assertIn("¡cita copiada!", codigo)
+        # La confirmación vive en copiar.py (script común)
+        ruta_copiar = os.path.join(os.path.dirname(__file__), "..",
+                                   "copiar.py")
+        with open(ruta_copiar, encoding="utf-8") as f:
+            self.assertIn("¡cita copiada!", f.read())
         self.assertIn('class="cita-manual"', codigo)
         self.assertIn("Para citar:", codigo)
         self.assertIn('open("explora.html"', codigo)
