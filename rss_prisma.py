@@ -51,6 +51,7 @@ from fichas import (DIR_FICHAS, MAX_MEDIOS_FICHA, escribir_fichas,
                     nombre_vista_previa, png_ficha, url_vista_previa)
 from explora import (cita_historia, csv_historia, html_explora, nombre_csv,
                      preparar_historias)
+from copiar import SCRIPT_COPIAR_PRISMA
 from ingesta import (es_termino_tecnico, filtrar_por_antiguedad,
                      limpiar_html as _limpiar_html_ingesta,
                      ordenar_grupos_portada)
@@ -789,51 +790,8 @@ def generar_index_html(noticias, grupos, fecha_legible, fecha_iso, cachebuster, 
         <button onclick="copiarPortapapeles('https://prismanews.github.io/prisma/')" class="share-btn copy">📋</button>
     </div>
 
+    {SCRIPT_COPIAR_PRISMA}
     <script>
-        function copiarPortapapeles(texto) {{
-            navigator.clipboard.writeText(texto).then(() => {{
-                let toast = document.createElement('div');
-                toast.textContent = '✅ Enlace copiado';
-                toast.style.cssText = `
-                    position: fixed; bottom: 100px; left: 50%; transform: translateX(-50%);
-                    background: rgba(0,0,0,0.9); color: white; padding: 12px 24px;
-                    border-radius: 50px; font-size: 14px; z-index: 10000;
-                    animation: slideUp 0.3s ease;
-                `;
-                document.body.appendChild(toast);
-                setTimeout(() => toast.remove(), 2000);
-            }});
-        }}
-
-
-        function copiarEnlacePrisma(enlace, url) {{
-            if (navigator.clipboard && navigator.clipboard.writeText) {{
-                navigator.clipboard.writeText(url).then(function() {{
-                    var original = enlace.textContent;
-                    enlace.textContent = '¡copiado!';
-                    setTimeout(function() {{ enlace.textContent = original; }}, 2000);
-                }});
-                return false;
-            }}
-            return true;
-        }}
-        function copiarCitaPrisma(enlace) {{
-            function abrirManual() {{
-                var tarjeta = enlace.closest('.card');
-                var manual = tarjeta && tarjeta.querySelector('.cita-manual');
-                if (manual) {{ manual.open = true; }}
-            }}
-            if (navigator.clipboard && navigator.clipboard.writeText) {{
-                navigator.clipboard.writeText(enlace.dataset.cita).then(function() {{
-                    var original = enlace.textContent;
-                    enlace.textContent = '¡cita copiada!';
-                    setTimeout(function() {{ enlace.textContent = original; }}, 2000);
-                }}).catch(abrirManual);
-            }} else {{
-                abrirManual();
-            }}
-            return false;
-        }}
         function compartirPrisma() {{
             if (navigator.share) {{
                 navigator.share({{
@@ -1269,33 +1227,8 @@ def generar_espana_html(noticias_espana, fecha_legible, fecha_iso, cachebuster, 
         <button onclick="copiarPortapapeles('https://prismanews.github.io/prisma/espana.html')" class="share-btn copy">📋</button>
     </div>
 
+    {SCRIPT_COPIAR_PRISMA}
     <script>
-        function copiarPortapapeles(texto) {{
-            navigator.clipboard.writeText(texto).then(() => {{
-                let toast = document.createElement('div');
-                toast.textContent = '✅ Enlace copiado';
-                toast.style.cssText = `
-                    position: fixed; bottom: 100px; left: 50%; transform: translateX(-50%);
-                    background: rgba(0,0,0,0.9); color: white; padding: 12px 24px;
-                    border-radius: 50px; font-size: 14px; z-index: 10000;
-                `;
-                document.body.appendChild(toast);
-                setTimeout(() => toast.remove(), 2000);
-            }});
-        }}
-
-        function copiarEnlacePrisma(enlace, url) {{
-            if (navigator.clipboard && navigator.clipboard.writeText) {{
-                navigator.clipboard.writeText(url).then(function() {{
-                    var original = enlace.textContent;
-                    enlace.textContent = '¡copiado!';
-                    setTimeout(function() {{ enlace.textContent = original; }}, 2000);
-                }});
-                return false;
-            }}
-            return true;
-        }}
-
         const select = document.getElementById('filtro-medio');
         select.addEventListener('change', function(e) {{
             const medio = e.target.value;
