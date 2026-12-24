@@ -19,6 +19,8 @@ import math
 import re
 import unicodedata
 
+from ingesta import es_termino_tecnico
+
 # Palabras frecuentes en titulares que no identifican una historia concreta.
 PALABRAS_GENERICAS = {
     "gobierno", "espana", "espanol", "espanola", "hoy", "ayer", "manana",
@@ -90,6 +92,10 @@ def palabras_clave(titulo):
         if not limpia:
             continue
         norm = _normalizar(limpia)
+        # Ruido técnico (CSS/SVG colado en el titular) nunca es
+        # entidad: «fill», «f5a623st1» o «st0» no identifican nada.
+        if es_termino_tecnico(norm):
+            continue
         es_propio = limpia[0].isupper() and norm not in PALABRAS_GENERICAS
         if norm.isdigit() and len(norm) >= 3:
             claves.add(norm)

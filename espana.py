@@ -18,6 +18,7 @@ Qué / cuándo / cómo, sin inventar datos:
 """
 
 import html
+import json
 import re
 import unicodedata
 import urllib.parse
@@ -280,7 +281,7 @@ def html_tarjetas_espana(noticias, grupos, info_medios, ahora_ts):
                                for item in tarjeta})
         titular = _titular_historia(grupo, noticias)
         html_tarjetas += f"""
-        <div class="card" id="historia-{i + 1}" data-medios="{html.escape(','.join(medios_grupo), quote=True)}">
+        <div class="card" id="historia-{i + 1}" data-medios="{html.escape(json.dumps(medios_grupo, ensure_ascii=False), quote=True)}">
             <h2>{html.escape(titular)}</h2>
             <div class="resumen">🌍 <strong>{etiqueta_medios(len(medios_grupo))}</strong> {"cuenta" if len(medios_grupo) == 1 else "cuentan"} esta historia</div>
 """
