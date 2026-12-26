@@ -770,7 +770,7 @@ def generar_index_html(noticias, grupos, fecha_legible, fecha_iso, cachebuster, 
     # Fichas de esta generación; escribir_fichas limpia las antiguas.
     # OJO workflow: hay que añadir fichas/ al git add para publicarlas.
     escribir_fichas(fichas)
-    html += '''
+    html += f'''
         <div class="cta-section">
             <h3>¿Te gusta Prisma?</h3>
             <p>Ayúdanos a crecer y entender mejor los medios de comunicación</p>
