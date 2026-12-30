@@ -1,10 +1,346 @@
 [
   {
-    "titulo": "Ataque de EE UU a Cuba, en vivo | Cuba acusa en la ONU a EE UU de entrar en otra “guerra sin sentido de consecuencias incalculables”",
+    "titulo": "La ciencia y el dinero detrás de la longevidad de las estrellas del deporte: \"Se han dado cuenta de que no es un gasto, es una inversión\"",
+    "medio": "El Mundo",
+    "fecha": 1798594925,
+    "link": "https://www.elmundo.es/deportes/mas-deporte/2026/12/30/6b28296dfc6c83be538b4577.html",
+    "resumen": "LeBron, Messi, Cristiano, Djokovic, Hamilton, Kipchoge...Los deportistas cada vez compiten durante más tiempo al máximo nivel. \"El cuerpo humano es como un coche. Si lo cuidas, durará más\", dicen los expertos Leer"
+  },
+  {
+    "titulo": "La intensa resaca de la A-5 con quejas vecinales por los atascos en la superficie: \"Tardamos 20 minutos en un trayecto que antes hacíamos en apenas cinco\"",
+    "medio": "El Mundo",
+    "fecha": 1798594845,
+    "link": "https://www.elmundo.es/madrid/2026/12/30/6b33fc76fdddff89098b4588.html",
+    "resumen": "El Ayuntamiento sostiene que las obras aún no han concluido y que están abiertos a oír soluciones. La glorieta junto a Los Yébenes, el punto más difícil Leer"
+  },
+  {
+    "titulo": "Las 10 novelas más esperadas de 2027",
+    "medio": "El Mundo",
+    "fecha": 1798594820,
+    "link": "https://www.elmundo.es/la-lectura/2026/12/30/6b2a7719e4d4d8ad3d8b45bf.html",
+    "resumen": "Desde La Lectura seleccionamos una decena de novelas que se publicarán los próximos meses para empezar el año nuevo con la mejor literatura Leer"
+  },
+  {
+    "titulo": "Rumbo a la primera casa en la Luna: pequeña como una caravana pero resistente ante una atmósfera violenta",
+    "medio": "El Mundo",
+    "fecha": 1798594791,
+    "link": "https://www.elmundo.es/papel/futuro/2026/12/29/6b293e2ee9cf4ac97e8b45bf.html",
+    "resumen": "La empresa franco-italiana Thales Alenia ensamblará en 2027 el primer hábitat permanente en el satélite: una nave sobre neumáticos con 30 años de vida prevista y capaz de alojar a dos astronautas Leer"
+  },
+  {
+    "titulo": "Trump promete «una Cuba libre» en la cumbre del Escudo de las Américas y avisa de que no ha terminado: «Vamos a continuar»",
+    "medio": "OK Diario",
+    "fecha": 1798594362,
+    "link": "https://okdiario.com/internacional/trump-promete-cuba-libre-cumbre-del-escudo-americas-avisa-que-no-terminado-vamos-continuar-21489944",
+    "resumen": "El presidente de EEUU, Donald Trump, ha prometido tener «una Cuba libre» y que la operación contra la dictadura castrense continuará. «Hemos tenido un episodio muy exitoso y vamos a seguir adelante. Vamos a tener una Cuba libre», ha asegurado durante el encuentro en su residencia de Mar-a-Lago con representantes de seis presidentes latinoamericanos y … Continuar leyendo \"Trump promete «una Cuba libre» en la cumbre del Escudo de las Américas y avisa de que no ha terminado: «Vamos a continuar»\""
+  },
+  {
+    "titulo": "Trump asegura que Rubio mantiene \"muy buenas conversaciones\" con Cuba y se reserva \"todas las opciones\"",
+    "medio": "Europa Press",
+    "fecha": 1798594276,
+    "link": "https://www.europapress.es/internacional/noticia-trump-asegura-rubio-mantiene-muy-buenas-conversaciones-cuba-reserva-todas-opciones-20261230023116.html",
+    "resumen": "El presidente de Estados Unidos, Donald Trump, ha asegurado que el secretario de Estado, Marco Rubio, está manteniendo \"muy buenas conversaciones\" --a diario y \"a cada hora\"-- con representantes de Cuba para trasladar las condiciones de Washington tras el reciente ataque aéreo contra la isla, al tiempo que ha advertido de que su Administración se reserva \"todas las opciones\" y hará \"lo que sea necesario\" para defender al país."
+  },
+  {
+    "titulo": "El ataque de EEUU a Cuba agrava la incertidumbre del negocio español en retirada: del cese de Meliá a la suspensión de Iberia y el desplome del 39% de las exportaciones",
+    "medio": "El Mundo",
+    "fecha": 1798593639,
+    "link": "https://www.elmundo.es/economia/2026/12/30/6b32456fe4d4d8c71a8b4577.html",
+    "resumen": "Hasta 2025, las entidades que han exportado a la isla durante cuatro años consecutivos habían sido más de 700, pero este año ya se han retirado el 17,4% Leer"
+  },
+  {
+    "titulo": "El año más negro de la violencia machista tras una ruptura: el 56% de las víctimas mortales, asesinadas por ex parejas",
+    "medio": "El Mundo",
+    "fecha": 1798593623,
+    "link": "https://www.elmundo.es/espana/2026/12/30/6b2d1c14e9cf4a85558b4584.html",
+    "resumen": "Este 2026, la violencia de género se ha cobrado la vida de 52 mujeres en España. Los datos continúan estancados desde hace más de una década. Detrás de cada cifra hay un nombre y una historia. Leer"
+  },
+  {
+    "titulo": "El ciberataque a la DGT deja 60.000 coches nuevos sin fecha de entrega por el bloqueo a las matriculaciones",
+    "medio": "El Mundo",
+    "fecha": 1798593617,
+    "link": "https://www.elmundo.es/economia/empresas/2026/12/30/6b33bbe5e4d4d801178b4571.html",
+    "resumen": "La DGT comienza a otorgar permisos temporales, pero la solución definitiva no se espera hasta enero y serán necesarias actuaciones adicionales para salvar las ayudas Leer"
+  },
+  {
+    "titulo": "Vivas pide a Feijóo \"una estrategia de Estado\" para Ceuta con \"10 ejes prioritarios\": de devolver a los 11.000 inmigrantes que quedan en la ciudad a mejoras fiscales",
+    "medio": "El Mundo",
+    "fecha": 1798593616,
+    "link": "https://www.elmundo.es/espana/2026/12/30/6b33c931e4d4d889758b45aa.html",
+    "resumen": "Reclama \"adecuar\" la normativa migratoria al \"caso singular\" de Ceuta y Melilla, las únicas fronteras terrestres de Europa en África Leer"
+  },
+  {
+    "titulo": "Ataque de EEUU a Cuba, en directo: última hora del conflicto, qué está pasando en la isla, reacciones de las principales potencias y últimas decisiones de Trump",
+    "medio": "OK Diario",
+    "fecha": 1798592609,
+    "link": "https://okdiario.com/internacional/ataque-eeuu-cuba-directo-ultima-hora-del-conflicto-que-esta-pasando-isla-reacciones-principales-potencias-ultimas-decisiones-trump-21483563",
+    "resumen": "La tensión entre Estados Unidos y Cuba ha alcanzado un nivel sin precedentes después de que el Gobierno de Donald Trump ordenara este lunes 28 de diciembre un ataque militar contra varias instalaciones del puerto de La Habana. Washington justificó la operación alegando que el régimen cubano estaba «desarrollando y almacenando» drones de ataque y … Continuar leyendo \"Ataque de EEUU a Cuba, en directo: última hora del conflicto, qué está pasando en la isla, reacciones de las principales potencias y últimas decisiones de Trump\""
+  },
+  {
+    "titulo": "Oscar Wilde, escritor, sobre la vejez: «La tragedia de hacerse mayor no es ser viejo, sino seguir sintiéndose joven»",
+    "medio": "OK Diario",
+    "fecha": 1798590242,
+    "link": "https://okdiario.com/curiosidades/oscar-wilde-escritor-opinion-vejez-tragedia-hacerse-mayor-no-ser-viejo-sino-seguir-sintiendose-joven-21476100",
+    "resumen": "Cumplir años no siempre significa sentirse mayor. Hay personas que, pese a haber superado los 50, los 60 o incluso los 70 años, aseguran que por dentro siguen teniendo la misma energía, inquietudes e ilusiones que cuando eran jóvenes. Oscar Wilde encontró una manera ingeniosa de expresar esa contradicción con una frase que aparece en … Continuar leyendo \"Oscar Wilde, escritor, sobre la vejez: «La tragedia de hacerse mayor no es ser viejo, sino seguir sintiéndose joven»\""
+  },
+  {
+    "titulo": "Los vulcanólogos realizan hasta 106.000 mediciones en el Teide y encuentran relaciones entre el incremento de CO₂ y los terremotos",
+    "medio": "OK Diario",
+    "fecha": 1798590150,
+    "link": "https://okdiario.com/ciencia/vulcanologos-realizan-mediciones-teide-encuentran-relaciones-incremento-co%e2%82%82-terremotos-21447746",
+    "resumen": "Los investigadores llevan años analizando los gases que libera el Teide para conocer mejor su actividad interna. Un nuevo estudio científico, basado en más de 106.000 mediciones, ha encontrado una posible relación entre los aumentos de dióxido de carbono (CO₂) y los posteriores episodios de actividad sísmica en Tenerife. Los resultados aportan nuevas pistas para … Continuar leyendo \"Los vulcanólogos realizan hasta 106.000 mediciones en el Teide y encuentran relaciones entre el incremento de CO₂ y los terremotos\""
+  },
+  {
+    "titulo": "Los notarios expertos coinciden sobre las herencias: «La persona viuda no tiene derecho a heredar un piso aunque exista testamento»",
+    "medio": "OK Diario",
+    "fecha": 1798589981,
+    "link": "https://okdiario.com/economia/aclaran-notarios-herencias-persona-viuda-no-tiene-derecho-heredar-piso-aunque-exista-testamento-20414743",
+    "resumen": "Las herencias se distribuyen en tres partes, conocidas como tercios: el tercio de legítima, el tercio de mejora y el tercio de libre disposición. El tercio de legítima corresponde a los herederos forzosos o legitimarios, entre los que se encuentran los hijos y descendientes, además del cónyuge viudo en los términos establecidos por la ley. … Continuar leyendo \"Los notarios expertos coinciden sobre las herencias: «La persona viuda no tiene derecho a heredar un piso aunque exista testamento»\""
+  },
+  {
+    "titulo": "Tabla completa de la subida de las pensiones a partir del 1 de enero de 2027: las cuantías máximas y mínimas",
+    "medio": "OK Diario",
+    "fecha": 1798589974,
+    "link": "https://okdiario.com/economia/oficial-tabla-subida-pensiones-partir-del-1-enero-2027-maximas-minimas-21366303",
+    "resumen": "Aunque las pensiones están en el punto de mira de todos, ya están las cuantías máximas y mínimas para este enero de 2027 a expensas de lo que se publique el 15 de diciembre. Según el Ministerio de Inclusión, Seguridad Social y Migraciones, las pensiones contributivas se revalorizarán el año que viene un 3,5%, a … Continuar leyendo \"Tabla completa de la subida de las pensiones a partir del 1 de enero de 2027: las cuantías máximas y mínimas\""
+  },
+  {
+    "titulo": "La inteligencia de Israel informó a Trump de que Cuba tenía drones iraníes capaces de alcanzar EEUU",
+    "medio": "OK Diario",
+    "fecha": 1798589953,
+    "link": "https://okdiario.com/internacional/inteligencia-israel-informo-trump-que-cuba-tenia-drones-iranies-capaces-alcanzar-eeuu-21489839",
+    "resumen": "La inteligencia de Israel informó a Donal Trump, presidente de Estados Unidos, de que el régimen cubano estaba en posesión de drones iraníes capaces de alcanzar territorio estadounidense. El presidente republicano habría recibido un informe en el verano de 2025 elaborado por la inteligencia israelí en el que se notificaba que Irán habría entregado drones … Continuar leyendo \"La inteligencia de Israel informó a Trump de que Cuba tenía drones iraníes capaces de alcanzar EEUU\""
+  },
+  {
+    "titulo": "Jaime, un español viviendo en Suiza, sobre el precio de los alimentos: «Para que veáis si merece la pena venir aquí a trabajar o no»",
+    "medio": "OK Diario",
+    "fecha": 1798589910,
+    "link": "https://okdiario.com/economia/jaime-viviendo-suiza-sobre-precio-alimentos-que-veais-si-merece-pena-venir-aqui-trabajar-o-no-21418504",
+    "resumen": "Los sueldos suizos figuran desde hace años entre las razones favoritas de quienes sopesan dejar España para buscar trabajo fuera. Las estadísticas oficiales respaldan esa fama, pero el país helvético es también uno de los más caros del continente, de modo que decidir si compensa el cambio exige mirar con calma lo que se gana … Continuar leyendo \"Jaime, un español viviendo en Suiza, sobre el precio de los alimentos: «Para que veáis si merece la pena venir aquí a trabajar o no»\""
+  },
+  {
+    "titulo": "Nuevo juicio contra el periodista José Rubén Zamora por presunta obstrucción de la justicia en Guatemala",
     "medio": "El País",
-    "fecha": 1798579158,
-    "link": "https://elpais.com/america/2026-12-29/ataque-de-ee-uu-a-cuba-en-vivo.html",
-    "resumen": "Guterres condena la acción militar en la reunión del Consejo de Seguridad: “Constituye una violación del derecho internacional”| El embajador de EE UU defiende la operación | La UE expresa “preocupación” por el ataque, pero evita condenarlo"
+    "fecha": 1798588188,
+    "link": "https://elpais.com/america/2026-12-29/nuevo-juicio-contra-el-periodista-jose-ruben-zamora-por-presunta-obstruccion-de-la-justicia-en-guatemala.html",
+    "resumen": "El fundador de elPeriódico asegura estar “sorprendido” por el fallo, dictado días después de que el mismo tribunal archivara una acusación por documentos falsificados"
+  },
+  {
+    "titulo": "Las razones del corazón",
+    "medio": "La Vanguardia",
+    "fecha": 1798587300,
+    "link": "https://www.lavanguardia.com/opinion/20261230/11718773/razones-corazon.html",
+    "resumen": "2027 es el año en el que la IA revelará al mundo su potencia y el hombre no podrá controlarla"
+  },
+  {
+    "titulo": "El cable que une Cuba y Ceuta",
+    "medio": "La Vanguardia",
+    "fecha": 1798587000,
+    "link": "https://www.lavanguardia.com/opinion/20261230/11718895/cable-une-cuba-ceuta.html",
+    "resumen": ""
+  },
+  {
+    "titulo": "Perspectivas económicas favorables el 2027",
+    "medio": "La Vanguardia",
+    "fecha": 1798587000,
+    "link": "https://www.lavanguardia.com/opinion/20261230/11719096/perspectivas-economicas-favorables-2027.html",
+    "resumen": ""
+  },
+  {
+    "titulo": "La radicalidad del moderado",
+    "medio": "La Vanguardia",
+    "fecha": 1798587000,
+    "link": "https://www.lavanguardia.com/opinion/20261230/11718779/radicalidad-moderado.html",
+    "resumen": "Illa pedirá verse con Feijóo cuando sea investido, para saber su plan para Catalunya"
+  },
+  {
+    "titulo": "La Europa de la confrontación",
+    "medio": "La Vanguardia",
+    "fecha": 1798587000,
+    "link": "https://www.lavanguardia.com/opinion/20261230/11718772/europa-confrontacion.html",
+    "resumen": "El lenguaje de la agresión que circula en los discursos y en las redes crean un clima de choque"
+  },
+  {
+    "titulo": "Unas líneas cada día",
+    "medio": "La Vanguardia",
+    "fecha": 1798587000,
+    "link": "https://www.lavanguardia.com/opinion/20261230/11718774/lineas-dia.html",
+    "resumen": "Dispositivos, redes y apps nos recuerdan cosas que no nos aportan nada"
+  },
+  {
+    "titulo": "Hay que darse un capricho",
+    "medio": "La Vanguardia",
+    "fecha": 1798587000,
+    "link": "https://www.lavanguardia.com/opinion/20261230/11719047/hay-darse-capricho.html",
+    "resumen": "Entre tanta fiesta colectiva y canje de regalos, conviene darse un capricho íntimo"
+  },
+  {
+    "titulo": "Rosatom denuncia un ataque con drones a la central nuclear de Zaporozhie y la muerte de una empleada",
+    "medio": "Moncloa.com",
+    "fecha": 1798586308,
+    "link": "https://www.moncloa.com/2026/12/30/ataque-central-nuclear-zaporozhie-rosatom-3496260/",
+    "resumen": "Rosatom atribuye a drones ucranianos la muerte de una empleada de la central de Zaporozhie y dos ataques más. La OIEA no confirma la autoría. La entrada Rosatom denuncia un ataque con drones a la central nuclear de Zaporozhie y la muerte de una empleada aparece primero en Moncloa ."
+  },
+  {
+    "titulo": "Bangladesh compra cazas chinos J-10CE y amplía la huella militar china en Asia del Sur",
+    "medio": "Moncloa.com",
+    "fecha": 1798586305,
+    "link": "https://www.moncloa.com/2026/12/30/bangladesh-compra-cazas-chinos-j10ce-3496257/",
+    "resumen": "Bangladesh firma la compra de una veintena de cazas chinos J-10CE por unos 2.300 millones de dólares y se convierte en el tercer cliente del modelo. La entrada Bangladesh compra cazas chinos J-10CE y amplía la huella militar china en Asia del Sur aparece primero en Moncloa ."
+  },
+  {
+    "titulo": "Italia congela las armas a Ucrania hasta 2027: Meloni cede ante Salvini",
+    "medio": "Moncloa.com",
+    "fecha": 1798586302,
+    "link": "https://www.moncloa.com/2026/12/30/italia-congela-armas-ucrania-2027-3496254/",
+    "resumen": "Italia suspende nuevos envíos de armas a Ucrania hasta después de las elecciones de 2027 por la presión de Salvini y el rechazo del 56% de los italianos. La entrada Italia congela las armas a Ucrania hasta 2027: Meloni cede ante Salvini aparece primero en Moncloa ."
+  },
+  {
+    "titulo": "Page promete 270 millones en vivienda para Castilla-La Mancha: de las ‘preocupaciones’ a soluciones",
+    "medio": "Moncloa.com",
+    "fecha": 1798586299,
+    "link": "https://www.moncloa.com/2026/12/30/page-vivienda-castilla-la-mancha-3496251/",
+    "resumen": "Castilla-La Mancha reserva más de 270 millones a vivienda en 2027: la mayor convocatoria de alquiler de su historia y ayudas de hasta 15.000 euros para jóvenes. La entrada Page promete 270 millones en vivienda para Castilla-La Mancha: de las ‘preocupaciones’ a soluciones aparece primero en Moncloa ."
+  },
+  {
+    "titulo": "España cierra el Plan de Recuperación con 99.000 millones de fondos europeos recibidos",
+    "medio": "Moncloa.com",
+    "fecha": 1798586287,
+    "link": "https://www.moncloa.com/2026/12/30/plan-recuperacion-espana-99000-millones-3496240/",
+    "resumen": "El PRTR cierra 2026 con 98.900 millones recibidos, una ejecución del 74,5% y 1.555 millones suspendidos por Bruselas hasta que España justifique siete hitos. La entrada España cierra el Plan de Recuperación con 99.000 millones de fondos europeos recibidos aparece primero en Moncloa ."
+  },
+  {
+    "titulo": "Euro dólar toca mínimos de 21 meses: la inflación de la eurozona se modera pero la energía repunta un 18%",
+    "medio": "Moncloa.com",
+    "fecha": 1798586284,
+    "link": "https://www.moncloa.com/2026/12/30/euro-dolar-minimos-inflacion-eurozona-3496238/",
+    "resumen": "El euro retrocede a 1,064 dólares, mínimos de 21 meses, con la energía un 18% más cara y la Fed en el 4%-4,25% frente al 2,75% del BCE. La entrada Euro dólar toca mínimos de 21 meses: la inflación de la eurozona se modera pero la energía repunta un 18% aparece primero en Moncloa ."
+  },
+  {
+    "titulo": "España consume cada vez menos cemento en plena crisis por la falta de vivienda",
+    "medio": "El Independiente",
+    "fecha": 1798585610,
+    "link": "https://www.elindependiente.com/economia/2026/12/30/consumo-cemento-crisis-vivienda-construccion/",
+    "resumen": "El consumo de cemento en España está bajando. La paradoja se da que el declive en este material básico se […]"
+  },
+  {
+    "titulo": "Sánchez, el 'pacifista' de la OTAN, aprobó 100 proyectos de defensa en 2026 por 48.000 millones",
+    "medio": "El Independiente",
+    "fecha": 1798585599,
+    "link": "https://www.elindependiente.com/espana/2026/12/30/sanchez-el-pacifista-de-la-otan-aprobo-100-proyectos-de-defensa-en-2026-por-48-000-millones/",
+    "resumen": "Ya no habrás más Consejos de Ministros este 2026. De esta manera, se le cierra la puerta al Gobierno de […]"
+  },
+  {
+    "titulo": "Armengol prevé delegar en Patxi López el cuerpo a cuerpo con Feijóo en las sesiones de control una vez pasada la investidura",
+    "medio": "El Independiente",
+    "fecha": 1798585583,
+    "link": "https://www.elindependiente.com/espana/2026/12/30/francina-armengol-delegar-patxi-lopez-sesiones-control-congreso-feijoo-tras-investidura/",
+    "resumen": "Tras varias vueltas y la evidente falta de prisas por parte de Vox, finalmente sí, hay fecha para el debate […]"
+  },
+  {
+    "titulo": "El año en que Marlaska dinamitó Interior",
+    "medio": "El Independiente",
+    "fecha": 1798585569,
+    "link": "https://www.elindependiente.com/espana/2026/12/30/el-ano-en-que-marlaska-dinamito-interior/",
+    "resumen": "Fernando Grande-Marlaska termina 2026 con una condecoración del Gobierno y la vista puesta en su regreso a la carrera judicial. […]"
+  },
+  {
+    "titulo": "Sánchez y la legislatura sin Presupuestos: 370.000 millones de euros en retoques a las cuentas de 2023",
+    "medio": "El Independiente",
+    "fecha": 1798585553,
+    "link": "https://www.elindependiente.com/economia/2026/12/30/sanchez-legislatura-sin-presupuestos-370000-millones-euros-retoques-cuentas-2023/",
+    "resumen": "Ni en 2024, ni en 2025, ni en 2026. La última legislatura de Pedro Sánchez se ha caracterizado por el […]"
+  },
+  {
+    "titulo": "La seguridad también es infraestructura",
+    "medio": "El Independiente",
+    "fecha": 1798585539,
+    "link": "https://www.elindependiente.com/opinion/2026/12/30/la-seguridad-tambien-es-infraestructura/",
+    "resumen": "Hay años que se recuerdan por una cifra, una elección o una crisis. Para el ferrocarril español, 2026 se recordará […]"
+  },
+  {
+    "titulo": "Cuba, una conquista más compleja que Venezuela para Trump",
+    "medio": "El Independiente",
+    "fecha": 1798585526,
+    "link": "https://www.elindependiente.com/internacional/2026/12/30/cuba-una-conquista-mas-compleja-que-venezuela-para-trump/",
+    "resumen": "Raúl Castro encarna lo que queda de la Revolución en Cuba. Cumplió 95 años en junio y es un símbolo […]"
+  },
+  {
+    "titulo": "El temor de Vox a quedar \"arrinconado\" en el Gobierno sigue condicionando la negociación con Feijóo a dos semanas de la investidura",
+    "medio": "El Independiente",
+    "fecha": 1798585510,
+    "link": "https://www.elindependiente.com/espana/2026/12/30/temor-vox-arrinconado-gobierno-sigue-condicionando-negociacion-feijoo-dos-semanas-investidura/",
+    "resumen": "A menos de dos semanas de que el Congreso de los Diputados celebre el debate de investidura los próximos 12 y […]"
+  },
+  {
+    "titulo": "El abrelatas de Abascal",
+    "medio": "La Vanguardia",
+    "fecha": 1798585500,
+    "link": "https://www.lavanguardia.com/opinion/20261230/11719036/abrelatas-abascal.html",
+    "resumen": "Abascal reprocha a Feijóo que quiera echar al PSOE pero pacte con los socialistas en Bruselas"
+  },
+  {
+    "titulo": "España presenta oficialmente su candidatura para albergar una gigafactoría de inteligencia artificial con una inversión de hasta 5.000 millones",
+    "medio": "HuffPost",
+    "fecha": 1798585494,
+    "link": "https://www.huffingtonpost.es/tecnologia/espana-presenta-oficialmente-candidatura-albergar-gigafactoria-inteligencia-artificial-inversion-5000-millones-f202612.html",
+    "resumen": ""
+  },
+  {
+    "titulo": "Zelenski da por seguro un ataque masivo de Rusia antes del 1 de enero",
+    "medio": "The Objective",
+    "fecha": 1798584714,
+    "link": "https://theobjective.com/internacional/2026-12-29/zelenski-seguro-ataque-masivo-rusia/",
+    "resumen": "El presidente de Ucrania, Volodimir Zelenski, ha anunciado que la inteligencia del país da prácticamente por seguro un ataque masivo de Rusia contra su país antes […]"
+  },
+  {
+    "titulo": "Cuba celebra el «amplio repudio» en Consejo de Seguridad a ataque de EEUU contra La Habana",
+    "medio": "The Objective",
+    "fecha": 1798584011,
+    "link": "https://theobjective.com/internacional/2026-12-29/cuba-celebra-amplio-repudio-eeuu/",
+    "resumen": "El canciller cubano, Bruno Rodríguez, dijo que la reunión de emergencia de este martes del Consejo de Seguridad de la ONU demostró el «amplio repudio» al […]"
+  },
+  {
+    "titulo": "El nuevo Baskonia choca contra un Valencia intratable",
+    "medio": "El País",
+    "fecha": 1798582100,
+    "link": "https://elpais.com/deportes/baloncesto/2026-12-29/el-nuevo-baskonia-choca-contra-un-valencia-intratable.html",
+    "resumen": "Nikola Mirotic aborta con sangre fría y acierto la remontada del equipo vitoriano"
+  },
+  {
+    "titulo": "El peor Real Madrid sucumbe en casa ante un imparable Dubái y cierra el año con una nueva derrota en la Euroliga",
+    "medio": "El Español",
+    "fecha": 1798581249,
+    "link": "https://www.elespanol.com/deportes/baloncesto/20261229/peor-real-madrid-sucumbe-casa-imparable-dubai-cierra-ano-nueva-derrota-euroliga/1003744510859_0.html",
+    "resumen": "Los blancos estuvieron a remolque en todo momento y nunca encontraron la manera de darle la vuelta a la situación (88-102)."
+  },
+  {
+    "titulo": "Adiós a las cebollas sin comprador: el agricultor que convierte 200.000 en un festival gastronómico en Valencia",
+    "medio": "Moncloa.com",
+    "fecha": 1798581168,
+    "link": "https://www.moncloa.com/2026/12/29/cebollas-sin-comprador-festival-valencia-3496206/",
+    "resumen": "Un agricultor de Alboraia se queda con 200.000 cebollas sin comprador, las hace virales en Instagram y acaba montando un festival gastronómico. La entrada Adiós a las cebollas sin comprador: el agricultor que convierte 200.000 en un festival gastronómico en Valencia aparece primero en Moncloa ."
+  },
+  {
+    "titulo": "Adiós a las uvas de la suerte: campanadas con frutos rojos de Almonte que conquistan en Fin de Año",
+    "medio": "Moncloa.com",
+    "fecha": 1798581166,
+    "link": "https://www.moncloa.com/2026/12/29/campanadas-frutos-rojos-almonte-3496203/",
+    "resumen": "Almonte cambia las uvas por frutos rojos. Las campanadas con frutos rojos de Almonte cumplen siete años y este 31 de diciembre se celebran a mediodía. La entrada Adiós a las uvas de la suerte: campanadas con frutos rojos de Almonte que conquistan en Fin de Año aparece primero en Moncloa ."
+  },
+  {
+    "titulo": "Sectores de la derecha de EEUU piden detener a Sánchez tras desvelar TO los drones a Cuba",
+    "medio": "The Objective",
+    "fecha": 1798581051,
+    "link": "https://theobjective.com/internacional/2026-12-29/derecha-eeuu-detener-sanchez-drones-cuba/",
+    "resumen": "La información publicada este martes por THE OBJECTIVE ha cruzado el Atlántico. La noticia de las exportaciones españolas de drones a Cuba ha provocado reacciones entre […]"
+  },
+  {
+    "titulo": "España y Francia cierran el caso del Prestige 24 años después de la catástrofe con un acuerdo económico confidencial",
+    "medio": "HuffPost",
+    "fecha": 1798579545,
+    "link": "https://www.huffingtonpost.es/sociedad/espana-francia-cierran-caso-prestige-24nos-catastrofe-acuerdo-economico-confidencial-f202612.html",
+    "resumen": ""
   },
   {
     "titulo": "Los entrenadores coinciden: \"Una mujer de entre 50 y 60 años debería poder mantenerse sobre una pierna durante varios segundos sin apoyo\"",
@@ -19,13 +355,6 @@
     "fecha": 1798578089,
     "link": "https://www.eldiario.es/motor/sector_y_mercado/llega-nuevo-tsunami-coches-chinos-desembarco-marcas-2027_1_13728416.html",
     "resumen": "Siete nuevos fabricantes de China han anunciado sus planes para entrar en el mercado español, en el que las firmas del gigante asiático controlarán la mitad de las 100 marcas existentes con una cuota de las ventas que acabará 2026 alrededor del 25% Los coches chinos inundan Europa: guía para no perderse en el mapa de marcas El mercado automovilístico español se prepara para una nueva ola que incrementará la intensidad del tsunami de las marcas chinas. Siete nuevos fabricantes han anunciado su intención de desembarcar en España y Europa en 2027, con lo que las firmas procedentes de China se acercarán ya a la mitad del centenar de marcas que habrá en el mercado. El punto de partida de esta nueva ola será una cuota de mercado que rondará el 25%, tras acabar en noviembre en el 22,60% en España, según el último balance mensual elaborado por Ideauto para las patronales ANFAC, Faconauto y GANVAM. La posición de las marcas chinas crece mes a mes por la abundancia de enseñas y también por la amplitud de gama de modelos con precios y un equipamiento competitivos. La superpoblación de marcas seguirá ampliándose en el mercado español del automóvil durante el próximo año. Actualmente, hay un total de 94 referencias operativas en España —frente a las 49 que existían en 2017—, de las cuales 39 son chinas o de capital chino, mientras que las europeas representan hoy el 38% del total. En 2027 desembarcarán siete nuevos fabricantes chinos o de capital chino, lo que llevará a España a superar por primera vez el umbral de las 100 marcas de coches (más del doble que hace una década) y situará a las enseñas bajo órbita del gigante asiático rondando la mitad de todo el mercado por número de firmas. Entre las que preparan su aterrizaje figuran Aito, especializada en vehículos electrificados y vinculada a Seres y Huawei; y Avatr, impulsada por Changan, el gigante de baterías CATL y Huawei. Esta última ya ha confirmado que España será, junto a Noruega, uno de sus mercados europeos de lanzamiento en 2027, con la previsión de introducir seis modelos en Europa en sus tres primeros años, empezando por los Avatr 06T y 07L. La ofensiva se completará con dos nuevas apuestas vinculadas al grupo Chery —iCaur, enfocada en todoterrenos y SUV, y Luxeed, desarrollada conjuntamente con Huawei—, además de Li Auto, centrada en electrificados de gran tamaño y autonomía extendida. El desembarco lo cerrarán Yangwang, la división de gran lujo y altas prestaciones de BYD , y Xiaomi, el gigante tecnológico que ya comercializa con éxito en China sus deportivos eléctricos SU7 y YU7 . El Yangwang 8 supone el debut de la división de lujo de BYD en Europa. La expansión comercial tiene su reflejo directo en la red de concesionarios española. Según los datos de la patronal Faconauto, España cerrará 2026 con 5.235 puntos de venta oficiales, de los cuales 1.282 ya comercializan marcas de capital chino, es decir, uno de cada cuatro (24,5%). El ritmo de aceleración en la recta final del ejercicio sitúa a los fabricantes chinos en disposición de acabar 2026 rozando el 25% de las matriculaciones mensuales en diciembre, impulsados por el empuje comercial de fin de año y el agotamiento de los fondos del Plan Auto+ , que las marcas están supliendo con agresivas campañas promocionales antes de que expire la deducción del 15% en el IRPF el próximo 31 de diciembre. En el acumulado de enero a noviembre, el volumen de matriculaciones de los fabricantes vinculados a China supera ya las 183.000 unidades, lo que representa alrededor del 16,25% del mercado total de 1.114.032 turismos vendidos en España en lo que va de año. BYD adelanta a MG El desembarco asiático compite ya de tú a tú en el corazón del mercado generalista y premium. En la pugna por el liderazgo anual, BYD es la marca china que más turismos ha matriculado en España entre enero y noviembre, con 44.358 unidades, prácticamente el doble (+98,4%) que en el mismo periodo de 2025. Desde octubre ocupa el primer puesto acumulado por delante de MG (SAIC Motor), que suma 42.737 ventas (+1,8%) —y que prevé empezar a fabricar en Ferrol a finales de 2027—, aunque la firma de origen británico recuperó el liderato mensual en noviembre con 5.284 entregas frente a las 4.668 de BYD. El dominio se traslada también al ranking de modelos más vendidos en España. El MG ZS se coronó como el coche más matriculado de todo el país en noviembre con 3.450 unidades y ocupa la cuarta posición en el acumulado anual con 21.939 entregas. Junto a él, el BYD Atto 2 entró en el top 10 general de noviembre al registrar 1.551 matriculaciones. Por detrás de las dos marcas líderes se consolida un segundo pelotón de fuerte crecimiento encabezado por Ebro, aliada industrial del grupo Chery, que alcanza las 23.664 matriculaciones (+129,4%), seguida muy de cerca por las otras dos enseñas principales del mismo consorcio: Omoda, con 23.466 unidades (+88,3%), y Jaecoo, que suma 13.110 entregas (+50,5%). En ese mismo escalón compiten Volvo —propiedad de Geely Holding —, que acumula 13.594 matriculaciones (+3,0%), y Leapmotor, la firma participada por Stellantis que protagoniza el mayor salto porcentual del grupo al disparar sus ventas un 288,6% hasta las 9.842 unidades. A este bloque se suma Geely como marca propia, que superó por primera vez las 2.000 entregas mensuales en noviembre (2.184) y alcanza ya los 7.491 turismos vendidos en el año."
-  },
-  {
-    "titulo": "Stella Li, vicepresidenta ejecutiva de BYD: «La protección de los aranceles y el juego político nunca os harán fuertes»",
-    "medio": "OK Diario",
-    "fecha": 1798577828,
-    "link": "https://okdiario.com/techy/stella-li-byd-aranceles-juego-politico-nunca-os-haran-fuertes-ford-21484291",
-    "resumen": "Estados Unidos está a un paso de cerrar la puerta a los coches chinos durante 15 años. Stella Li, vicepresidenta ejecutiva de BYD, cree que así las marcas de ese país no van a mejorar. «La protección de los aranceles y el juego político nunca os harán fuertes», dijo en el programa 60 Minutes, de … Continuar leyendo \"Stella Li, vicepresidenta ejecutiva de BYD: «La protección de los aranceles y el juego político nunca os harán fuertes»\""
   },
   {
     "titulo": "Demócratas envían una carta a Trump para que detenga cualquier acción militar en Cuba",
@@ -49,27 +378,6 @@
     "resumen": "Los agentes han hallado en el registro de su domicilio evidencias de la autoría del ataque, como una herramienta de IA utilizada en el mismo, así como información de las bases de datos de la Dirección General de Tráfico El 'apagón' digital de la DGT por un ciberataque paraliza la entrega de vehículos Agentes de la Guardia Civil han detenido a primera hora de este martes a un experto informático como presunto autor del ciberataque del 21 de diciembre que ha tumbado la web de la Dirección General de Tráfico (DGT) y ha provocado la paralización de la entrega de coches nuevos y la venta de vehículos usados, en una época del año muy relevante para el sector , adelantan a elDiario.es fuentes próximas al operativo. El detenido es un ciudadano chino residente en Barcelona que será puesto a disposición de un juzgado de la capital catalana en las próximas horas. El detenido es investigado por los presuntos delitos de acceso ilícito a sistemas informáticos y revelación de secretos. Las pesquisas del instituto armado apuntan a que el sospechoso actuaba con fines económicos. Los agentes han registrado la vivienda en Barcelona del investigado, que comparte con un hermano que no está vinculado con los hechos. En el registro se han hallado evidencias de la autoría del ciberataque por parte del detenido, que tenía en su poder información que había extraído de las bases de datos de la Dirección General de Tráfico, precisan las fuentes consultadas. El arrestado contaba con una herramienta de Inteligencia Artificial presuntamente utilizada para el ciberataque a la DGT. Los investigadores de la Guardia Civil han bautizado la operación como 'Gridlock', un término que en inglés se usa para referirse a un atasco masivo o un colapso del tráfico. Este mismo martes, la DGT se ha visto obligada a dejar sin servicio su página web como consecuencia del ciberataque. El cierre completo del portal supone un nuevo episodio en la crisis informática que atraviesa el organismo dependiente del Ministerio del Interior desde el pasado 21 de diciembre. El ciberataque dejó inicialmente fuera de servicio la sede electrónica y la aplicación miDGT, y ha terminado por extender sus consecuencias al conjunto de los servicios digitales de Tráfico. La incidencia afecta a las gestiones relacionadas con vehículos, conductores y sanciones. Entre las operaciones paralizadas figuran las matriculaciones, los cambios de titularidad, las bajas, las consultas del saldo de puntos y el pago de multas. También permanecen bloqueadas las operaciones administrativas necesarias para completar la entrega de miles de coches vendidos durante las últimas semanas. Hasta ayer era posible comprobar que el enlace de la DGT para llevar a cabo matriculaciones enviaba en realidad a una aplicación de juego de Tailandia. La DGT reconoció el incidente y decidió suspender temporalmente sus servicios telemáticos siguiendo las recomendaciones del Centro Criptológico Nacional (CCN) y del Centro de Operaciones de Ciberseguridad de la Administración General del Estado (COCS), con los que trabaja para investigar lo sucedido y recuperar los sistemas de forma segura. El apagón digital ha golpeado al sector del automóvil en uno de los momentos de mayor actividad comercial del año. Los concesionarios acumulan vehículos vendidos y preparados para su entrega que no pueden ponerse en circulación porque no es posible completar los trámites de matriculación. La situación también afecta a las empresas de compraventa de ocasión y a los profesionales que necesitan formalizar cambios de titularidad. El problema amenaza además los objetivos comerciales de fabricantes y redes de distribución en el cierre de 2026. A los retrasos en las entregas se suman los costes financieros de mantener los vehículos inmovilizados y la incertidumbre sobre las operaciones que debían completarse antes del 31 de diciembre."
   },
   {
-    "titulo": "Teledeporte cierra 2026 con su mayor audiencia anual en la última década y con su mejor diciembre histórico",
-    "medio": "OK Diario",
-    "fecha": 1798577458,
-    "link": "https://okdiario.com/deportes/teledeporte-cierra-2026-mayor-audiencia-anual-ultima-decada-mejor-diciembre-historico-21489431",
-    "resumen": "Teledeporte cierra un histórico 2026. El canal deportivo de RTVE culmina su mejor año en la última década y roza el 1% anual, registrando además el mejor mes de diciembre de toda su historia. El año que termina esta semana lanza además a Teledeporte como el canal de toda la TDT con mayor crecimiento, un … Continuar leyendo \"Teledeporte cierra 2026 con su mayor audiencia anual en la última década y con su mejor diciembre histórico\""
-  },
-  {
-    "titulo": "Cuba y la nauseabunda hipocresía de la izquierda",
-    "medio": "OK Diario",
-    "fecha": 1798577290,
-    "link": "https://okdiario.com/opinion/cuba-nauseabunda-hipocresia-izquierda-21488164",
-    "resumen": "El ataque de Estados Unidos contra Cuba ha vuelto a desatar el debate sobre la legalidad de la acción militar ordenada por Donald Trump y ha servido para que la izquierda, en una soberbia demostración de hipocresía, trate de invertir la carga de la prueba, convirtiendo al presidente de Estados Unidos en un malvado sin … Continuar leyendo \"Cuba y la nauseabunda hipocresía de la izquierda\""
-  },
-  {
-    "titulo": "El PSOE y la extrema izquierda calientan la calle tras la victoria de Feijóo con una manifestación por el ataque a Cuba",
-    "medio": "OK Diario",
-    "fecha": 1798577279,
-    "link": "https://okdiario.com/espana/psoe-extrema-izquierda-calientan-calle-victoria-feijoo-manifestacion-ataque-cuba-21487901",
-    "resumen": "El PSOE y la izquierda al completo calientan la calle tras la victoria de Alberto Núñez Feijóo en las elecciones del 29-N con el ataque del presidente de EEUU, Donald Trump, a Cuba como pretexto. Tanto el PSOE como Frente Amplio, Izquierda Unida, el PCE, Comuns, Más Madrid, el Movimiento Sumar y Verdes Equo se movilizarán … Continuar leyendo \"El PSOE y la extrema izquierda calientan la calle tras la victoria de Feijóo con una manifestación por el ataque a Cuba\""
-  },
-  {
     "titulo": "Euromillones: comprobar sorteo del martes 29 de diciembre",
     "medio": "El País",
     "fecha": 1798576668,
@@ -84,46 +392,11 @@
     "resumen": "Las organizaciones que abogan por los derechos de los presos políticos y documentan el acoso a los críticos denuncian cinco arrestos"
   },
   {
-    "titulo": "La aseguradora Crédito y Caución informa de un ciberataque que afectó a sus sistemas en España y Portugal",
-    "medio": "OK Diario",
-    "fecha": 1798576356,
-    "link": "https://okdiario.com/economia/aseguradora-credito-caucion-informa-ciberataque-que-afecto-sus-sistemas-espana-portugal-21489376",
-    "resumen": "La lista de empresas víctimas de un ciberataque sigue creciendo. El mismo día en que Google ha anunciado que había sufrido una agresión de este tipo, y tras un goteo constante de nuevos casos -prácticamente uno por día-, durante la tarde de este martes Crédito y Caución ha informado sobre un «incidente de ciberseguridad» que … Continuar leyendo \"La aseguradora Crédito y Caución informa de un ciberataque que afectó a sus sistemas en España y Portugal\""
-  },
-  {
     "titulo": "12 soldados y 50 yihadistas mueren en enfrentamientos en el norte de Camerún",
     "medio": "The Objective",
     "fecha": 1798576264,
     "link": "https://theobjective.com/internacional/2026-12-29/soldados-camerun-yihadistas-mueren-enfrentamientos/",
     "resumen": "Al menos doce soldados del Ejército de Camerún y 50 miembros de grupos yihadistas han fallecido en enfrentamientos en la localidad de Tumbum-Ali, en el distrito […]"
-  },
-  {
-    "titulo": "Joaquín Sabina (77 años) sobre su infancia: «El día de Reyes era muy triste, íbamos a una plaza a enseñar los juguetes y los ricos llevaban una bici y yo un aro»",
-    "medio": "OK Diario",
-    "fecha": 1798576201,
-    "link": "https://okdiario.com/cool/famosos/joaquin-sabina-77-anos-sobre-infancia-dia-reyes-era-muy-triste-ibamos-plaza-ensenar-juguetes-ricos-llevaban-bici-yo-aro-21483236",
-    "resumen": "La Navidad no siempre ha sido una época de ilusión para todo el mundo. Joaquín Sabina sabe bien lo que significa mirar estas fechas desde otra perspectiva. El cantante, que cumplió 77 años en febrero de 2026, ha recordado en distintas ocasiones una de las escenas que más le marcaron durante su infancia en Úbeda … Continuar leyendo \"Joaquín Sabina (77 años) sobre su infancia: «El día de Reyes era muy triste, íbamos a una plaza a enseñar los juguetes y los ricos llevaban una bici y yo un aro»\""
-  },
-  {
-    "titulo": "Hacienda eleva a 1.033 euros la deducción del IRPF para los trabajadores con salarios bajos a partir del 1 de enero",
-    "medio": "La Vanguardia",
-    "fecha": 1798575900,
-    "link": "https://www.lavanguardia.com/economia/20261229/11718666/hacienda-eleva-1-033-euros-deduccion-irpf-trabajadores-salarios-bajos-partir-1-enero.html",
-    "resumen": "El SMI sube 65 euros a partir del 1 de enero y sus perceptores dejarán de tributar"
-  },
-  {
-    "titulo": "El Betis acaba con el sueño del Real Madrid en la Liga Futures",
-    "medio": "OK Diario",
-    "fecha": 1798575886,
-    "link": "https://okdiario.com/diariomadridista/real-madrid/betis-acaba-sueno-del-real-madrid-liga-futures-21489031",
-    "resumen": "El Real Betis proclamado campeón de este gran torneo internacional tras imponerse por 2-0 al Real Madrid, en un encuentro marcado por el magnífico gol de Jesús Heredia. De esta manera, el conjunto verdiblanco culmina un año histórico en el fútbol base y conquista su tercer título consecutivo en las competiciones de la Liga FC … Continuar leyendo \"El Betis acaba con el sueño del Real Madrid en la Liga Futures\""
-  },
-  {
-    "titulo": "El Valencia incorpora al exblaugrana Ilias Akhomach, cedido por el Villarreal con compra obligatoria",
-    "medio": "La Vanguardia",
-    "fecha": 1798575652,
-    "link": "https://www.lavanguardia.com/deportes/20261229/11719080/valencia-incorpora-exblaugrana-ilias-akhomach-cedido-villarreal-compra-obligatoria.html",
-    "resumen": "La operación se cierra por 3,5 millones de euros fijos, a los que se sumarán otros dos millones en variables de fácil cumplimiento"
   },
   {
     "titulo": "David Trigo llora de la emoción después de que Sergio Lapuente caiga eliminado en 'Pasapalabra'",
@@ -159,13 +432,6 @@
     "fecha": 1798574568,
     "link": "https://www.trendencias.com/cine/acaba-llegar-a-netflix-peliculas-vistas-thriller-psicologico-mario-casas-blanca-suarez",
     "resumen": "Si eres fan de las películas de suspense, no te puedes perder ' En nombre de otro ', un thriller español dirigido por Oriol Paulo que a caba de aterrizar en Netflix y ya se ha colocado en el top tres de la plataforma . Y es que, además de tener un reparto brillante entre los que destacan actores de la talla de Mario Casas, Blanca Suárez, Eduard Fernández o Alexandra Jiménez, entre otros, también cuenta con una trama adictiva donde un crímen sin resolver se convierte en todo un rompecabezas. La historia nos lleva hasta Barcelona y nos encanta porque, además de presentarnos la versión más cosmopolita de la ciudad, coincide en que son fechas navideñas y todo está decorado con luces y adornos de cuento. Eso sí, pronto la magia de la Nochebuena se rompe cuando en la mañana de este esperado día Ezequiel Luján (Eduard Fernández) se planta en una comisaría para confesar que ha matado a dos o tres personas . Los inspectores Víctor Varela (Mario Casas) y Paula Griñán (Alexandra Jiménez) están perplejos ante tal situación, pero al instante todo empieza a retorcerse a un más y llega un momento en el que nada es lo que parece. La razón por la que todo el mundo está hablando de este film es que tiene un giro de guion tras otro y, cuando piensas que tienes las respuestas del enrevesado caso, pronto todo cambia por completo y cualquiera parece sospechoso. No esperábamos menos de Oriol Paulo, que acostumbra a cosechar éxitos , como lo hizo ya con otros grandes taquillazos, entre ellos: 'Contratiempo' o hits de Netflix como 'Los renglones torcidos de dios'. Está claro que la historia busca involucrar al espectador y conseguir que esté muy atento hasta los créditos finales, sin saber cómo va a resolverse esa rocambolesca situación en la pantalla. Tiene un toque psicológico que nos encanta, y es de esas películas que te dejan pensando horas y horas tras terminar . Desde aquí te recomendamos que te sumes al fenómeno de 'En nombre de otro' y luego la comentes con tu círculo, porque es la mejor parte de esta cinta. Fotos | Netflix En Trendencias | Varios entrenadores coinciden: \"A partir de los 60, el ejercicio más efectivo y seguro para fortalecer y tonificar brazos son las flexiones en pared. Cuando tengas buena técnica, prueba a hacerlas con rodillas apoyadas\" En Xataka | Científicos franceses apuntan a que el azúcar es fundamental para consolidar recuerdos y demuestra que el hambre y la memoria están conectados En Sensacine | Con una nota de 4 estrellas sobre 5, por fin llega a 'streaming' una de las mejores películas del 2026: \"Es algo importantísimo y positivo para el cine español\" - La noticia Acaba de llegar a Netflix y ya es de las películas más vistas: un thriller psicológico con Mario Casas y Blanca Suárez fue publicada originalmente en Trendencias por Noemí Valle ."
-  },
-  {
-    "titulo": "Daniel Radcliffe y su reflexión sobre la vuelta de ‘Harry Potter’ que deja a los fans sin palabras: «Sentarme entre un público lleno de fans emocionados que me miran mientras veo el espectáculo no es lo que yo llamaría una velada relajante»",
-    "medio": "OK Diario",
-    "fecha": 1798574456,
-    "link": "https://okdiario.com/cool/television/daniel-radcliffe-reflexion-sobre-vuelta-harry-potter-que-deja-fans-sin-palabras-sentarme-publico-lleno-fans-emocionados-que-miran-mientras-veo-espectaculo-no-21483566",
-    "resumen": "Hace menos de una semana, la serie Harry Potter y la piedra filosofal inundó de magia la plataforma de HBO Max con el estreno de sus dos primeros episodios, ‘El niño que sobrevivió’ y ‘El sombrero seleccionador’. El proyecto liderado por la showrunner Francesca Gardiner tiene previsto adaptar cada novela de J.K. Rowling en una … Continuar leyendo \"Daniel Radcliffe y su reflexión sobre la vuelta de ‘Harry Potter’ que deja a los fans sin palabras: «Sentarme entre un público lleno de fans emocionados que me miran mientras veo el espectáculo no es lo que yo llamaría una velada relajante»\""
   },
   {
     "titulo": "Los Golden State Warriors fichan a Anthony Davis procedente de los Wizards a cambio de Draymond Green y Kristap Porzingis",
@@ -210,27 +476,6 @@
     "resumen": "Los astronautas Anil Menon de la NASA y Joshua Kutryk de la CSA (Agencia Espacial Canadiense) han llevado a cabo esta tarde un paseo espacial de seis horas y 27 minutos durante el que han vuelto a dejar en funcionamiento a pleno rendimiento el sistema de refrigeración de la Estación Espacial Internacional (EEI). El pasado lunes 21 la bomba de amoníaco del circuito B del sistema dejó de funcionar . Y aunque esto no supone ningún peligro inmediato para la Estación ni para su tripulación porque el sistema tiene dos circuitos independientes y el circuito A funcionaba sin problemas sí es una situación a solucionar lo antes posible para recuperar la redundancia de disponer de dos circuitos en funcionamiento. Así que, una vez comprobado que apagar y encender la bomba no la volvía a poner en marcha desde el control de la misión se tomó la decisión de sustituirla mediante una serie de paseos espaciales. La bomba está montada en el exterior de la Estación en una unidad que mide mide 1,75×1,27×0,91 metros y pesa unos 354 kilos y que tiene cuatro conexiones a otras tantas conducciones de amoníaco y cinco tomas eléctricas y de datos . Siendo previsores en el exterior de la Estación también hay almacenadas varias unidades de sustitución. En el primer paseo espacial Menon y Kutryk tenían que haber desconectado todas las tomas de la unidad averiada, aflojar los tornillos que la sujetan, y aflojar los que sujetan la unidad nueva con la idea de intercambiarlas y hacer todas las conexiones pertinentes en el segundo paseo. Pero con casi un cuarto de siglo en el espacio y a tenor de la experiencia con otras dos sustituciones de unidades como esta la NASA ya incluyó la posibilidad de que fuera necesario un tercer paseo , que es el que han llevado a cabo hoy. Y es que en el primero no hubo forma de desconectar una de las tomas de amoníaco . Así que, tras hacer lo que pudieron, volvieron al interior de la Estación a la espera de que desde el control de la misión coligieran alguna forma de desconectar esa toma rebelde, lo que por fin consiguieron hacer en el segundo paseo. Anil Menon yendo a por el módulo nuevo durante el paseo espacial del día 27 – NASA TV En ese segundo paseo , además, intercambiaron la unidad estropeada por la nueva y dejaron todo conectado y atornillado salvo las tomas de amoníaco que por fin conectaron hoy. Eso permitió que desde el control de la misión volvieran a poner en marcha el circuito B del sistema de refrigeración aún antes de que hubieran terminado de recoger y de que estuvieran de vuelta en el interior de la Estación, con lo que el sistema de refrigeración de la Estación ya vuelve a funcionar como debe . El personal del control de la misión irá restableciendo paulatinamente a lo largo de los próximos días la alimentación eléctrica de los sistemas y cargas útiles no esenciales que se apagaron de forma intencionada tras la desconexión del circuito B para no sobrecargar el A . Este ha sido el octavo paseo espacial de la carrera de Menon, el quinto de la de Kutryk, y el número 288 dedicado al montaje, el mantenimiento y mejoras de la EEI. Relacionado, La tripulación Crew 13 mueve su cápsula a otro puerto para facilitar las cosas a la próxima Starliner La cápsula de carga Cygnus 25 llega a la Estación Espacial Internacional La cápsula de carga Progress MS-36 se convierte en la primera de su tipo en atracar en el módulo Rassvet de la Estación Espacial Internacional La NASA da por finalizada la misión del telescopio espacial de rayos X NICER, que ha durado cinco veces más de lo previsto Queda instalado y en funcionamiento el octavo y último panel solar desenrollable de la Estación Espacial Internacional # Enlace permanente"
   },
   {
-    "titulo": "EEUU y Cuba se enfrentan en el Consejo de Seguridad de la ONU por los ataques a la isla",
-    "medio": "El Mundo",
-    "fecha": 1798572839,
-    "link": "https://www.elmundo.es/internacional/2026/12/29/6b340b22e4d4d8a3408b4574.html",
-    "resumen": "El representante cubano ante la ONU rechaza enérgicamente que su país represente una amenaza directa para Estados Unidos Leer"
-  },
-  {
-    "titulo": "Se cierra el caso Prestige con un acuerdo extrajudicial 25 años después del accidente",
-    "medio": "The Objective",
-    "fecha": 1798572695,
-    "link": "https://theobjective.com/espana/tribunales/2026-12-29/cierra-caso-prestige-acuerdo-extrajudicial/",
-    "resumen": "El caso Prestige se ha cerrado con un acuerdo económico extrajudicial confidencial firmado por España junto con Francia con la London Steam-Ship Owners Mutual Insurance Association […]"
-  },
-  {
-    "titulo": "Real Madrid - Dubái, Euroliga: resultado, valoraciones y estadísticas del partido de baloncesto",
-    "medio": "El Español",
-    "fecha": 1798572600,
-    "link": "https://www.elespanol.com/deportes/baloncesto/20261229/real-madrid-dubai-euroliga-resultado-valoraciones-estadisticas-partido-baloncesto/1003744510492_22.html",
-    "resumen": "Los blancos, tras vencer al Barça en El Clásico, vuelven a la Euroliga para cerrar el año."
-  },
-  {
     "titulo": "Comprobar Bonoloto hoy: resultado del martes 29 de diciembre y números premiados",
     "medio": "HuffPost",
     "fecha": 1798572552,
@@ -259,34 +504,6 @@
     "resumen": "La víctima es una mujer de 66 años de edad, vecina de la localidad, siendo la presunta autora de los hechos su propia hija, mayor de edad, con la que convivía en el mismo núcleo familiar. Más información: Investigan el hallazgo de un cadáver en avanzado estado de descomposición en el parque del Alamillo de Sevilla"
   },
   {
-    "titulo": "Air Europa y Air China cancelan sus vuelos Madrid-La Habana de este miércoles",
-    "medio": "The Objective",
-    "fecha": 1798571929,
-    "link": "https://theobjective.com/economia/transporte/2026-12-29/air-europa-china-vuelos-cuba/",
-    "resumen": "Air Europa, la única aerolínea española que opera vuelos a Cuba, y Air China, que también opera la ruta, han cancelado sus respectivos vuelos previsto entre […]"
-  },
-  {
-    "titulo": "Investigan 61 cuentas de Polymarket por apuestas sospechosas antes del ataque de Estados Unidos a Cuba",
-    "medio": "El País",
-    "fecha": 1798571465,
-    "link": "https://elpais.com/us/2026-12-29/investigan-61-cuentas-de-polymarket-por-apuestas-sospechosas-antes-del-ataque-de-estados-unidos-a-cuba.html",
-    "resumen": "La firma de análisis BetInt encuentra patrones extraños en varias decenas de cuentas creadas antes del bombardeo sobre el puerto de La Habana y cerradas poco después"
-  },
-  {
-    "titulo": "Máximos directivos de tecnológicas explicarán en el Congreso de EEUU la seguridad de la IA",
-    "medio": "The Objective",
-    "fecha": 1798571329,
-    "link": "https://theobjective.com/internacional/2026-12-29/directivos-congreso-eeuu-seguridad-ia/",
-    "resumen": "Los principales ejecutivos de empresas de inteligencia artificial —Dario Amodei, de Anthropic; Sundar Pichai, de Google; Mark Zuckerberg, de Meta; Sam Altman, de OpenAI, y Elon […]"
-  },
-  {
-    "titulo": "Muere la mujer estrangulada por su pareja en un hotel de Madrid",
-    "medio": "El Mundo",
-    "fecha": 1798571287,
-    "link": "https://www.elmundo.es/madrid/2026/12/29/6b3382dffc6c83ba668b458e.html",
-    "resumen": "El presunto autor es rumano y la víctima, colombiana Leer"
-  },
-  {
     "titulo": "Mariang Maturana, sobre lo que paga cada mes por su piso de alquiler en Madrid: “Voy a dejar de decir que soy inquilina y a empezar a decir que soy la mecenas de mis caseros”",
     "medio": "HuffPost",
     "fecha": 1798571143,
@@ -308,13 +525,6 @@
     "resumen": "“Pese a ser uno de los monumentos más estudiados del mundo, la Alhambra todavía guarda capítulos de su historia por descubrir”. La frase es de Patricia del Pozo, consejera de la Junta de Andalucía, y adquiere un significado especial a la vista de lo que acaba de desenterrar un equipo liderado por el CSIC en el Cerro del Sol, el macizo montañoso que se extiende al este de la Alhambra y Generalife. Allí una excavación ha dejado a la vista restos de lo que parece un palacio nazarí . Hasta ahora los expertos solo tenían una pista vaga y difusa de su existencia: líneas garabateadas con lápiz sobre un plano de 1924 , “uno de los escasos indicios de la existencia de una construcción junto a la Alberca Rota”. ¿Qué ha pasado? La noticia la ha avanzado el área de cultura de la Junta de Andalucía. Las excavaciones arqueológicas impulsadas por el Patronato de la Alhambra y Generalife en el Cerro del Sol, Granada, han revelado los restos de “un posible palacio nazarí” . Aunque queda trabajo por delante para comprender mejor el hallazgo, los investigadores sospechan que la estructura pudo formar parte de una almunia real , una de las fincas que se utilizaban a la vez como residencia, espacio de recreo y explotaciones agrícolas. ¿Pero qué han descubierto exactamente? Vestigios de una antigua construcción situada junto a la Alberca Rota , en el Cerro del Sol. Según detalla la Junta de Andalucía, se ha “reconocido” lo que parece ser parte de una residencia palatina de planta rectangular de 41 metros de largo por 12 m de ancho. Esa superficie aún podría aumentar si se descubren construcciones añadidas. Lo que ya han encontrado son restos de pavimentos de ladrillo dispuestos en espigas, muros que conservan parte de sus enlucidos, el empedrado exterior y andenes que delimitan el jardín, rehundido y en torno al que probablemente se distribuían las distintas estancias del palacio. ¿Algo más? Sí. Un hallazgo interesante. El equipo dirigido por los expertos del CSIC ha documentado una “amplia superficie pavimentada” que precedía a la sala occidental del edificio y que contaba con cuatro pequeños huecos. Los arqueólogos sospechan que podía tratarse de alcorques para plantas. De ser así no sería un simple detalle pintoresco, ya que ayudaría a los investigadores a comprender mejor cómo se usaba la jardinería a la hora de diseñar las residencias palaciegas. Los arqueólogos creen que la configuración arquitectónica muestra “similitudes” con el Patio de la Acequia del Generalife y el Palacio de los Leones , aunque con sus propias peculiaridades. El nuevo hallazgo carece de pórtico en su cabecera occidental, lo que en opinión de los historiadores le otorga “una especial singularidad”. ¿Por qué es importante? Más allá del valor de los restos, su descubrimiento es relevante por las puertas que abre. Lo explica la Junta en el comunicado en el que informa del hallazgo: “Los resultados de esta primera campaña, iniciada en noviembre en la Dehesa del Generalife, abren nuevas perspectivas para conocer cómo se organizaba el territorio situado por encima de la ciudad palatina”. “Estas excavaciones nos ayudan a comprender mejor la dimensión que alcanzó [la Alhambra] en época nazarí, más allá de los palacios y las murallas que hoy conocemos”, confirma del Pozo . Además del palacio nazarí, los arqueólogos han avanzado en el entorno del Aljibe de la Lluvia , donde tienen documentadas estructuras de una amplia construcción medieval asociada a la agricultura. En Xataka Unas tumbas de 5.000 años de antigüedad pasaron desapercibidas durante milenios. Hasta que miramos desde el cielo ¿Hay más claves? Sí. Además de las características del palacio, importa su ubicación, alineada con la alberca que da nombre a la zona. Los investigadores sospechan que ambas construcciones pudieron estar relacionadas y formar parte de un complejo que combinaba arquitectura, vegetación, agricultura y agua. “Bajo el suelo del Cerro del Sol comienza a dibujarse así una parte todavía poco conocida de la historia de la Alhambra, la de un territorio de palacios, jardines, huertas y albercas que se extendía mucho más allá de las murallas de la ciudad palatina”, celebra la Junta , que recuerda que el descubrimiento de la Alberca Rota permite a los arqueólogos estudiar una residencia palatina desconocida apoyándose desde el inicio en la metodología y criterios modernos. Imágenes | Junta de Andalucía En Xataka | Buscaban un caza perdido en 1962 y encontraron una goleta intacta que se hundió en 1880 con 2.000 barriles de pólvora - La noticia Los arqueólogos llevan décadas intrigados por unas líneas en un mapa de Granada de 1924. Ahora creen que señala un palacio nazarí fue publicada originalmente en Xataka por Carlos Prego ."
   },
   {
-    "titulo": "Los nuevos jerséis joya de Mango que parecen de Nochevieja: elegancia y glamour en Fin de Año y de lunes a domingo",
-    "medio": "Trendencias",
-    "fecha": 1798570851,
-    "link": "https://www.trendencias.com/tendencias/nuevos-jerseis-joya-mango-que-parecen-nochevieja-elegancia-glamour-fin-ano-lunes-a-domingo",
-    "resumen": "Todo el mundo lleva vestido en Nochevieja, pero las más frioleras saben que esa noche están vendidas. O lo estaban, porque Mango ha lanzado una colección de jerséis joya preciosos, en un color gris súper ponible y con detalles tan brillantes que dejan a las lentejuelas por los suelos y que, además, tienen uso más allá de Fin de Año. Un cárdigan gris siempre salva los estilismos de invierno . Pero, si encima tiene detalles de pedrería en torno al cuello, se convierte en una prenda festiva y sofisticada que nos hará brillar, en Nochevieja y cualquier día del año. Por 35,99 euros y un toque chic y glamouroso que arrasa con pantalones de cuero. Si prefieres la versión de manga corta, este diseño de cuello redondo y joyas en el escote de 29,99 euros es una preciosidad. Con unos vaqueros de tendencia y una camisa masculina o una blusa abullonada con cuello bebé debajo conseguirás un look college muy sofisticado. Mango también ha lanzado una versión más oversize , con cuello de pico y pedrería salpicada a lo largo y ancho de todo el jersey. Cuesta 39,99 euros y equilibra de forma impoluta la comodidad del corte ancho con la elegancia del brillo y los detalles especiales. Fotos | @mariafrubies , Mango . En Trendencias | Catorce botas que son tendencia este 2026: de las marrón chocolate a las cowboy y las de puntera cuadrada más estilosas . En Espinof | Morgan, la hija más pequeña de Clint Eastwood: \"Siempre me decían que era un 'padre mayor', pero para mí tenía tanta vida dentro como los demás\" . En Motorpasión | Ocho independentistas construyeron un tanque en un garaje para tomar Venecia. Nueve años después, lo recompraron en una subasta . - La noticia Los nuevos jerséis joya de Mango que parecen de Nochevieja: elegancia y glamour en Fin de Año y de lunes a domingo fue publicada originalmente en Trendencias por Pepa López ."
-  },
-  {
     "titulo": "Samuel Morales, teniente coronel español: “El ejército de Marruecos que yo conocí hace 30 años no es el ejército de hoy”",
     "medio": "Genbeta",
     "fecha": 1798570851,
@@ -322,66 +532,17 @@
     "resumen": "Samuel Morales fue teniente de Infantería de Marina y tuvo la oportunidad de realizar ejercicios conjuntos con el personal militar del otro lado del Estrecho. Hace algunas décadas existían importantes diferencias tecnológicas entre ambos países. Ahora, tres décadas después, Samuel (actualmente consultor en materia de defensa y tecnología) señala que las Fuerzas Armadas de Marruecos han evolucionado mucho . En el pódcast “Estrategia” , del pasado 31 de julio de 2026, compartía este tema con Javier Jordán. “En términos generales, mantenemos la superioridad. Es cierto que, en términos relativos, esa superioridad ya no es la misma que teníamos hace 30 años”. El militar resumió su experiencia con una advertencia: “En el ámbito militar tenemos ventaja, pero no corresponde dormirse”. Más de 85 alertas en tres años del Báltico a Rumanía: así han currado los F-18 españoles en el flanco este frente a Rusia Marruecos quiere desarrollar su propio armamento Según datos del Instituto Internacional de Estudios para la Paz de Estocolmo (SIPRI) , el gasto militar de Marruecos en el año 2025 fue de 6.300 millones de dólares (aproximadamente 5.575 millones de euros). Esto supone un incremento del 6,6 % respecto al año anterior (2024), en términos reales. Además, las importaciones de grandes sistemas de armas aumentaron un 12 % si se compara el periodo 2021-2025 con los anteriores cinco años. ¿Por qué está realizando este importante esfuerzo? Para Samuel Morales, el principal motivo es la competencia con Argelia. El gasto militar de Argelia en 2025 alcanzó los 25.400 millones de dólares (aproximadamente 22.478 millones de euros), según el mismo informe del SIPRI. Del total de importaciones, el 60 % procedía de Estados Unidos. El segundo país fue Israel, con un 24 %, seguido de Francia, con un 10 %. El túnel submarino para unir España y Marruecos en media hora es un reto colosal: tendrá que esquivar un tráfico de 100.000 barcos al año Samuel destaca estas relaciones internacionales a la hora de comparar las capacidades de España y Marruecos. Mohamed VI presidía una reunión el día 18 de noviembre de 2026 en la que se presentaba una hoja de ruta industrial con la que el país aspira a satisfacer cerca del 40 % de sus necesidades de defensa y seguridad mediante la producción nacional para el año 2035. Contará con cuatro zonas industriales, dos de ellas nuevas. Entre otras cosas, incluye el desarrollo del área de drones. Para lograr esta transformación están contando con compañías extranjeras como las israelíes, indias o turcas. Gasto militar y ventajas españolas España mantiene un gasto superior y sigue teniendo ventajas generales tanto en su Armada como en su fuerza aérea. Por ejemplo, cuenta con submarinos, algo que aún no tiene Marruecos. Sin embargo, Samuel destaca el uso que hacen las Fuerzas Armadas marroquíes de las aeronaves no tripuladas en el Sáhara Occidental. Poseer una determinada tecnología no significa que haya sido utilizada. Por otra parte, el incremento del gasto en defensa en nuestro país también está afectando al sector industrial. Canarias y las prioridades españolas Samuel considera que “ Canarias tiene un gran valor estratégico debido a su posición geográfica entre Europa, África y América” . Además de las vías marítimas por las que pasa el comercio mundial y de las infraestructuras destinadas a la defensa, existen otros factores de interés económico relacionados con el monte submarino Tropic y sus recursos mineros, así como diferencias en la demarcación de zonas marítimas. Este consultor considera que “ España debería cambiar su visión del archipiélago , dejando atrás la idea de que es una zona marginal” . Según su análisis de la relación entre Marruecos y nuestras islas, se perfilan unas relaciones que tendrán principalmente carácter competitivo en el ámbito diplomático, jurídico y económico. No parece previsible una anexión territorial. El debate sobre cómo debe actuar España frente a estos cambios en el escenario internacional fue tratado en otro capítulo del pódcast “Estrategia” del pasado 9 de noviembre de 2026. En este caso participaban Christian Villanueva (director de la revista “Ejércitos”) y Guillem Colom (profesor de Ciencia Política). Ya es oficial: el Ministerio de Defensa acaba de enviar tropas y vehículos militares españoles a Mauritania para realizar ejercicios con fuego La Revisión Estratégica de la Defensa de 2003 marcaba los objetivos hasta el año 2015. La Directiva de Defensa Nacional de 2020 y la Estrategia de Seguridad Nacional de 2021 son anteriores a la invasión rusa a gran escala de Ucrania. Guillem Colom considera que, aparte de contar con recursos, también hay que plantear las prioridades para la defensa en los próximos años. Christian Villanueva coincide en la necesidad de adaptar nuestra industria, sociedad e ideario estratégico a los cambios experimentados en el tipo de conflicto. Antes de decidir dónde invertir nuestros recursos, será necesario decidir cuáles son las capacidades que requiere España. Foto | Magnific En Xataka | Juan Rodríguez, almirante español: “El error es creer que una guerra por Ceuta sería en Ceuta. Sería en todo el territorio marroquí y español” En Motorpasión | Marruecos pone otros 11 millones de euros sobre la mesa para construir un túnel bajo el Estrecho de Gibraltar: España también está buscando cómo perforarlo En Xataka | Marruecos ha puesto sus ojos en un negocio militar con el que España está haciendo miles de millones de euros - La noticia Samuel Morales, teniente coronel español: “El ejército de Marruecos que yo conocí hace 30 años no es el ejército de hoy” fue publicada originalmente en Genbeta por Redacción de Genbeta ."
   },
   {
-    "titulo": "El Gobierno Vasco coordina con Cataluña y Navarra un frente para mantener la Ley de Vivienda en Euskadi",
-    "medio": "Moncloa.com",
-    "fecha": 1798570776,
-    "link": "https://www.moncloa.com/2026/12/29/ley-vivienda-euskadi-frente-cataluna-navarra-3496136/",
-    "resumen": "Euskadi adaptará la figura catalana de alta demanda residencial para sostener sus 21 zonas tensionadas y las nueve pendientes de aprobación. La entrada El Gobierno Vasco coordina con Cataluña y Navarra un frente para mantener la Ley de Vivienda en Euskadi aparece primero en Moncloa ."
-  },
-  {
-    "titulo": "Chivite pide por carta que no se limite el uso del euskera en el Congreso",
-    "medio": "Moncloa.com",
-    "fecha": 1798570774,
-    "link": "https://www.moncloa.com/2026/12/29/euskera-congreso-chivite-carta-3496138/",
-    "resumen": "Chivite reclama por carta a Álvarez de Toledo que reconsidere la reforma del Reglamento y no limite el uso del euskera en el Congreso. La entrada Chivite pide por carta que no se limite el uso del euskera en el Congreso aparece primero en Moncloa ."
-  },
-  {
-    "titulo": "El reglamento deforestación UE obliga desde el 30 de diciembre a geolocalizar la finca de café, cacao y soja",
-    "medio": "Moncloa.com",
-    "fecha": 1798570772,
-    "link": "https://www.moncloa.com/2026/12/29/reglamento-deforestacion-ue-cafe-soja-3496141/",
-    "resumen": "La UE obliga desde el 30 de diciembre a geolocalizar la parcela de café, cacao y soja y a demostrar que no hubo deforestación desde 2021. La entrada El reglamento deforestación UE obliga desde el 30 de diciembre a geolocalizar la finca de café, cacao y soja aparece primero en Moncloa ."
-  },
-  {
-    "titulo": "Detenidos dos menores y un tercer implicado por el tirón mortal del caso Rosa Capilla en Vilassar de Mar",
-    "medio": "Moncloa.com",
-    "fecha": 1798570769,
-    "link": "https://www.moncloa.com/2026/12/29/caso-rosa-capilla-detencion-menores-vilassar-3496143/",
-    "resumen": "El caso Rosa Capilla suma ya tres detenidos, entre ellos dos menores, por el tirón que causó la muerte de la pianista en Vilassar de Mar. La entrada Detenidos dos menores y un tercer implicado por el tirón mortal del caso Rosa Capilla en Vilassar de Mar aparece primero en Moncloa ."
-  },
-  {
-    "titulo": "La Policía Nacional desarticula en Alicante un ‘call center’ de una red de trata que explotaba a mujeres en Francia",
-    "medio": "Moncloa.com",
-    "fecha": 1798570767,
-    "link": "https://www.moncloa.com/2026/12/29/red-trata-call-center-alicante-francia-3496144/",
-    "resumen": "La Policía Nacional desarticula con agentes franceses y colombianos una red de trata que operaba desde Alicante y explotaba a 50 mujeres en Francia. La entrada La Policía Nacional desarticula en Alicante un ‘call center’ de una red de trata que explotaba a mujeres en Francia aparece primero en Moncloa ."
-  },
-  {
-    "titulo": "Google confirma el robo de código de Gemini 4 en plena Navidad: investiga el alcance",
-    "medio": "Moncloa.com",
-    "fecha": 1798570765,
-    "link": "https://www.moncloa.com/2026/12/29/google-confirma-robo-codigo-gemini-3496147/",
-    "resumen": "Google investiga cómo un atacante logró con una credencial de empleado el código de Gemini 4 Carbon y Hydrogen entre el 24 y el 25 de diciembre. La entrada Google confirma el robo de código de Gemini 4 en plena Navidad: investiga el alcance aparece primero en Moncloa ."
-  },
-  {
-    "titulo": "Anthropic admite que Claude recogía datos del móvil: alerta de privacidad en iOS y Android",
-    "medio": "Moncloa.com",
-    "fecha": 1798570763,
-    "link": "https://www.moncloa.com/2026/12/29/anthropic-claude-privacidad-datos-antifraude-3496150/",
-    "resumen": "Anthropic confirma que sus apps de Claude en iOS y Android recogían huella de hardware y configuración de red; las pruebas están apagadas. La entrada Anthropic admite que Claude recogía datos del móvil: alerta de privacidad en iOS y Android aparece primero en Moncloa ."
+    "titulo": "Los nuevos jerséis joya de Mango que parecen de Nochevieja: elegancia y glamour en Fin de Año y de lunes a domingo",
+    "medio": "Trendencias",
+    "fecha": 1798570851,
+    "link": "https://www.trendencias.com/tendencias/nuevos-jerseis-joya-mango-que-parecen-nochevieja-elegancia-glamour-fin-ano-lunes-a-domingo",
+    "resumen": "Todo el mundo lleva vestido en Nochevieja, pero las más frioleras saben que esa noche están vendidas. O lo estaban, porque Mango ha lanzado una colección de jerséis joya preciosos, en un color gris súper ponible y con detalles tan brillantes que dejan a las lentejuelas por los suelos y que, además, tienen uso más allá de Fin de Año. Un cárdigan gris siempre salva los estilismos de invierno . Pero, si encima tiene detalles de pedrería en torno al cuello, se convierte en una prenda festiva y sofisticada que nos hará brillar, en Nochevieja y cualquier día del año. Por 35,99 euros y un toque chic y glamouroso que arrasa con pantalones de cuero. Si prefieres la versión de manga corta, este diseño de cuello redondo y joyas en el escote de 29,99 euros es una preciosidad. Con unos vaqueros de tendencia y una camisa masculina o una blusa abullonada con cuello bebé debajo conseguirás un look college muy sofisticado. Mango también ha lanzado una versión más oversize , con cuello de pico y pedrería salpicada a lo largo y ancho de todo el jersey. Cuesta 39,99 euros y equilibra de forma impoluta la comodidad del corte ancho con la elegancia del brillo y los detalles especiales. Fotos | @mariafrubies , Mango . En Trendencias | Catorce botas que son tendencia este 2026: de las marrón chocolate a las cowboy y las de puntera cuadrada más estilosas . En Espinof | Morgan, la hija más pequeña de Clint Eastwood: \"Siempre me decían que era un 'padre mayor', pero para mí tenía tanta vida dentro como los demás\" . En Motorpasión | Ocho independentistas construyeron un tanque en un garaje para tomar Venecia. Nueve años después, lo recompraron en una subasta . - La noticia Los nuevos jerséis joya de Mango que parecen de Nochevieja: elegancia y glamour en Fin de Año y de lunes a domingo fue publicada originalmente en Trendencias por Pepa López ."
   },
   {
     "titulo": "Héctor Bellerín hace un análisis tajante del ataque de Estados Unidos a Cuba: \"Es una amenaza para el planeta entero\"",
     "medio": "HuffPost",
     "fecha": 1798569567,
     "link": "https://www.huffingtonpost.es/virales/hector-bellerin-pronuncia-ataque-estados-unidos-cuba-es-amenaza-planeta-entero-f202612.html",
-    "resumen": ""
-  },
-  {
-    "titulo": "Si estás pensando en regalar un perro por Reyes, las protectoras tienen un mensaje para ti: \"Es una vida que no se puede regalar\"",
-    "medio": "HuffPost",
-    "fecha": 1798569495,
-    "link": "https://www.huffingtonpost.es/sociedad/si-estas-pensando-regalar-perro-reyes-protectoras-mensaje-ti-es-vida-regalar-f202612.html",
     "resumen": ""
   },
   {
@@ -399,46 +560,11 @@
     "resumen": "Fases de la misión extendida de Hera – ESA Dado que la sonda Hera está funcionando muy bien y que tiene propelentes de sobra la Agencia Espacial Europea ha decidido extender su misión con una visita –fugaz– al casi desconocido asteroide Benguella . La idea es que a mediados de septiembre de 2027 , una vez completada su actual campaña de observación del sistema binario formado por los asteroides Dídimo y Dimorfo tras el impacto de la sonda DART de la NASA y ya liberados los dos CubeSat que lleva a bordo, Juventas y Milani, lo que está previsto que suceda el 16 de enero y el 30 de enero respectivamente, Hera parta hacia Benguella. Lo sobrevolará el 8 de mayo de 2028 , aunque no podrá parar allí. Según Patrick Michel, investigador principal de Hera, «Benguella se encuentra en un rango de tamaños que apenas hemos explorado, con un tipo espectral desconocido, sin curvas de luz observadas que nos den pistas sobre su forma y rotación, además de un origen misterioso». Así que por poco que aprendamos durante las aproximadamente 24 horas que estará a tiro de los instrumentos de Hera, ya será un montón . Además, el equipo de RAMSES , la misión que va a explorar Apofis durante su próximo pase por las cercanías de la Tierra, trabajará junto al equipo de Hera para ir adquiriendo experiencia en el seguimiento de asteroides . La trayectoria del viaje está diseñada de tal forma que para diciembre de 2028 Hera volverá a llegar a Dídimo y Dimorfo, a los que volverá a estudiar entre enero y marzo de 2029 para ver si en el año y poco que va a pasar lejos de ellos ha habido algún cambio. # Enlace permanente"
   },
   {
-    "titulo": "Una mujer mata en una vivienda a su madre de 66 años en Bollullos Par del Condado (Huelva) y lo grita en plena calle",
-    "medio": "El Mundo",
-    "fecha": 1798568944,
-    "link": "https://www.elmundo.es/andalucia/2026/12/29/6b33f2ece4d4d8320c8b45bb.html",
-    "resumen": "Los vecinos alertaron a Emergencias al escuchar a la presunta autora del homicidio y verla manchada de sangre Leer"
-  },
-  {
     "titulo": "Un juez ordena el ingreso en un centro de los dos adolescentes detenidos por la muerte de la pianista Rosa Capilla",
     "medio": "El Español",
     "fecha": 1798568865,
     "link": "https://www.elespanol.com/reportajes/20261229/juez-ordena-ingreso-centro-adolescentes-detenidos-muerte-pianista-rosa-capilla/1003744510755_0.html",
     "resumen": "A los jóvenes, de 15 y 17 años y tutelados por la Generalitat, se les atribuyen cuatro delitos, entre ellos homicidio, robo con violencia y estafa continuada Más información: Muere la pianista de Vilassar de Mar Rosa Capilla tras sufrir un violento atraco"
-  },
-  {
-    "titulo": "Armengol ve a Feijóo \"entregado a Vox\" y le exige salir de la \"oscuridad\" y explicar qué están pactando",
-    "medio": "El Mundo",
-    "fecha": 1798568688,
-    "link": "https://www.elmundo.es/espana/2026/12/29/6b33b713fdddff34458b458c.html",
-    "resumen": "Traslada al Rey su \"gran preocupación\" por una agenda con políticas \"retrógradas\", de \"recortes\" y de \"más desigualdad\" Leer"
-  },
-  {
-    "titulo": "Detenidos tres jóvenes por secuestrar, robar y agredir a otros dos en un piso de Palamós por Navidad",
-    "medio": "La Vanguardia",
-    "fecha": 1798568392,
-    "link": "https://www.lavanguardia.com/local/girona/20261229/11719042/detenidos-tres-jovenes-retener-robar-agredir-otros-dos-palamos-navidad.html",
-    "resumen": "Los Mossos sospechan que los arrestados les prestaron 2.000 euros para invertir en criptomonedas y no descartan más detenciones"
-  },
-  {
-    "titulo": "La muerte de la pianista de Vilassar: arrestados dos menores de 15 y 17 años que estaban tutelados y huyeron de un centro",
-    "medio": "El Mundo",
-    "fecha": 1798567852,
-    "link": "https://www.elmundo.es/cataluna/2026/12/29/6b339a42e4d4d8951d8b456e.html",
-    "resumen": "También ha sido arrestada una chica de 24 años por el uso de los enseres personales de la fallecida. La sección de Menores de Barcelona ha acordado el internamiento en régimen cerrado para los menores Leer"
-  },
-  {
-    "titulo": "Se cierra el 'caso Prestige' 25 años después del accidente tras un acuerdo extrajudicial de España y Francia con la aseguradora del petrolero",
-    "medio": "El Mundo",
-    "fecha": 1798567530,
-    "link": "https://www.elmundo.es/espana/2026/12/29/6b33f4c4e85ece1d6f8b457e.html",
-    "resumen": "La Audiencia de A Coruña da por \"liquidados los derechos de cobro\" reconocidos al Estado español Leer"
   },
   {
     "titulo": "On Cuba, EU Leaders Are Kowtowing to Trump Again",
@@ -455,13 +581,6 @@
     "resumen": "Una buena rutina capilar no tiene por qué ser extensa ni complicada, pero sí debe incluir al menos tres productos básicos: champú, acondicionador y mascarilla . Estos tres imprescindibles permiten cubrir las principales necesidades del cabello y constituyen la base sobre la que podemos incorporar otros cuidados complementarios, como sérums , aceites o sprays antifrizz , en función de lo que necesite cada melena. De los tres productos básicos que hemos mencionado, el acondicionador suele ser, sin embargo, el que más se pasa por alto. Quizá se deba a la creencia de que aporta demasiado peso o hace que el cabello se ensucie antes. Sin embargo, utilizado correctamente, ayuda a mejorar la hidratación, aporta suavidad y mejora la textura de la melena, dejando un acabado mucho más sedoso y bonito. Lejos de ser un producto secundario, el acondicionador es uno de esos cuidados que los expertos recomiendan una y otra vez . Lo que nos aporta el acondicionador En los últimos años, el acondicionador ha ido ganando el protagonismo que merece y cada vez son más las mujeres que han comprendido que su uso puede marcar una verdadera diferencia en el aspecto de la melena. Especialmente en cabellos secos, foscos y apagados , este producto ayuda a mejorar la suavidad, la hidratación y el brillo. Así, ha pasado de ocupar un segundo plano en la rutina capilar a convertirse en un básico que no debería faltar. A esta mayor presencia también ha contribuido la evolución de sus fórmulas, que hoy permiten encontrar opciones mucho más específicas en función de las necesidades de cada cabello. Hay texturas ligeras, pensadas para las melenas finas que necesitan acondicionamiento sin perder volumen, y otras más ricas y densas para cabellos gruesos, secos o deshidratados. Incluso la forma de aplicarlo ha evolucionado: en melenas muy dañadas o secas, la técnica sándwich se ha convertido en una de las opciones recomendadas para lavar el cabello y ayudar a conservar su hidratación. Cómo se debe usar el acondicionador Como hemos dicho, el acondicionador debería ser un paso imprescindible en cualquier rutina capilar, pero también es importante utilizarlo correctamente para aprovechar todos sus beneficios . Ayuda a sellar las cutículas, protege la fibra capilar y aporta un extra de hidratación y suavidad que los cabellos secos agradecen especialmente. Según explica a la publicación LOOC David Lesur , director de formación de los salones David Künzle, su correcta aplicación es lo que va a marcar la diferencia para obtener un buen resultado: \"Debemos hacerlo desde las puntas hasta el cuero cabelludo, pero sin llegar a él, a menos que se trate de un acondicionador que también limpie. Luego, masajeamos por todo el cabello para que se empape bien y finalizamos con un aclarado de agua tibia\". La frecuencia de uso también es importante. Aunque, por lo general, el acondicionador se recomienda después de cada lavado , no todos los cabellos tienen las mismas necesidades. Las melenas finas o con tendencia grasa pueden necesitar fórmulas más ligeras y una aplicación limitada de medios a puntas para evitar que pierdan volumen o se engrasen antes. En estos casos, también es posible espaciar su uso si se observa que el producto aporta demasiado peso. \"Para cabellos secos o dañados, tras cada lavado es lo mejor, ya que le aportará una hidratación extra. Si se engrasa rápidamente después de usar acondicionador, hay que reducir la frecuencia\", explica David. Filip Van , CEO de la firma Di Oleo, resalta que cada vez hay más a condicionadores que no contienen siliconas o sulfatos, sino que optan por integrar ingredientes y cosméticos naturales, como el jugo de aloe vera, la manteca de karité, la rosa mosqueta o el geranio, entre otros. Qué pasa si no uso acondicionador Andrés Martín, distribuidor en España de la firma cosmética californiana BYRD, explica qué puede ocurrir cuando prescindimos del acondicionador: \" El cabello estará más áspero , será menos manejable y se verá opaco; también habrá más enredos y será más susceptible al daño\". Esto sucede porque el acondicionador protege la fibra capilar y ayuda a que el cabello sea menos vulnerable a las agresiones externas, como el calor de las herramientas de peinado, la contaminación o el roce diario. Por eso, lejos de ser un simple producto cosmético, el acondicionador es un gran aliado para mantener el cabello en buen estado, ya que contribuye a nutrirlo, protegerlo y mejorar su aspecto. Fotos | Oleskandra Biliak en Pexels, Beyzanur K. en Pexels En Trendencias | Conchi Arias, peluquera curly: “Para los rizos, mezcla un gel y aceite. Los utilizamos por separado, pero combinados correctamente ofrecen brillo, hidratación y reducen el encrespamiento durante el secado” En Xataka | Científicos franceses apuntan a que el azúcar es fundamental para consolidar recuerdos y demuestra que el hambre y la memoria están conectados En Sensacine | Con una nota de 4 estrellas sobre 5, por fin llega a 'streaming' una de las mejores películas del 2026: \"Es algo importantísimo y positivo para el cine español\" - La noticia Tres estilistas profesionales coinciden: \"El acondicionador no es un complemento del champú, sino un gran aliado que nutre, protege e hidrata el cabello\" fue publicada originalmente en Trendencias por Carolina L. ."
   },
   {
-    "titulo": "Por si te los perdiste, aquí van los momentos más virales de 2026",
-    "medio": "HuffPost",
-    "fecha": 1798567333,
-    "link": "https://www.huffingtonpost.es/virales/lo-mas-viral-2026-f202612.html",
-    "resumen": ""
-  },
-  {
     "titulo": "Un fallo de los AirPods Pro 3 se está comiendo el almacenamiento de algunos iPhone",
     "medio": "Applesfera",
     "fecha": 1798567249,
@@ -476,13 +595,6 @@
     "resumen": "El ministro de Policía de Napoleón construyó una extensa red de confidentes, sobrevivió a la Revolución francesa y terminó contribuyendo a la caída del emperador El codiciado sable de Napoleón tiene nuevo dueño: se vende por 3,2 millones de euros en una subasta La historia de Joseph Fouché es la de un superviviente nato que atravesó la Revolución francesa, el Directorio, el Consulado, el Imperio y el regreso de los Borbones sin perder nunca de vista su único objetivo: seguir en el poder. Ministro de Policía en gobiernos muy distintos, montó una red de informadores que le permitía saber qué tramaban sus rivales y adelantarse a cualquier conspiración. Su relación con Napoleón Bonaparte , sostenida a partes iguales por la necesidad y la desconfianza , retrata mejor que nada su manera de actuar. Nació en 1759 cerca de Nantes , en una familia acomodada dedicada al comercio y la navegación, y se formó en un colegio oratoriano. Como tenía una salud delicada de niño y de joven, sus primeros pasos fueron hacia la enseñanza, oficio que ejerció antes de dar el salto a la política. La Revolución de 1789 le abrió el camino hacia una carrera que lo llevaría desde el bando jacobino hasta la primera línea del poder imperial. Elegido diputado de la Convención Nacional en 1792, empezó cerca de los girondinos, pero enseguida se sumó a quienes votaron a favor de ejecutar a Luis XVI en enero de 1793 . Ese voto lo marcó como regicida, algo que Napoleón le reprocharía durante años. Su paso por la Revolución también dejó un rastro sangriento: enviado a aplastar las revueltas contra la Convención, encabezó la represión de Lyon, donde cerca de 2.000 personas fueron ejecutadas. De ahí le vino el apodo de “ el ametrallador de Lyon ”. De la caída de Robespierre al ascenso de Napoleón Ni siquiera su radicalismo le aseguró el respaldo de los jacobinos. Maximilien Robespierre no se fiaba de él y logró echarlo del Club de los Jacobinos en junio de 1794 . Temiendo acabar bajo la guillotina durante el Terror, Fouché se arrimó a los diputados contrarios al líder revolucionario y movió los hilos para detenerlo el 27 de julio de 1794. Robespierre murió ejecutado al día siguiente. Pese a haber sido pieza clave en aquel vuelco político, Fouché pasó los años siguientes en un segundo plano. Su oportunidad volvió en 1799, cuando Paul Barras lo puso al frente del Ministerio de Policía del Directorio. Desde allí levantó una red de confidentes que vigilaba de cerca a monárquicos, jacobinos y cualquier opositor. La leyenda le atribuyó hasta 40.000 espías, aunque lo más probable es que contara con entre 700 y 800 . Su verdadera fuerza consistía en enterarse de las cosas antes que nadie y usar esa ventaja para desactivar amenazas. Fue regicida, jacobino, ministro del Directorio y servidor de varios regímenes, pero su relación con Napoleón estuvo marcada por el espionaje y la desconfianza mutua Estaba al tanto del golpe de Estado del 18 de Brumario, con el que Napoleón se hizo con el poder en noviembre de 1799, pero se mantuvo al margen porque no las tenía todas consigo sobre el resultado. En cuanto vio que Bonaparte triunfaba, corrió a ofrecerle sus servicios. El nuevo gobernante lo dejó en el puesto : necesitaba a alguien que conociera los entresijos de la política y mantuviera el orden en el país. Así empezó una colaboración larga, aunque llena de altibajos. Un ministro que también vigilaba al emperador Nunca llegaron a fiarse del todo el uno del otro. Napoleón no olvidaba su voto contra Luis XVI y desconfiaba de esa costumbre suya de esperar a ver por dónde soplaba el viento antes de mojarse. Fouché, por su lado, no se conformaba con vigilar a los enemigos del régimen : también espiaba al propio emperador y a veces daba el aviso a gente que iba a ser detenida. Aunque recibió rentas, tierras y el título de duque de Otranto, Bonaparte nunca le quitó el ojo de encima. La brecha se hizo mayor por culpa de la política exterior. Fouché creía que Francia necesitaba paz y se opuso a invadir España en 1808. En 1810, cuando Napoleón cortó los primeros acercamientos con los británicos , el ministro siguió negociando por su cuenta y en secreto, confiando en lograr avances que forzaran al emperador a aceptar un acuerdo. La maniobra solo disparó la desconfianza y aceleró su cese ese mismo año. Cuando vio que la caída de Napoleón no tenía marcha atrás, Fouché volvió a cambiar de acera. Tras la derrota de Waterloo se encargó de que se supiera el alcance real del desastre y ayudó a forzar la segunda abdicación del emperador. Incluso presidió de forma breve el Gobierno provisional y negoció la rendición de París. Luis XVIII volvió a nombrarlo ministro de Policía, pero su pasado como regicida y tantos cambios de lealtad acabaron volviéndolo incómodo para la monarquía restaurada. En 1816 lo apartaron del cargo y lo mandaron al exilio . Murió en Trieste en diciembre de 1820, lejos de la Francia a la que había servido bajo tantos regímenes distintos."
   },
   {
-    "titulo": "Moverse por la ciudad nunca había sido tan fácil: los patinetes eléctricos más rápidos, ligeros y fáciles de plegar",
-    "medio": "La Vanguardia",
-    "fecha": 1798567200,
-    "link": "https://www.lavanguardia.com/comprar/tecnologia/20261229/11718006/moverse-ciudad-nunca-habia-sido-facil-patinetes-electricos-mas-rapidos-ligeros-faciles-plegar-mkt-alie.html",
-    "resumen": "Si te quieres mover por tu ciudad cómodamente, debes elegir uno de estos patinetes eléctrcios tan prácticos y avanzados"
-  },
-  {
     "titulo": "Putin llama a Díaz-Canel para condenar el ataque de EEUU y acusa a Trump de buscar un cambio de régimen en Cuba",
     "medio": "El Español",
     "fecha": 1798567120,
@@ -490,32 +602,11 @@
     "resumen": "Moscú denuncia la agresión en el Consejo de Seguridad de la ONU mientras Washington sostiene que actuó para neutralizar un programa de drones. Más información: Trump advierte a Cuba de que dialogará por \"un breve período\" pero amenaza con ir \"hasta el final\": \"No hemos terminado\""
   },
   {
-    "titulo": "Una mujer increpa a los actores de 'The Wire' durante su reencuentro: “Éramos cuatro hombres negros”",
-    "medio": "La Vanguardia",
-    "fecha": 1798566419,
-    "link": "https://www.lavanguardia.com/television/20261229/11719028/mujer-increpa-actores-the-wire-reencuentro-cuatro-hombres-negros.html",
-    "resumen": "Julito McCullum, Tristan Wilds, Maestro Harrell y Jermaine Crawford sufrieron un incidente racista a principios de noviembre en Harlem"
-  },
-  {
     "titulo": "Google revela que sufrió un ciberataque los pasados 24 y 25 de diciembre",
     "medio": "eldiario.es",
     "fecha": 1798566401,
     "link": "https://www.eldiario.es/tecnologia/google-revela-sufrio-ciberataque-pasados-24-25-diciembre_1_13765220.html",
     "resumen": "Según un informe regulatorio presentado este martes ante la Comisión de Bolsa y Valores de Estados Unidos, el \"atacante aprovechó una vulnerabilidad relacionada con las credenciales de un empleado para obtener copias del código de dos modelos de IA ampliamente disponibles: Gemini 4 Hydrogen y Gemini 4 Carbon\" La Agencia Tributaria alerta de un segundo acceso no autorizado a datos de los contribuyentes en menos de diez días Google, filial de la tecnológica Alphabet, ha revelado este martes que “sufrió una intrusión informática” los pasados 24 y 25 de diciembre en un entorno independiente de pruebas en la nube que alojaba modelos de su inteligencia artificial (IA) Gemini. Según un informe regulatorio presentado este martes ante la Comisión de Bolsa y Valores de Estados Unidos (SEC, en sus siglas en inglés), el “atacante aprovechó una vulnerabilidad relacionada con las credenciales de un empleado para obtener copias del código de dos modelos de IA ampliamente disponibles: Gemini 4 Hydrogen y Gemini 4 Carbon”. La compañía ha informado de que sus equipos de seguridad bloquearon el acceso del intruso al entorno de pruebas y asegura que no existen indicios de manipulación en los modelos ni de participación de personal interno en el suceso. Alphabet también descarta que se produjera un acceso no autorizado a datos de clientes, usuarios o material de entrenamiento. Asimismo, ha indicado que no hay señales de que el atacante accediera a otros modelos, por lo que sus productos y operaciones continúan funcionando con normalidad. “Google está trabajando con las fuerzas del orden para investigar el incidente e identificar al atacante”, ha precisado la empresa en el documento remitido al regulador. Este incidente refleja que incluso gigantes tecnológicos como Google no son inmunes a la creciente oleada de ciberataques y se produce en un momento en que expertos en ciberseguridad y las propias empresas de IA han advertido sobre la capacidad de esta vanguardista tecnología para potenciar los ataques digitales y han pedido un marco regulatorio."
-  },
-  {
-    "titulo": "Por qué Álvarez de Toledo reivindica la koiné griega para rechazar los pinganillos en el Congreso",
-    "medio": "El Independiente",
-    "fecha": 1798566078,
-    "link": "https://www.elindependiente.com/espana/2026/12/29/por-que-alvarez-de-toledo-reivindica-la-koine-griega-para-rechazar-los-pinganillos-en-el-congreso/",
-    "resumen": "La presidenta del Congreso, Cayetana Álvarez de Toledo, ha defendido este martes el uso del castellano como \"lengua común\" en […]"
-  },
-  {
-    "titulo": "El coladero del Bono Cultural Joven de Sánchez: el Tribunal de Cuentas detecta un 44% de gasto sin justificar, productos prohibidos y compras con tarjetas caducadas",
-    "medio": "El Independiente",
-    "fecha": 1798565883,
-    "link": "https://www.elindependiente.com/espana/2026/12/29/el-coladero-del-bono-cultural-joven-de-sanchez-el-tribunal-de-cuentas-detecta-un-44-de-gasto-sin-justificar-productos-prohibidos-y-compras-con-tarjetas-caducadas/",
-    "resumen": "El Bono Cultural Joven, la medida estrella que Pedro Sánchez anunció en octubre de 2021 para regalar 400 euros a […]"
   },
   {
     "titulo": "Google revela que sufrió un ciberataque en Navidad: buscaron copiar el código de dos de sus modelos de IA",
@@ -553,27 +644,6 @@
     "resumen": "Pocos puntos del orden del día generan tantos silencios en una junta de propietarios como el relevo en la presidencia , un puesto que exige tiempo, gestiones y no pocos roces, de manera que, cuando faltan voluntarios, muchas comunidades acaban recurriendo al turno rotatorio o al azar, con las consiguientes dudas de quien resulta señalado. Una de las más habituales es si los mayores pueden negarse por haber cumplido 70 años. Y la respuesta es no, ya que la Ley de Propiedad Horizontal no fija ninguna edad que exima del cargo . En su artículo 13.2 establece que el presidente debe ser un propietario, de una vivienda o de un local, designado por elección o, en su defecto, por turno rotatorio o sorteo, y añade que el nombramiento es obligatorio (en Cataluña, eso sí, rige su propio Código Civil ). La firmeza de la norma tiene que ver con las responsabilidades que acompañan al puesto, puesto que quien lo ocupa representa a la comunidad en juicios, firma documentos en su nombre , responde ante terceros y, en ocasiones, toma decisiones que afectan a todo el edificio. Cuando sí se puede pedir el relevo Otra cosa es no estar en condiciones de ejercerlo. Los problemas de salud, las dificultades de movilidad, una enfermedad limitante o una situación familiar grave pueden justificar el relevo, lo mismo que vivir fuera de la ciudad o pasar largas temporadas lejos . En estos casos la edad refuerza el argumento, aunque por sí sola no basta; y ninguna de esas circunstancias opera de forma automática, de modo que habrá que acreditarla, a ser posible con informes médicos u otros documentos. Foto de Brandon Griggs Conviene revisar además los estatutos, porque algunas comunidades recogen excepciones de este tipo o dejan fuera del turno a los propietarios de más edad. Si no dicen nada, lo más sencillo es exponer la situación en la junta y buscar a otro vecino dispuesto a asumir el cargo. ¿Y si nadie da el paso o las explicaciones no convencen? Entonces queda la vía judicial, con un plazo que no admite despistes: el designado dispone de un mes desde que accede a la presidencia para solicitar el relevo al juez, exponiendo sus motivos y aportando las pruebas que tenga. A partir de ahí, el magistrado estudia el caso y resuelve en equidad, mediante el procedimiento previsto en el artículo 17.7 de la misma ley. Cuando concede el relevo, designa en la propia resolución al propietario que sustituirá al presidente hasta que la comunidad haga un nuevo nombramiento en el plazo marcado. Mientras tanto, tener los papeles en orden y el calendario a la vista es la mejor precaución. Foto | Isaac Quesada En Trendencias | Ana, una joven de 26 años que vive en Aranda de Duero y trabaja en Madrid: \"Salgo de casa a las 5:30 y tardo 3 horas, pero me sale mucho más rentable\" En Xataka | Científicos franceses apuntan a que el azúcar es fundamental para consolidar recuerdos y demuestra que el hambre y la memoria están conectados En Trendencias | Alfonso Muñoz, funcionario de la Seguridad Social: \"Vamos a asistir a una auténtica estampida de jubilaciones porque un 3,5 % en la pensión en enero de 2027 es una cifra muy relevante si le sumamos el clima de incertidumbre\" - La noticia La Ley de Propiedad Horizontal lo aclara: los propietarios nacidos en 1956 o antes no pueden renunciar sin más a ser presidentes de la comunidad, pero el artículo 13.2 les deja pedir el relevo fue publicada originalmente en Trendencias por Joel Calata ."
   },
   {
-    "titulo": "En libertad con fianza el padre acusado de matar al logopeda de su hijo en València",
-    "medio": "La Vanguardia",
-    "fecha": 1798565109,
-    "link": "https://www.lavanguardia.com/local/valencia/20261229/11719016/libertad-fianza-padre-acusado-matar-logopeda-hijo-valencia.html",
-    "resumen": "La Sección Segunda de la Audiencia de Valencia acuerda dejar libre, bajo fianza de 20.000 euros, al presunto asesino del especialista hallado muerto el pasado junio en una clínica valenciana"
-  },
-  {
-    "titulo": "La Agencia Tributaria avisa de otra brecha de seguridad que ha expuesto datos personales de contribuyentes",
-    "medio": "El Mundo",
-    "fecha": 1798565022,
-    "link": "https://www.elmundo.es/economia/2026/12/29/6b33ea23fdddff79598b458c.html",
-    "resumen": "Se produjo el pasado 26 de diciembre Leer"
-  },
-  {
-    "titulo": "La Agencia Tributaria detecta un nuevo ciberataque que sustrajo más datos personales",
-    "medio": "La Vanguardia",
-    "fecha": 1798564894,
-    "link": "https://www.lavanguardia.com/economia/20261229/11719019/agencia-tributaria-detecta-nuevo-ciberataque-sustrajo-mas-datos-personales.html",
-    "resumen": "Hacienda advierte que tuvieron acceso no autorizado a nombres y apellidos junto con datos de domicilio fiscal y fecha de nacimiento"
-  },
-  {
     "titulo": "Un barco en vez de un árbol o un colador en la puerta: las 3 tradiciones de Navidad más sorprendentes en Grecia",
     "medio": "eldiario.es",
     "fecha": 1798564442,
@@ -581,11 +651,11 @@
     "resumen": "Una de las tradiciones más curiosas de la Navidad en Grecia es la de los kallikantzari, unos duendes que viven bajo tierra intentando serrar el llamado Árbol del Mundo que sujeta la Tierra Más allá del panettone: el dulce tradicional de Milán hecho con sobras para la Nochevieja Muchas de las tradiciones navideñas se basan en hechos históricos o en costumbres pasadas, y estas cambian respecto al país, aunque algunas se hayan globalizado con el tiempo. Es por eso, que lo que puede ser normal en un lugar, puede no serlo en el resto y verlo con gran curiosidad. El caso de Grecia, por ejemplo, destaca por tres peculiares tradiciones en Navidad que nos llaman la atención, pero que están arraigadas allí. Karavaki: cuando se colocaba un barco en vez de un árbol de Navidad Actualmente el árbol de Navidad está muy extendido, pero en Grecia, originalmente era un barco el que iluminaba y decoraba las fiestas, a través de maquetas de madera que recibían el nombre de karavaki, y que se encargaba de simbolizar y homenajear la identidad marinera del país, así como el regreso a casa de los pescadores y marineros. A pesar de que la tradición se fue aparcando en detrimento del árbol, en las recientes décadas se ha recuperado y se ha ganado su lugar en plazas emblemáticas del país como la plaza Aristóteles de Tesalónica o la de Sintagma de Atenas. Los niños, además, llevan maquetas pequeñas de barcos para cantar villancicos frente a la figura grande expuesta. En Nochebuena y Nochevieja, los vecinos echan monedas o dulces en estas, como una hucha. El origen histórico proviene de las construcciones que elaboraban las familiares humildes, con madera o papel, para dar la bienvenida a los marineros que regresaban a casa por Navidad tras meses en alta mar y pedir, así, un viaje seguro para los que estaban todavía fuera. De hecho, el árbol de Navidad no fue introducido hasta 1883 por el rey Otón I. Vasilopita: la tradición de Nochevieja y Año Nuevo Para recibir el nuevo año y despedir el presente, en Grecia se celebra con el horneado de la Vasilopita, un dulce que es un bizcocho esponjoso aromatizado con naranja, mahlab o mastic, que en el norte puede ser una especie de pan dulce trenzado o una empanada estilo pan pita. La tradición es cortarla el día 1 de enero, día de San Basilio, que es el Papá Noel de los griegos ortodoxos y que trae regalos este día. Además de esto, en esta fecha la granada tiene también relevancia, con una costumbre heredada de la Antigua Grecia, donde se asociaba con la abundancia y fecundidad. El ritual indica que se debe llevar una pieza a la iglesia para que sea bendecida, y que debe dejarse colgada en la puerta principal de casa durante las fiestas, y es en Nochevieja cuando la persona con más suerte del hogar debe entrar con el pie derecho y lanzar la fruta contra el suelo con fuerza, para obtener cuantos más granos rojos mejor para tener más suerte el próximo año. Kallikantzari: los duendes caóticos de la Navidad Una de las tradiciones, sin embargo, más curiosas de la Navidad en Grecia es la de los kallikantzari, unos duendes que viven bajo tierra intentando serrar el llamado Árbol del Mundo que sujeta la Tierra durante todo el año, pero es en las fiestas cuando están cerca de lograrlo, pero siendo el nacimiento de Cristo el que lo evitó. Por eso, en el imaginario popular, se piensa que suben a la superficie del 25 de diciembre al 6 de enero, siendo caóticos, no malvados, entrando por chimeneas, siendo capaces de agriar la leche o esconder objetos. Para mantenerlos a raya hay varias costumbres, como es poner un colgador en la puerta, al considerar que los duendes no son capaces de contar más allá del dos y al intentar contar los agujeros, se quedan así toda la noche y tienen que huir al salir el sol, evitando entrar en el hogar. En algunas zonas del país, se coloca comida sobre la chimenea para calmarlos. El 6 de enero se considera el día que se rompe el hechizo al bendecir ríos, puertos y costas los sacerdotes, volviendo ellos al subsuelo."
   },
   {
-    "titulo": "La Agencia Tributaria detecta nuevos accesos no autorizados a datos personales en su sede electrónica",
-    "medio": "El Independiente",
-    "fecha": 1798564134,
-    "link": "https://www.elindependiente.com/economia/2026/12/29/la-agencia-tributaria-alerta-de-una-nueva-brecha-de-seguridad-que-expone-datos-personales-de-contribuyentes/",
-    "resumen": "La Agencia Tributaria (AEAT) ha avisado de una nueva brecha de seguridad que ha dejado expuestos datos personales de contribuyentes […]"
+    "titulo": "La Agencia Tributaria avisa de otra brecha de ciberseguridad que ha expuesto datos personales de los ciudadanos",
+    "medio": "El Español",
+    "fecha": 1798564357,
+    "link": "https://www.elespanol.com/invertia/economia/macroeconomia/20261229/agencia-tributaria-avisa-brecha-ciberseguridad-expuesto-datos-personales-contribuyentes/1003744510649_0.html",
+    "resumen": "El asalto se detectó el pasado sábado 26. Hace unas dos semanas se informó de otro 'hackeo' de similares características. Más información: Google frena sus modelos de IA"
   },
   {
     "titulo": "AI Is an Object Lesson in Capitalist Domination",
@@ -621,20 +691,6 @@
     "fecha": 1798562448,
     "link": "https://www.xataka.com/magnet/ciceron-envejecer-prefiero-ser-viejo-tiempo-que-serlo-antes-tiempo",
     "resumen": "Hay quienes llegan a los 30 años con una actitud apática, cansados, mientras otros, en su tercera edad, siguen afrontando cada día con curiosidad y ganas de descubrir cosas nuevas. Una diferencia que nos recuerda que la juventud no siempre es cuestión de edad y sobre la que la filosofía clásica ya reflexionaba hace más de dos mil años atrás. Marco Tulio Cicerón , orador, escritor y figura política romana, dedicó a esta cuestión su diálogo 'Cato Maior de Senectute' . En él, haciendo uso de Catón el Viejo como portavoz, dejó escrita una reflexión contundente: \"Pues nunca me pareció bien aquel viejo proverbio que aconseja 'hacerse pronto viejo si se quiere serlo mucho tiempo'. Yo preferiría serlo menos tiempo antes, que serlo antes de serlo. Así que hasta ahora nadie ha querido verme sin que haya podido recibirle\", se lee en su escrito. El pensador romano advertía de un riesgo muy concreto: caer en una apatía anticipada, pues para quien carece de recursos para ser feliz, cualquier edad resulta pesada. En 'Sobre la vejez' ('De senectute' en castellano), Cicerón sostenía que el desánimo y las quejas no dependen tanto de los años como del carácter y de mantener la mente activa. Imagen: Kampus Production (vía Pexels) Lo hizo también compartiendo la reflexión que os dejo aquí: \"Así es como la vejez es digna: si se defiende a sí misma, si conserva su derecho, si no es esclava de nadie, si domina sobre los suyos hasta el último aliento. Pues así como apruebo a un joven en quien hay algo de anciano, así apruebo a un anciano en quien hay algo de joven : quien sigue este camino podrá ser viejo de cuerpo, pero nunca lo será de espíritu\", exponía el autor. En Xataka No sólo tu cuerpo cambia con la edad, también tu mente: no eres la misma persona con 14 años que con 77 Afrontar con optimismo la edad, la prolonga Hasta aquí la reflexión de Ciceron. 'Sobre la vejez' es más extenso y está ahí para quienes quieran saciar su curiosidad. Pero, ¿tiene esta actitud un impacto medible más allá de la filosofía? Bueno, quizás os interese saber de un estudio de la prestigiosa Universidad de Yale publicado hace ya varios años donde se expuso que tener una actitud positiva hacia el envejecimiento podría prologar la esperanza de vida en 7,6 años . El estudio siguió durante 23 años a 660 personas mayores de 50 años, utilizando datos recopilados desde 1975 en una localidad de Ohio, y observaron que los estereotipos negativos sobre la vejez se interiorizan décadas antes de llegar a ella, lo que dificulta cuestionarlos y puede afectar a nuestra salud física y mental . \"Nuestro estudio transmite dos mensajes\", señalaron los autores. \"El desalentador es que una percepción negativa de uno mismo puede reducir la esperanza de vida ; mientras el esperanzador es que una percepción positiva puede prolongarla\". En Xataka | Siempre hemos creído que el tiempo pasa más rápido al hacernos mayores. La ciencia cree que hay otras razones En Xataka | Juan Roig, presidente de Mercadona: \"Tener beneficios es indispensable para un empresario, pero no puede ser su principal propósito, no es sano\" Imagen | Estatua de Cicerón en el Palacio de justicia de Roma ( Jebulon, Wikipedia ) - La noticia Cicerón, sobre envejecer: \"Prefiero ser viejo menos tiempo que serlo antes de tiempo\" fue publicada originalmente en Xataka por Marcos Yasif ."
-  },
-  {
-    "titulo": "El tesoro mallorquín que obsesionó a Ciudadano Kane",
-    "medio": "El Mundo",
-    "fecha": 1798561214,
-    "link": "https://www.elmundo.es/cultura/arte/2026/12/28/6b328421e9cf4ae5278b4599.html",
-    "resumen": "En 1929 el magnate de la prensa americana W. R. Hearst compró la escalera y el patio renacentista del palacio Ayamans, en Palma. Un siglo después, la joya patrimonial se expone en Princeton, donde ahora un libro reconstruye su historia Leer"
-  },
-  {
-    "titulo": "La Aesan amplía la alerta por semillas tóxicas en molinillos de pimienta a veinte marcas tras el aviso valenciano",
-    "medio": "Moncloa.com",
-    "fecha": 1798561044,
-    "link": "https://www.moncloa.com/2026/12/29/alerta-semillas-toxicas-pimienta-aesan-3496132/",
-    "resumen": "La Aesan amplía a veinte marcas de molinillos de pimienta la alerta por semillas tóxicas de abrus precatorius tras el aviso de la Comunitat Valenciana. La entrada La Aesan amplía la alerta por semillas tóxicas en molinillos de pimienta a veinte marcas tras el aviso valenciano aparece primero en Moncloa ."
   },
   {
     "titulo": "Los cocineros coinciden: \"Para que los huevos fritos queden más jugosos y sean más saludables, sustituye el aceite o la mantequilla por unas gotas de agua\"",
@@ -707,27 +763,6 @@
     "resumen": "Carlos Malamud, investigador de Elcano, no cree que el próximo presidente pueda influir en la isla si Trump emula el modelo Venezuela"
   },
   {
-    "titulo": "Telefónica encara el fin de 2026 al alza en Bolsa y son cuatro trimestres seguidos de crecimiento",
-    "medio": "El Independiente",
-    "fecha": 1798557992,
-    "link": "https://www.elindependiente.com/economia/2026/12/29/telefonica-encara-el-fin-de-2026-al-alza-en-bolsa-y-son-cuatro-trimestres-seguidos-de-crecimiento/",
-    "resumen": "Telefónica afronta el cierre de 2026 con su acción al alza y tras cuatro trimestres consecutivos de crecimiento simultáneo en […]"
-  },
-  {
-    "titulo": "Los hospitales madrileños lideran 14 de las 15 especialidades del Índice de Excelencia Hospitalaria 2026",
-    "medio": "El Independiente",
-    "fecha": 1798557710,
-    "link": "https://www.elindependiente.com/vida-sana/salud/2026/12/29/los-hospitales-madrilenos-lideran-14-de-las-15-especialidades-del-indice-de-excelencia-hospitalaria-2026/",
-    "resumen": "El Índice de Excelencia Hospitalaria por Especialidades (IEH) de 2026, elaborado por el Instituto Coordenadas de Gobernanza y Economía Aplicada […]"
-  },
-  {
-    "titulo": "La AEMPS autoriza un ensayo clínico con células estromales mesenquimales modificadas genéticamente para tratar la enfermedad injerto contra receptor",
-    "medio": "El Independiente",
-    "fecha": 1798557129,
-    "link": "https://www.elindependiente.com/sociedad/2026/12/29/la-aemps-autoriza-un-ensayo-clinico-con-celulas-estromales-mesenquimales-modificadas-geneticamente-para-tratar-la-enfermedad-injerto-contra-receptor/",
-    "resumen": "La Agencia Española de Medicamentos y Productos Sanitarios (AEMPS) ha autorizado el inicio de un novedoso ensayo clínico en cinco […]"
-  },
-  {
     "titulo": "Arabia Saudí quiere sus propios ojos en el espacio y Estados Unidos está dispuesto a vendérselos por hasta 12.000 millones de dólares",
     "medio": "Xataka",
     "fecha": 1798556448,
@@ -775,20 +810,6 @@
     "fecha": 1798553896,
     "link": "https://jacobin.com/2026/12/clint-eastwood-institutions-hollywood-obituary",
     "resumen": "The Right claimed Clint Eastwood as a hero, but his best films were about individuals ground down by the institutions they believed in. He leaves behind a Hollywood with no room for another like him."
-  },
-  {
-    "titulo": "Feijóo mete presión a Abascal e irá a la investidura el 12 y 13 de enero",
-    "medio": "El Independiente",
-    "fecha": 1798553538,
-    "link": "https://www.elindependiente.com/espana/2026/12/29/feijoo-pide-a-la-presidenta-del-congreso-buscar-su-investidura-en-la-semana-del-11-al-15-de-enero/",
-    "resumen": "El candidato a la investidura para ser presidente del Gobierno, el popular Alberto Núñez Feijóo, trasladó en el Congreso de […]"
-  },
-  {
-    "titulo": "Una de cada cinco empresas del IBEX-35 cambia su dirección financiera en 2026",
-    "medio": "El Independiente",
-    "fecha": 1798553389,
-    "link": "https://www.elindependiente.com/economia/2026/12/29/una-de-cada-cinco-empresas-del-ibex-35-cambia-su-direccion-financiera-en-2026/",
-    "resumen": "Una de cada cinco empresas del IBEX-35 ha anunciado o materializado durante 2026 un relevo al frente de su dirección […]"
   },
   {
     "titulo": "Vivas eleva a 150.000 las personas que entraron en Ceuta en julio y espera que el futuro Gobierno agilice expedientes",
@@ -873,13 +894,6 @@
     "fecha": 1798539281,
     "link": "https://www.infolibre.es/justicia/supremo-avala-elecciones-generales-melilla-rechaza-repetirlas-pedia-vox_1_2243650.html",
     "resumen": "El Tribunal Supremo ha declarado válidos los resultados de las elecciones generales del pasado 29 de noviembre en la circunscripción de Melilla al rechazar un recurso de Vox que solicitaba repetir los comicios en la ciudad autónomas en un plazo de tres meses. La Sección Cuarta de la Sala de lo Contencioso-Administrativo ha dictado hoy sentencia en la que desestima el recurso contencioso electoral interpuesto por el partido político VOX contra los acuerdos de la Junta Electoral Provincial de Melilla (JEP) de 12 de diciembre de 2026, de proclamación oficial de los Diputados y Senadores Electos por la circunscripción de Melilla para el Congreso de los Diputados y para el Senado en las Elecciones Generales del año 2026. La sentencia declara la validez de la proclamación de los Diputados y Senadores electos por Melilla en las elecciones generales del 29 de noviembre. Contra la sentencia cabe recurso de amparo ante el Tribunal Constitucional . Detrás de su ofensiva contra los resultados electorales del pasado 29 de noviembre en la ciudad autónoma por parte de PP y Vox hay mucho más que la disputa por un diputado . El objetivo de fondo está en el Senado y, más concretamente, en los dos escaños que el PSOE consiguió en Melilla y que podrían resultar decisivos para que la derecha y la extrema derecha alcancen la mayoría de tres quintos de la Cámara Alta . Una mayoría que les permitiría designar sin negociar con los socialistas a los cuatro magistrados del Tribunal Constitucional pendientes de renovación y acabar con la actual mayoría progresista del tribunal de garantías. La sentencia, dictada por el mismo tribunal que mantiene suspenso el voto de unas 160.000 personas en el caso de la ley de nietos, aleja al PP de la posibilidad de alcanzar una mayoría de tres quintos en el Senado junto a Vox. Ambas formaciones aspiraban a nombrar a los cuatro magistrados que tiene que renovar la Cámara Alta, entre ellos el presidente, Cándido Conde-Pumpido, sin tener que negociar con el PSOE y, de esa manera, revertir el dominio progresista en el máximo intérprete de la Constitución. A la espera de los resultados que arrojen las próximas autonómicas de mayo, tras las cuáles los parlamentos regionales nombrarán cada uno sus senadores de designación autonómica, lo cierto es que ese objetivo se le ha puesto muy cuesta arriba a la coalición de la investidura de Feijóo . Si no alcanzan los 162 senadores, la propuesta de dos de los nuevos magistrados debería corresponder a la izquierda con lo que la mayoría progresista en el Constitucional se prorrogaría, previsiblemente, hasta 2030."
-  },
-  {
-    "titulo": "El Supremo rechaza el recurso de Vox contra los resultados del 29N en Melilla y los declara válidos",
-    "medio": "Europa Press",
-    "fecha": 1798538984,
-    "link": "https://www.europapress.es/nacional/noticia-supremo-rechaza-recurso-vox-contra-resultados-29n-melilla-declara-validos-20261229110944.html",
-    "resumen": "El Tribunal Supremo ha rechazado el recurso que presentó Vox contra los acuerdos de la Junta Electoral Provincial de Melilla de proclamación oficial de los diputados y senadores electos por la circunscripción de la ciudad autónoma para el Congreso y el Senado en las elecciones generales del pasado 29 de noviembre."
   },
   {
     "titulo": "Paz Padilla, 57 años: \"La merluza con esta salsa francesa la preparo muchas veces para cenar. Es superfácil de hacer y lleva mantequilla, chalotas y vino blanco\"",
